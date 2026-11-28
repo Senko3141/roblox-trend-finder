@@ -44,8 +44,10 @@ npm run dev
 
 ```
 GitHub Action (every 30 min, ubuntu-slim)
-  collector   charts (every run) + other devices/countries (every 6h) + keyword search (daily)
-              → live stats for due games → data/polls/<day>/<time>.json.gz
+  collector   charts (every run) + other devices/countries (every 6h) + a few keyword searches (every run)
+              → listed games recorded straight from the listings; new, unlisted or stale games
+                through Roblox's games API (~10 requests/min allowed, so it's paced and prioritized)
+              → data/polls/<day>/<time>.json.gz
   analyzer    daily rollups → per-game growth → AI tagging (new/changed games only)
               → clone families → niche scores → AI briefs (top niches, daily) → payload
   publish     payload → encrypted with TEAM_PASSPHRASE → web/public/payload.enc.json
@@ -76,7 +78,8 @@ Change the weights in `config.ts`; the dashboard shows them.
 ## When something breaks
 
 - **"Roblox API shape changed"**: the explore and search APIs behind roblox.com/charts are undocumented and can change without notice. The adapters are in `src/collector/roblox.ts`, and every response is validated there. Other sources keep working when one fails.
-- **Lots of 403/429s from Roblox**: if Roblox starts blocking GitHub's runners, set the repository variable `ROBLOX_DOMAIN` to a proxy domain that mirrors Roblox's subdomains (e.g. `roproxy.com`).
+- **429s in the log**: normal. Roblox's games endpoint allows roughly 10 requests a minute, and the collector slows down per host when it's told to. The `per host` line at the end of each run shows request counts, 429s and the pacing it settled on.
+- **403s or every request failing**: if Roblox blocks GitHub's runners outright, set the repository variable `ROBLOX_DOMAIN` to a proxy domain that mirrors Roblox's subdomains (e.g. `roproxy.com`).
 - **Jobs hit the 15-minute cap**: lower `maxGamesPerRun` or the discovery combos in `config.ts`, or set the repository variable `RUNNER` to `ubuntu-latest`.
 - **Dashboard says the data is old**: check the Actions tab. Scheduled runs can be delayed at busy times.
 

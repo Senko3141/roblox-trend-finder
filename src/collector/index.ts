@@ -1,16 +1,21 @@
 // Collector entry point: discover → snapshot → store. Runs every 30 minutes in GitHub Actions.
 //
-//   npm run collect                     normal run (extra discovery/search when due)
-//   npm run collect -- --full           force extra discovery and search sweeps now
+//   npm run collect                     normal run
+//   npm run collect -- --full           force the other-devices/countries sweep now
 //   npm run collect -- --quick          primary charts + snapshot only
 //   npm run collect -- --data <dir>     use another data directory (default ./data)
+//
+// Every phase has a time budget, so a run always finishes and saves what it got, even when
+// Roblox is rate-limiting hard.
 
 import { CONFIG } from '../shared/config';
 import type { PollFile } from '../shared/types';
 import { dataDirFromArgs, Store } from '../storage/store';
 import { discover } from './discover';
 import { RobloxHttp } from './http';
-import { pickDue, snapshot } from './snapshot';
+import { snapshot } from './snapshot';
+
+const log = (m: string) => console.log(m);
 
 async function main() {
   const argv = process.argv.slice(2);
@@ -20,27 +25,24 @@ async function main() {
   const state = await store.readState();
   const registry = await store.readRegistry();
   const http = new RobloxHttp({
-    concurrency: CONFIG.http.concurrency,
-    minDelayMs: CONFIG.http.minDelayMs,
+    minGapMs: CONFIG.http.minGapMs,
+    maxGapMs: CONFIG.http.maxGapMs,
+    perHostConcurrency: CONFIG.http.perHostConcurrency,
     maxRetries: CONFIG.http.maxRetries,
+    timeoutMs: CONFIG.http.timeoutMs,
     domain: process.env.ROBLOX_DOMAIN || 'roblox.com',
+    log,
   });
 
-  console.log(`[collect] data=${store.root} known games=${Object.keys(registry).length}`);
-  const disc = await discover(http, state, now, started + CONFIG.http.discoveryBudgetMs, {
-    force: argv.includes('--full'),
-    quick: argv.includes('--quick'),
-  });
-  const chartsCount = Object.values(disc.charts).reduce((n, ids) => n + ids.length, 0);
-  console.log(
-    `[collect] discovery: ${disc.found.size} games (${chartsCount} chart placements), extra=${disc.ranExtra} search=${disc.ranSearch}`,
-  );
+  log(`[collect] data=${store.root} known games=${Object.keys(registry).length}`);
+  http.setDeadline(started + CONFIG.http.discoveryBudgetMs);
+  const disc = await discover(http, state, now, log, { force: argv.includes('--full'), quick: argv.includes('--quick') });
+  log(`[collect] discovery done: ${disc.found.size} games (${((Date.now() - started) / 1000).toFixed(0)}s elapsed)`);
 
-  const due = pickDue(registry, now, disc.found);
-  console.log(`[collect] polling ${due.length} games`);
-  const snap = due.length ? await snapshot(http, registry, due, disc.found, now) : { rows: [], newGames: 0, errors: [] };
+  http.setDeadline(started + CONFIG.http.totalBudgetMs);
+  const snap = await snapshot(http, registry, disc.found, now, log);
 
-  const errors = [...disc.errors, ...snap.errors];
+  const errors = [...disc.errors, ...http.notes];
   if (snap.rows.length) {
     const poll: PollFile = { t: now.toISOString(), rows: snap.rows, charts: disc.charts, sponsored: disc.sponsored };
     await store.writePoll(poll);
@@ -50,11 +52,13 @@ async function main() {
   state.runs += 1;
   state.lastRunAt = now.toISOString();
   if (disc.ranExtra) state.lastExtraDiscoveryAt = now.toISOString();
-  if (disc.ranSearch) state.lastSearchAt = now.toISOString();
+  if (disc.searched.length) state.lastSearchAt = now.toISOString();
+  state.searchCursor = disc.searchCursor;
   state.lastRun = {
     at: now.toISOString(),
     durationMs: Date.now() - started,
     ...http.stats,
+    hosts: http.hostSummary(),
     discovered: disc.found.size,
     newGames: snap.newGames,
     polled: snap.rows.length,
@@ -62,10 +66,12 @@ async function main() {
   };
   await store.writeState(state);
 
-  console.log(
-    `[collect] done in ${((Date.now() - started) / 1000).toFixed(1)}s: polled=${snap.rows.length} new=${snap.newGames} ` +
-      `requests=${http.stats.requests} retries=${http.stats.retries} 429s=${http.stats.rateLimited}`,
+  log(
+    `[collect] done in ${((Date.now() - started) / 1000).toFixed(1)}s: ${snap.rows.length} games recorded ` +
+      `(${snap.fromListings} from listings, ${snap.fromApi}/${snap.due} via the games API), new=${snap.newGames} ` +
+      `requests=${http.stats.requests} retries=${http.stats.retries} 429s=${http.stats.rateLimited} timeouts=${http.stats.timeouts}`,
   );
+  log(`[collect] per host: ${http.hostSummary()}`);
   for (const e of errors) console.warn(`[collect] warning: ${e}`);
 
   // Fail the job only when nothing useful came back, so a flaky endpoint doesn't stop history building.

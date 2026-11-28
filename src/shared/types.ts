@@ -17,8 +17,14 @@ export interface GameMeta {
   firstSeen: string; // when discovery first found it
   lastSeen: string; // last time discovery (charts/search) returned it
   lastChartedAt?: string; // last time it appeared on any chart
-  lastPolled?: string;
+  lastPolled?: string; // last time we recorded its player count (from a listing or the games API)
   lastPlaying?: number;
+  lastFullPoll?: string; // last time the games API returned it (metadata, visits, favorites)
+  lastVisits?: number;
+  lastFav?: number;
+  lastUp?: number | null;
+  lastDown?: number | null;
+  lastVotesAt?: string;
   quietSince?: string; // first poll it dropped below the warm threshold (cleared when it recovers)
   sources: string[]; // where discovery found it, most recent first (capped)
   iconUrl?: string;
@@ -63,6 +69,8 @@ export interface CollectorState {
   lastRunAt?: string;
   lastExtraDiscoveryAt?: string;
   lastSearchAt?: string;
+  /** Position in the rotating keyword list. */
+  searchCursor?: number;
   /** Keywords the analyzer wants searched next sweep (distinctive words from rising games' names). */
   dynamicKeywords: string[];
   lastRun?: RunReport;
@@ -75,6 +83,8 @@ export interface RunReport {
   retries: number;
   failures: number;
   rateLimited: number;
+  timeouts?: number;
+  hosts?: string;
   discovered: number;
   newGames: number;
   polled: number;

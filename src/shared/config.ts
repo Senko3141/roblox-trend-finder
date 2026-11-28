@@ -5,11 +5,14 @@ export const CONFIG = {
     /** Charts for this combo are fetched every run and recorded with each snapshot (rank history). */
     primary: { device: 'computer', country: 'all' },
     /** Extra device/country combos surface games that only chart on phones or in one region. */
-    extraDevices: ['high_end_phone', 'low_end_phone', 'console', 'high_end_tablet'],
-    extraCountries: ['all', 'us', 'br', 'ph', 'id', 'mx', 'gb'],
+    extraDevices: ['high_end_phone', 'low_end_phone'],
+    extraCountries: ['all', 'us', 'br', 'ph'],
     extraEveryHours: 6,
-    /** Keyword sweeps through Roblox search find games that never chart (e.g. the 40th copy of a hit). */
-    searchEveryHours: 24,
+    /**
+     * Keyword sweeps through Roblox search find games that never chart (e.g. the 40th copy of a hit).
+     * A few keywords per run, rotating, so search load is spread out instead of bursting.
+     */
+    searchPerRun: 8,
     searchPages: 2, // 40 results per page
     searchKeywords: [
       'tycoon', 'simulator', 'incremental', 'idle', 'rng', 'obby', 'tower defense', 'battlegrounds',
@@ -22,24 +25,35 @@ export const CONFIG = {
     dynamicKeywords: 20,
   },
   polling: {
-    /** Polled every run: games with at least this CCU, or charted in the last `chartRecentHours`. */
-    hotMinPlaying: 100,
-    chartRecentHours: 72,
+    /*
+     * Roblox's games endpoint (50 games per request) tolerates roughly 10 requests a minute from one
+     * IP, so it's the scarce resource. Games found in this run's charts or searches are snapshotted
+     * for free from the listing (it includes live players and votes); the games API is used for new
+     * games, a periodic full refresh (metadata, visits, favorites), and games that aren't listed.
+     */
+    fullPollEveryHours: 3,
+    votesEveryHours: 6,
+    /** Polled through the API every run: unlisted games at or above this CCU, or charted in the last `chartRecentHours`. */
+    hotMinPlaying: 300,
+    chartRecentHours: 24,
     /** Polled every `warmEveryHours`: games with at least this CCU. */
-    warmMinPlaying: 10,
-    warmEveryHours: 3,
-    /** Below warm: once a day, and dropped entirely after `dropAfterQuietDays` (rediscovery revives them). */
-    coldEveryHours: 24,
+    warmMinPlaying: 30,
+    warmEveryHours: 2,
+    /** Below warm: every `coldEveryHours`, and dropped after `dropAfterQuietDays` quiet (rediscovery revives them). */
+    coldEveryHours: 12,
     dropAfterQuietDays: 14,
-    maxGamesPerRun: 9000,
+    maxGamesPerRun: 6000,
   },
   http: {
-    concurrency: 3,
-    minDelayMs: 120,
-    maxRetries: 5,
-    /** Stop optional work (extra discovery, search) after this long so the job fits the 15-minute runner cap. */
-    discoveryBudgetMs: 6 * 60_000,
-    totalBudgetMs: 10 * 60_000,
+    /** Starting gap between requests to one Roblox host; it grows on 429s and shrinks back on success. */
+    minGapMs: 250,
+    maxGapMs: 8000,
+    perHostConcurrency: 2,
+    maxRetries: 4,
+    timeoutMs: 12_000,
+    /** Discovery stops starting requests after this; snapshotting stops at the total budget. */
+    discoveryBudgetMs: 3.5 * 60_000,
+    totalBudgetMs: 9 * 60_000,
   },
   retention: {
     pollDays: 3, // raw 30-minute snapshots (the daily files keep hourly averages)
