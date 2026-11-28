@@ -43,15 +43,18 @@ async function main() {
   const historyHours = hist.firstSampleAt ? (hist.now.getTime() - Date.parse(hist.firstSampleAt)) / 3_600_000 : 0;
   log(`[analyze] ${metrics.size} games with recent data, ${Math.round(historyHours)}h of history`);
 
+  const aiDeadline = Date.now() + CONFIG.ai.budgetMs;
   let llm: LlmClient | null = null;
   if (argv.includes('--mock-ai')) llm = mockClient();
-  else if (!argv.includes('--no-ai') && process.env.ANTHROPIC_API_KEY) llm = anthropicClient(process.env.ANTHROPIC_API_KEY);
+  else if (!argv.includes('--no-ai') && process.env.ANTHROPIC_API_KEY) {
+    llm = anthropicClient(process.env.ANTHROPIC_API_KEY, { timeoutMs: CONFIG.ai.requestTimeoutMs, deadline: aiDeadline });
+  }
   const aiErrors: string[] = [];
 
   if (llm) {
     const todo = gamesToTag(registry, metrics, tags);
     if (todo.length) {
-      const r = await tagGames(llm, todo, tags, defs, log);
+      const r = await tagGames(llm, todo, tags, defs, log, aiDeadline);
       aiErrors.push(...r.errors);
       log(`[ai] tagged ${r.tagged}/${todo.length} games, ${r.newNiches} new niches`);
       await store.writeJson('ai/tags.json', tags);
@@ -76,7 +79,7 @@ async function main() {
     const familyLabels = new Map(families.map((f) => [f.key, f.label]));
     const todo = nichesNeedingBriefs(niches, briefs, hist.now);
     if (todo.length) {
-      aiErrors.push(...(await writeBriefs(llm, todo, briefs, (n) => briefPrompt(n, registry, metrics, tags, familyLabels), log)));
+      aiErrors.push(...(await writeBriefs(llm, todo, briefs, (n) => briefPrompt(n, registry, metrics, tags, familyLabels), log, aiDeadline)));
       await store.writeJson('ai/briefs.json', briefs, true);
     }
   }

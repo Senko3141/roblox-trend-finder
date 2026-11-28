@@ -6,6 +6,7 @@ import { CONFIG } from '../../shared/config';
 import type { Brief, BriefRecord, GameMeta, GameTags } from '../../shared/types';
 import type { GameMetrics } from '../metrics';
 import type { NicheAgg } from '../niches';
+import { mapLimit } from '../../collector/http';
 import { extractJson, type LlmClient } from './llm';
 
 const SYSTEM = `You are a senior Roblox game designer advising an experienced Roblox developer (5 years shipping multiplayer games, uses AI tools to build fast) on which niche to build in next.
@@ -94,18 +95,24 @@ export async function writeBriefs(
   briefs: Record<string, BriefRecord>,
   buildPrompt: (n: NicheAgg) => string,
   log: (msg: string) => void,
+  deadline = Infinity,
 ): Promise<string[]> {
   const errors: string[] = [];
-  for (const n of todo) {
+  if (Date.now() > deadline - 60_000) {
+    log(`[ai] not enough time left for briefs this run; ${todo.length} wait for the next run`);
+    return errors;
+  }
+  await mapLimit(todo, async (n) => {
+    const started = Date.now();
     try {
       const text = await llm.complete({ model: CONFIG.ai.briefModel, system: SYSTEM, prompt: buildPrompt(n), maxTokens: 3000 });
       const brief = extractJson<Brief>(text);
       if (!brief.headline || !Array.isArray(brief.betterVersion)) throw new Error('brief missing required fields');
       briefs[n.key] = { generatedAt: new Date().toISOString(), model: `${llm.name}:${CONFIG.ai.briefModel}`, inputsKey: briefInputsKey(n), brief };
-      log(`[ai] brief written for ${n.key}`);
+      log(`[ai] brief written for ${n.key} (${((Date.now() - started) / 1000).toFixed(0)}s)`);
     } catch (err) {
       errors.push(`brief ${n.key}: ${String(err).slice(0, 200)}`);
     }
-  }
+  }, CONFIG.ai.concurrency);
   return errors;
 }

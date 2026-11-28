@@ -7,6 +7,7 @@
 import { CONFIG } from '../../shared/config';
 import type { GameMeta, GameTags, NicheDef } from '../../shared/types';
 import type { GameMetrics } from '../metrics';
+import { mapLimit } from '../../collector/http';
 import { extractJson, type LlmClient } from './llm';
 
 const SYSTEM = `You classify Roblox games for a market-research tool used by a Roblox game developer.
@@ -69,6 +70,7 @@ export async function tagGames(
   tags: Record<string, GameTags>,
   defs: Record<string, NicheDef>,
   log: (msg: string) => void,
+  deadline = Infinity,
 ): Promise<{ tagged: number; newNiches: number; errors: string[] }> {
   const ai = CONFIG.ai;
   const errors: string[] = [];
@@ -77,8 +79,14 @@ export async function tagGames(
   const counts = new Map<string, number>();
   for (const t of Object.values(tags)) counts.set(t.niche, (counts.get(t.niche) ?? 0) + 1);
 
-  for (let i = 0; i < todo.length; i += ai.tagBatch) {
-    const batch = todo.slice(i, i + ai.tagBatch);
+  const batches: GameMeta[][] = [];
+  for (let i = 0; i < todo.length; i += ai.tagBatch) batches.push(todo.slice(i, i + ai.tagBatch));
+  // A few batches run at once. Niches created by one batch reach the prompts of batches that
+  // start after it; occasional near-duplicate niches are fine and get merged over later runs.
+  await mapLimit(batches, async (batch) => {
+    if (Date.now() > deadline - 30_000) return; // not enough time left for another call
+    const i = batches.indexOf(batch) * ai.tagBatch;
+    const started = Date.now();
     const games = batch.map((g) => ({
       id: g.id,
       name: g.name,
@@ -94,7 +102,7 @@ export async function tagGames(
       if (!Array.isArray(replies)) throw new Error('reply is not an array');
     } catch (err) {
       errors.push(`tag batch ${i / ai.tagBatch + 1}: ${String(err).slice(0, 200)}`);
-      continue;
+      return;
     }
 
     const byId = new Map(batch.map((g) => [g.id, g]));
@@ -129,7 +137,9 @@ export async function tagGames(
       counts.set(niche, (counts.get(niche) ?? 0) + 1);
       tagged++;
     }
-    log(`[ai] tagged batch ${i / ai.tagBatch + 1}: ${replies.length} replies`);
-  }
+    log(`[ai] tagged batch ${i / ai.tagBatch + 1}/${batches.length}: ${replies.length} games (${((Date.now() - started) / 1000).toFixed(0)}s)`);
+  }, ai.concurrency);
+  const skipped = todo.length - tagged;
+  if (skipped > 0 && Date.now() > deadline - 30_000) log(`[ai] time budget reached; ${skipped} games wait for the next run`);
   return { tagged, newNiches, errors };
 }

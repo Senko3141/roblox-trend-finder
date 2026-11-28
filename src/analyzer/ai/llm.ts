@@ -7,11 +7,13 @@ export interface LlmClient {
 
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
-export function anthropicClient(apiKey: string): LlmClient {
+export function anthropicClient(apiKey: string, opts: { timeoutMs: number; deadline: number }): LlmClient {
   return {
     name: 'anthropic',
     async complete({ model, system, prompt, maxTokens }) {
       for (let attempt = 0; ; attempt++) {
+        const left = opts.deadline - Date.now();
+        if (left < 15_000) throw new Error('AI time budget used up');
         const res = await fetch('https://api.anthropic.com/v1/messages', {
           method: 'POST',
           headers: {
@@ -20,7 +22,7 @@ export function anthropicClient(apiKey: string): LlmClient {
             'anthropic-version': '2023-06-01',
           },
           body: JSON.stringify({ model, max_tokens: maxTokens, system, messages: [{ role: 'user', content: prompt }] }),
-          signal: AbortSignal.timeout(120_000),
+          signal: AbortSignal.timeout(Math.min(opts.timeoutMs, left)),
         });
         if (res.ok) {
           const j = (await res.json()) as { content: { type: string; text?: string }[]; stop_reason?: string };
@@ -30,8 +32,11 @@ export function anthropicClient(apiKey: string): LlmClient {
         }
         const body = await res.text();
         const retryable = res.status === 429 || res.status === 529 || res.status >= 500;
-        if (!retryable || attempt >= 3) throw new Error(`Anthropic API ${res.status}: ${body.slice(0, 300)}`);
-        await sleep(3000 * 2 ** attempt);
+        const wait = 3000 * 2 ** attempt;
+        if (!retryable || attempt >= 3 || Date.now() + wait > opts.deadline - 15_000) {
+          throw new Error(`Anthropic API ${res.status}: ${body.slice(0, 300)}`);
+        }
+        await sleep(wait);
       }
     },
   };

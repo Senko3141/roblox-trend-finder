@@ -54,8 +54,8 @@ export const CONFIG = {
     maxRetries: 4,
     timeoutMs: 12_000,
     /** Discovery stops starting requests after this; snapshotting stops at the total budget. */
-    discoveryBudgetMs: 3.5 * 60_000,
-    totalBudgetMs: 9 * 60_000,
+    discoveryBudgetMs: 2.5 * 60_000,
+    totalBudgetMs: 7 * 60_000,
   },
   retention: {
     pollDays: 3, // raw 30-minute snapshots (the daily files keep hourly averages)
@@ -84,6 +84,13 @@ export const CONFIG = {
     briefTopNiches: 10,
     briefsPerRun: 3,
     briefMaxAgeHours: 24,
+    /**
+     * Time the AI steps may use per run (the whole job has to fit the runner's 15-minute cap).
+     * Work that doesn't fit is picked up next run: tags and briefs are cached.
+     */
+    budgetMs: Number(process.env.AI_BUDGET_MS) || 150_000,
+    concurrency: 3,
+    requestTimeoutMs: 90_000,
   },
 } as const;
 

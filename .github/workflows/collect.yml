@@ -3,11 +3,12 @@ name: Collect and publish
 on:
   schedule:
     # Every 30 minutes, off the top of the hour (scheduled runs at :00 are the most delayed).
+    # Change to '7 * * * *' for hourly if Actions minutes run short.
     - cron: '7,37 * * * *'
   workflow_dispatch:
     inputs:
       full:
-        description: 'Run the extra-device and search sweeps now'
+        description: 'Run the other-devices/countries sweep now'
         type: boolean
         default: false
 
@@ -21,11 +22,15 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  collect:
-    # ubuntu-slim: 1 vCPU container, cheapest runner, hard 15-minute cap. Set the repository
-    # variable RUNNER to ubuntu-latest if you ever need more headroom.
+  run:
+    # ubuntu-slim: 1 vCPU container, cheapest runner, hard 15-minute cap. Every step below has its
+    # own time budget so the whole job fits. Set the repository variable RUNNER to ubuntu-latest
+    # if you ever need more headroom.
     runs-on: ${{ vars.RUNNER || 'ubuntu-slim' }}
     timeout-minutes: 14
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
     env:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       # Optional: set the repository variable ROBLOX_DOMAIN (e.g. roproxy.com) if Roblox starts
@@ -39,21 +44,30 @@ jobs:
           node-version: 24
           cache: npm
 
-      - run: npm ci
+      - run: npm ci --no-audit --no-fund
 
       - name: Check out the data branch
         run: bash scripts/data-branch.sh pull
 
       - name: Collect
+        timeout-minutes: 8
         run: npm run collect -- ${{ inputs.full && '--full' || '' }}
 
+      # Saved before anything else can fail, so a snapshot is never lost.
+      - name: Save collected data
+        if: always() && hashFiles('data/registry.json.gz') != ''
+        run: bash scripts/data-branch.sh push
+
       - name: Analyze
+        id: analyze
+        timeout-minutes: 4
         run: npm run analyze
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          AI_BUDGET_MS: '150000'
 
-      - name: Save the data branch
-        if: always() && hashFiles('data/registry.json.gz') != ''
+      - name: Save AI results
+        if: steps.analyze.outcome == 'success'
         run: bash scripts/data-branch.sh push
 
       - name: Encrypt the dashboard data
@@ -68,13 +82,5 @@ jobs:
         with:
           path: dist
 
-  deploy:
-    needs: collect
-    runs-on: ${{ vars.RUNNER || 'ubuntu-slim' }}
-    timeout-minutes: 5
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
       - id: deployment
         uses: actions/deploy-pages@v5
