@@ -78,7 +78,8 @@ export async function omniSearch(http: RobloxHttp, sessionId: string, query: str
       `https://apis.roblox.com/search-api/omni-search?searchQuery=${encodeURIComponent(query)}` +
       `&sessionId=${sessionId}&pageType=all` +
       (token ? `&pageToken=${encodeURIComponent(token)}` : '');
-    const j = await http.getJson<{ searchResults?: { contentGroupType?: string; contents?: Record<string, unknown>[] }[]; nextPageToken?: string }>(url);
+    // Search is the most heavily throttled endpoint from cloud IPs: one retry, then move on.
+    const j = await http.getJson<{ searchResults?: { contentGroupType?: string; contents?: Record<string, unknown>[] }[]; nextPageToken?: string }>(url, { retries: 1 });
     assert(Array.isArray(j.searchResults), 'omni-search: missing `searchResults`');
     for (const group of j.searchResults!) {
       if (group.contentGroupType !== 'Game' || !Array.isArray(group.contents)) continue;

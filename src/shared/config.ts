@@ -12,8 +12,10 @@ export const CONFIG = {
      * Keyword sweeps through Roblox search find games that never chart (e.g. the 40th copy of a hit).
      * A few keywords per run, rotating, so search load is spread out instead of bursting.
      */
-    searchPerRun: 8,
+    searchPerRun: 3,
     searchPages: 2, // 40 results per page
+    /** Roblox throttles search hard from GitHub's servers; cap it so it can't eat the discovery budget. */
+    searchBudgetMs: 45_000,
     searchKeywords: [
       'tycoon', 'simulator', 'incremental', 'idle', 'rng', 'obby', 'tower defense', 'battlegrounds',
       'horror', 'survival', 'escape', 'roleplay', 'shooter', 'pvp', 'fps', 'racing', 'sports',

@@ -21,6 +21,8 @@ function fakeHttp(): RobloxHttp {
     notes: [] as string[],
     note() {},
     pastDeadline: () => false,
+    getDeadline: () => Infinity,
+    setDeadline() {},
     async getJson(url: string) {
       stats.requests++;
       const u = new URL(url);
@@ -60,7 +62,7 @@ describe('collector flow', () => {
     const disc = await discover(http, state, now, () => {}, { force: true });
     expect(disc.errors).toEqual([]);
     expect(disc.ranExtra).toBe(true);
-    expect(disc.searched.length).toBe(8);
+    expect(disc.searched.length).toBe(3);
     expect(disc.charts['up-and-coming'].length).toBeGreaterThan(50);
     const snap = await snapshot(http, registry, disc.found, now);
     expect(snap.newGames).toBe(fx.games.length);

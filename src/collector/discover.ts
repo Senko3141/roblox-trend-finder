@@ -121,6 +121,8 @@ export async function discover(
       searchCursor = (searchCursor + 1) % fixed.length;
     }
     let failed = 0;
+    const outerDeadline = http.getDeadline();
+    http.setDeadline(Math.min(outerDeadline, Date.now() + cfg.searchBudgetMs));
     await mapLimit(
       queue,
       async (kw) => {
@@ -133,6 +135,7 @@ export async function discover(
       },
       2,
     );
+    http.setDeadline(outerDeadline);
     log(`[collect] search: ${searched.join(', ') || 'none'} → +${found.size - before} games (${((Date.now() - t) / 1000).toFixed(1)}s)`);
   }
 

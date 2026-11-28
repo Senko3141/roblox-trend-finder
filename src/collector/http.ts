@@ -80,6 +80,10 @@ export class RobloxHttp {
     this.deadline = ms;
   }
 
+  getDeadline() {
+    return this.deadline;
+  }
+
   pastDeadline() {
     return Date.now() >= this.deadline;
   }
@@ -129,7 +133,8 @@ export class RobloxHttp {
     else if (this.logged === 9) this.opts.log?.('[http] (further request warnings suppressed; see the summary at the end)');
   }
 
-  async getJson<T>(url: string): Promise<T> {
+  async getJson<T>(url: string, opts: { retries?: number } = {}): Promise<T> {
+    const maxRetries = opts.retries ?? this.opts.maxRetries;
     const target = this.rewrite(url);
     const h = this.host(new URL(target).host);
     for (let attempt = 0; ; attempt++) {
@@ -171,7 +176,7 @@ export class RobloxHttp {
         h.nextAt = Math.max(h.nextAt, Date.now() + Math.min(20_000, 6000 * (attempt + 1)));
       }
       this.warn(`${status || 'network error'} on ${shortUrl(url)} (attempt ${attempt + 1})${status ? '' : `: ${body.slice(0, 100)}`}`);
-      if (!retryable || attempt >= this.opts.maxRetries) {
+      if (!retryable || attempt >= maxRetries) {
         this.stats.failures++;
         throw new HttpError(status, url, body);
       }
