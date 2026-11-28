@@ -1,0 +1,15 @@
+node_modules/
+dist/
+
+# Collected data lives on the `data` branch, never on main.
+data/
+.demo-data/
+
+# Payloads are generated; the plaintext one must never be committed or published.
+web/public/payload.json
+web/public/payload.enc.json
+
+*.tmp
+.env
+.env.*
+.DS_Store

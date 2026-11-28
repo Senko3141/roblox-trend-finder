@@ -1,0 +1,36 @@
+{
+  "name": "roblox-trend-finder",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Finds rising Roblox niches before they get crowded: collects chart and player-count snapshots, groups games by core loop, scores each niche's opportunity.",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "collect": "tsx src/collector/index.ts",
+    "analyze": "tsx src/analyzer/index.ts",
+    "publish-payload": "tsx src/publish/index.ts",
+    "demo": "tsx src/demo/generate.ts && tsx src/analyzer/index.ts --data .demo-data --mock-ai && tsx src/publish/index.ts --data .demo-data --plain",
+    "local": "tsx src/collector/index.ts && tsx src/analyzer/index.ts && tsx src/publish/index.ts --plain",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.3",
+    "vite": "^8.4.0",
+    "vitest": "^5.1.2"
+  }
+}
