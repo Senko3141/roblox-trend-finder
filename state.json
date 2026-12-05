@@ -1,0 +1,47 @@
+{
+  "runs": 26,
+  "dynamicKeywords": [
+    "ragdoll",
+    "ability",
+    "legends",
+    "animals",
+    "anime",
+    "anomaly",
+    "area",
+    "arms",
+    "avatar",
+    "backyard",
+    "ballistic",
+    "bike",
+    "bite",
+    "block",
+    "bloxng",
+    "bodyworn",
+    "brake",
+    "breach",
+    "build",
+    "cards"
+  ],
+  "lastRunAt": "2026-12-05T18:54:01.771Z",
+  "lastExtraDiscoveryAt": "2026-12-05T18:54:01.771Z",
+  "lastRun": {
+    "at": "2026-12-05T18:54:01.771Z",
+    "durationMs": 413599,
+    "requests": 154,
+    "retries": 21,
+    "failures": 3,
+    "rateLimited": 24,
+    "timeouts": 0,
+    "hosts": "apis: 67 req, 6×429, 0 timeouts, gap 8000ms | games: 86 req, 18×429, 0 timeouts, gap 3601ms | thumbnails: 1 req, 0×429, 0 timeouts, gap 250ms",
+    "discovered": 1902,
+    "newGames": 17,
+    "polled": 2883,
+    "errors": [
+      "search \"ability\": HTTP 429 for apis.roblox.com/search-api/omni-search: {\"errors\":[{\"code\":0,\"message\":\"\"}]}\n",
+      "search \"legends\": HTTP 429 for apis.roblox.com/search-api/omni-search: {\"errors\":[{\"code\":0,\"message\":\"\"}]}\n",
+      "search \"physics\": HTTP 429 for apis.roblox.com/search-api/omni-search: {\"errors\":[{\"code\":0,\"message\":\"\"}]}\n"
+    ]
+  },
+  "searchCursor": 27,
+  "lastSearchAt": "2026-11-30T12:10:35.006Z"
+}
