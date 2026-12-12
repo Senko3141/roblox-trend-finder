@@ -1,0 +1,752 @@
+{
+  "anime-action-rpg-combat": {
+    "key": "anime-action-rpg-combat",
+    "label": "Anime Action RPG Combat",
+    "definition": "Players fight enemies with light and heavy attacks, blocks, dashes and summoned abilities while progressing through story missions and gaining power.",
+    "createdAt": "2026-11-28T16:04:19.473Z"
+  },
+  "destructible-team-shooter": {
+    "key": "destructible-team-shooter",
+    "label": "Destructible Team Shooter",
+    "definition": "Teams of players fight over a map where walls and buildings can be destroyed, using vehicles, killstreaks and rounds that level up unlocks.",
+    "createdAt": "2026-11-28T16:04:19.473Z"
+  },
+  "step-speed-incremental": {
+    "key": "step-speed-incremental",
+    "label": "Step Speed Incremental",
+    "definition": "Players gain a speed stat by moving and spend it on multipliers, racing others through a stage that resets them on mistakes.",
+    "createdAt": "2026-11-28T16:04:19.473Z"
+  },
+  "animal-attract-incremental": {
+    "key": "animal-attract-incremental",
+    "label": "Animal Attract Incremental",
+    "definition": "Players perform a skill action to attract random animals of varying rarity, then store them to generate passive cash and unlock farther areas.",
+    "createdAt": "2026-11-28T16:04:19.473Z"
+  },
+  "base-steal-tycoon": {
+    "key": "base-steal-tycoon",
+    "label": "Base Steal Tycoon",
+    "definition": "Players steal or break for valuable brainrot-style creatures, escape guards, and place them in a base to earn passive cash that upgrades tools.",
+    "createdAt": "2026-11-28T16:04:19.473Z"
+  },
+  "co-op-heist-robbery": {
+    "key": "co-op-heist-robbery",
+    "label": "Co-op Heist Robbery",
+    "definition": "Crews plan and execute robberies on city targets while avoiding police and guards, then sell loot before a debt deadline.",
+    "createdAt": "2026-11-28T16:04:19.473Z"
+  },
+  "tap-rebirth-incremental": {
+    "key": "tap-rebirth-incremental",
+    "label": "Tap Rebirth Incremental",
+    "definition": "Players repeatedly click to earn currency, hatch pets from eggs, and rebirth for permanent multipliers while unlocking new islands.",
+    "createdAt": "2026-11-28T16:04:19.473Z"
+  },
+  "team-sports-court-sim": {
+    "key": "team-sports-court-sim",
+    "label": "Team Sports Court Sim",
+    "definition": "Players control athletes on a court in full team matches, practicing mechanics and competing in pickup-style games for progression.",
+    "createdAt": "2026-11-28T16:04:19.473Z"
+  },
+  "unit-summon-tower-defense": {
+    "key": "unit-summon-tower-defense",
+    "label": "Unit Summon Tower Defense",
+    "definition": "Players place and upgrade defensive units on a lane map to hold off waves of enemies, with bosses unlocking new units.",
+    "createdAt": "2026-11-28T16:04:19.473Z"
+  },
+  "stunt-vehicle-shooter": {
+    "key": "stunt-vehicle-shooter",
+    "label": "Stunt Vehicle Shooter",
+    "definition": "Players ride and jump vehicles to earn cash from stunts while shooting rivals, opening crates for better bikes and guns.",
+    "createdAt": "2026-11-28T16:04:19.473Z"
+  },
+  "train-zombie-survival": {
+    "key": "train-zombie-survival",
+    "label": "Train Zombie Survival",
+    "definition": "Players ride and defend a train through zombie-filled terrain, gathering resources and fighting to survive the journey with friends.",
+    "createdAt": "2026-11-28T16:04:19.473Z"
+  },
+  "tower-obby-climb": {
+    "key": "tower-obby-climb",
+    "label": "Tower Obby Climb",
+    "definition": "Players race to climb a randomly generated tower of platforms with no checkpoints, competing to reach the top first.",
+    "createdAt": "2026-11-28T16:04:19.473Z"
+  },
+  "cozy-food-tycoon": {
+    "key": "cozy-food-tycoon",
+    "label": "Cozy Food Tycoon",
+    "definition": "Players buy ingredients, run production machines, serve customers and expand a shop, upgrading machines and hiring helpers for passive income.",
+    "createdAt": "2026-11-28T16:04:19.473Z"
+  },
+  "creature-evolution-survival": {
+    "key": "creature-evolution-survival",
+    "label": "Creature Evolution Survival",
+    "definition": "Players grow and evolve a creature through food and water needs, combat abilities and seasonal content in a large shared world.",
+    "createdAt": "2026-11-28T16:04:19.474Z"
+  },
+  "random-event-last-standing": {
+    "key": "random-event-last-standing",
+    "label": "Random Event Last Standing",
+    "definition": "Players survive escalating random events generated from player-typed words, with the last player alive winning each round.",
+    "createdAt": "2026-11-28T16:04:19.474Z"
+  },
+  "monster-evasion-horror": {
+    "key": "monster-evasion-horror",
+    "label": "Monster Evasion Horror",
+    "definition": "Players hide and sneak through dark facility rooms avoiding monsters with unique behaviors while trying to survive as long as possible.",
+    "createdAt": "2026-11-28T16:04:19.474Z"
+  },
+  "assassination-contract-shooter": {
+    "key": "assassination-contract-shooter",
+    "label": "Assassination Contract Shooter",
+    "definition": "Players complete assassination contracts against specific targets using stealth and weapons, earning payouts for each successful hit.",
+    "createdAt": "2026-11-28T16:04:19.474Z"
+  },
+  "raft-survival-base-builder": {
+    "key": "raft-survival-base-builder",
+    "label": "Raft Survival Base Builder",
+    "definition": "Players gather resources at sea, build and defend a raft base, and explore islands to survive a set number of days.",
+    "createdAt": "2026-11-28T16:04:19.474Z"
+  },
+  "ball-bomb-volleyball": {
+    "key": "ball-bomb-volleyball",
+    "label": "Ball Bomb Volleyball",
+    "definition": "Players bump and spike a ball that explodes on the ground, diving to save it from falling in their zone while hitting opponents.",
+    "createdAt": "2026-11-28T16:04:19.474Z"
+  },
+  "prison-escape-stealth": {
+    "key": "prison-escape-stealth",
+    "label": "Prison Escape Stealth",
+    "definition": "Players work prison jobs, buy tools and secretly dig out of a cell block while avoiding guards and cameras before roll call.",
+    "createdAt": "2026-11-28T16:04:19.474Z"
+  },
+  "track-building-racing-tycoon": {
+    "key": "track-building-racing-tycoon",
+    "label": "Track Building Racing Tycoon",
+    "definition": "Players buy track pieces to design racetracks, then earn cash by racing on their own and others' tracks, with income that accrues offline.",
+    "createdAt": "2026-11-28T16:04:50.630Z"
+  },
+  "homing-ball-deflection-arena": {
+    "key": "homing-ball-deflection-arena",
+    "label": "Homing Ball Deflection Arena",
+    "definition": "Players block or deflect a homing ball that hunts them in an arena, eliminating others and unlocking abilities to climb ranks.",
+    "createdAt": "2026-11-28T16:04:50.630Z"
+  },
+  "prison-escape-obby": {
+    "key": "prison-escape-obby",
+    "label": "Prison Escape Obby",
+    "definition": "Players progress through a sequence of platforming stages themed as a prison breakout, reaching checkpoints and finishing the escape route.",
+    "createdAt": "2026-11-28T16:04:50.630Z"
+  },
+  "wall-climbing-sandbox": {
+    "key": "wall-climbing-sandbox",
+    "label": "Wall Climbing Sandbox",
+    "definition": "Players freely climb surfaces using physics-based grip mechanics, mostly for exploration and challenge with little progression.",
+    "createdAt": "2026-11-28T16:04:50.630Z"
+  },
+  "hide-from-parent-day-sim": {
+    "key": "hide-from-parent-day-sim",
+    "label": "Hide From Parent Day Sim",
+    "definition": "Players earn cash through small mini-games while dodging a parent's checks, hiding evidence and fooling inspections as the in-game day progresses.",
+    "createdAt": "2026-11-28T16:04:50.630Z"
+  },
+  "one-shot-sniper-ffa-arena": {
+    "key": "one-shot-sniper-ffa-arena",
+    "label": "One Shot Sniper FFA Arena",
+    "definition": "Players fight in free-for-all arenas where one-shot sniper and melee weapons compete for kill streaks, with cosmetic case rewards.",
+    "createdAt": "2026-11-28T16:04:50.630Z"
+  },
+  "open-world-sailing-rpg": {
+    "key": "open-world-sailing-rpg",
+    "label": "Open World Sailing RPG",
+    "definition": "Players sail an open ocean world, fighting, trading and completing quests to grow their ship and character power.",
+    "createdAt": "2026-11-28T16:04:50.630Z"
+  },
+  "one-block-loot-survival": {
+    "key": "one-block-loot-survival",
+    "label": "One Block Loot Survival",
+    "definition": "Players break a single starting block for loot and weapons, then fight to survive recurring night attacks.",
+    "createdAt": "2026-11-28T16:04:50.630Z"
+  },
+  "horde-defense-zombie-shooter": {
+    "key": "horde-defense-zombie-shooter",
+    "label": "Horde Defense Zombie Shooter",
+    "definition": "Players cooperate to hold off waves of zombies with limited weapons, surviving escalating horde attacks together.",
+    "createdAt": "2026-11-28T16:04:50.630Z"
+  },
+  "physics-ragdoll-fighting": {
+    "key": "physics-ragdoll-fighting",
+    "label": "Physics Ragdoll Fighting",
+    "definition": "Players fight one-on-one using physics-driven ragdoll reactions, where hits, throws and knockdowns define each match.",
+    "createdAt": "2026-11-28T16:04:50.630Z"
+  },
+  "off-road-vehicle-sandbox": {
+    "key": "off-road-vehicle-sandbox",
+    "label": "Off Road Vehicle Sandbox",
+    "definition": "Players drive and customize trucks and vehicles across a terrain map for off-roading, roleplay and casual play.",
+    "createdAt": "2026-11-28T16:04:50.630Z"
+  },
+  "mech-kaiju-wave-brawler": {
+    "key": "mech-kaiju-wave-brawler",
+    "label": "Mech Kaiju Wave Brawler",
+    "definition": "Players pilot a giant mech with ragdoll physics to fight waves of kaiju, earning scrap to upgrade and unlock new maps.",
+    "createdAt": "2026-11-28T16:04:50.630Z"
+  },
+  "ragdoll-physics-sandbox": {
+    "key": "ragdoll-physics-sandbox",
+    "label": "Ragdoll Physics Sandbox",
+    "definition": "Players damage and experiment with physics-based ragdoll dummies using a range of weapons and tools, with no fixed objective.",
+    "createdAt": "2026-11-28T16:04:50.630Z"
+  },
+  "community-block-tower-event": {
+    "key": "community-block-tower-event",
+    "label": "Community Block Tower Event",
+    "definition": "Players claim free blocks on a timer and place messages to build a shared community tower during a limited event.",
+    "createdAt": "2026-11-28T16:04:50.630Z"
+  },
+  "tactical-bomb-defuse-shooter": {
+    "key": "tactical-bomb-defuse-shooter",
+    "label": "Tactical Bomb Defuse Shooter",
+    "definition": "Teams play round-based 5v5 tactical shooter matches where players plant or defuse an objective and buy weapons with round earnings.",
+    "createdAt": "2026-11-28T16:04:50.630Z"
+  },
+  "life-sim-roleplay": {
+    "key": "life-sim-roleplay",
+    "label": "Life Sim Roleplay",
+    "definition": "Players roam a shared town customizing avatars, owning homes, and roleplaying social life scenarios with friends for fun rather than competitive goals.",
+    "createdAt": "2026-11-28T23:19:46.986Z"
+  },
+  "night-camp-resource-survival": {
+    "key": "night-camp-resource-survival",
+    "label": "Night Camp Resource Survival",
+    "definition": "Players gather resources by day to fuel and defend a shared camp from monsters that attack at night, surviving as long as possible.",
+    "createdAt": "2026-11-28T23:19:46.986Z"
+  },
+  "asymmetric-1vall-horror": {
+    "key": "asymmetric-1vall-horror",
+    "label": "Asymmetric 1vAll Horror",
+    "definition": "Players take hidden or asymmetric roles in a round where one or a few players hunt or deceive the rest, and the winning side is decided by elimination or detection.",
+    "createdAt": "2026-11-28T23:19:46.986Z"
+  },
+  "competitive-fps-duels": {
+    "key": "competitive-fps-duels",
+    "label": "Competitive FPS Duels",
+    "definition": "Players challenge each other to short first-to-N gunfight duels in small teams, winning matches to earn currency for cosmetics and weapon unlocks.",
+    "createdAt": "2026-11-28T23:19:46.986Z"
+  },
+  "co-op-horror-objective-escape": {
+    "key": "co-op-horror-objective-escape",
+    "label": "Co-op Horror Objective Escape",
+    "definition": "Players team up to complete objectives in a horror facility while dodging or fighting monsters, descending deeper with each completed set of tasks.",
+    "createdAt": "2026-11-28T23:19:46.986Z"
+  },
+  "anime-battlegrounds-pvp": {
+    "key": "anime-battlegrounds-pvp",
+    "label": "Anime Battlegrounds PvP",
+    "definition": "Players fight in anime-style melee battlegrounds using combo skills, dashes and blocks against other players for kills and ability progression.",
+    "createdAt": "2026-11-28T23:19:46.986Z"
+  },
+  "fishing-collection-sim": {
+    "key": "fishing-collection-sim",
+    "label": "Fishing Collection Sim",
+    "definition": "Players cast lines, time a catch minigame, and collect many fish variations to sell or complete collections while progressing through fishing zones.",
+    "createdAt": "2026-11-28T23:19:46.986Z"
+  },
+  "avatar-try-on-catalog": {
+    "key": "avatar-try-on-catalog",
+    "label": "Avatar Try-On Catalog",
+    "definition": "Players browse and try on large catalogs of avatar items and community outfits to preview and save looks without a competitive goal.",
+    "createdAt": "2026-11-28T23:19:46.986Z"
+  },
+  "dress-up-fashion-contest": {
+    "key": "dress-up-fashion-contest",
+    "label": "Dress Up Fashion Contest",
+    "definition": "Players build outfits from themed item sets and show them off in runway voting rounds to win popularity and rewards.",
+    "createdAt": "2026-11-28T23:19:46.986Z"
+  },
+  "rng-aura-rolling": {
+    "key": "rng-aura-rolling",
+    "label": "RNG Aura Rolling",
+    "definition": "Players repeatedly roll for randomly rarity-weighted collectibles, crafting gear and using luck boosts to chase the rarest finds.",
+    "createdAt": "2026-11-28T23:19:46.987Z"
+  },
+  "last-standing-arena-shooter": {
+    "key": "last-standing-arena-shooter",
+    "label": "Last-Standing Arena Shooter",
+    "definition": "Players fight in small shooter rounds where the last survivor wins, collecting weapons and chasing leaderboard event challenges.",
+    "createdAt": "2026-11-29T00:48:39.063Z"
+  },
+  "eerie-obby-runner": {
+    "key": "eerie-obby-runner",
+    "label": "Eerie Obby Runner",
+    "definition": "Players run and jump through atmospheric horror-themed platforming courses that punish mistakes with a constant threat.",
+    "createdAt": "2026-11-29T00:48:39.063Z"
+  },
+  "car-soccer-vehicle-sports": {
+    "key": "car-soccer-vehicle-sports",
+    "label": "Car Soccer Vehicle Sports",
+    "definition": "Players drive cars to hit a ball into goals in competitive matches, ranking up and unlocking car customizations.",
+    "createdAt": "2026-11-29T00:48:39.063Z"
+  },
+  "chapter-horror-story": {
+    "key": "chapter-horror-story",
+    "label": "Chapter Horror Story",
+    "definition": "Players progress through a linear chapter-based horror narrative, solving puzzles and avoiding threats to unlock the next chapter.",
+    "createdAt": "2026-11-29T00:48:39.063Z"
+  },
+  "garden-plot-harvest-tycoon": {
+    "key": "garden-plot-harvest-tycoon",
+    "label": "Garden Plot Harvest Tycoon",
+    "definition": "Players buy restocking seeds, plant and grow crops on plots, then harvest them for profit that accrues while offline.",
+    "createdAt": "2026-11-29T00:48:39.063Z"
+  },
+  "rotating-minigame-elimination": {
+    "key": "rotating-minigame-elimination",
+    "label": "Rotating Minigame Elimination",
+    "definition": "Large lobbies play a rotating sequence of short skill minigames, eliminating losers each round until a winner remains.",
+    "createdAt": "2026-11-29T00:48:39.063Z"
+  },
+  "drawn-vehicle-duel-physics": {
+    "key": "drawn-vehicle-duel-physics",
+    "label": "Drawn Vehicle Duel",
+    "definition": "Players draw limited-ink physics vehicles and knock opponents off or out of arenas in 1v1 duels to earn coins for upgrades.",
+    "createdAt": "2026-11-29T00:48:39.063Z"
+  },
+  "driving-license-job-sim": {
+    "key": "driving-license-job-sim",
+    "label": "Driving License Job Sim",
+    "definition": "Players pass driving tests to earn licenses, then drive jobs for cash and buy better vehicles in a town with traffic rules.",
+    "createdAt": "2026-11-29T11:52:17.105Z"
+  },
+  "night-shift-anomaly-horror": {
+    "key": "night-shift-anomaly-horror",
+    "label": "Night Shift Anomaly Horror",
+    "definition": "Players perform a service job during a night shift while spotting and avoiding non-human anomalies that appear among the customers or patients.",
+    "createdAt": "2026-11-29T11:52:17.105Z"
+  },
+  "lifeguard-rescue-sim": {
+    "key": "lifeguard-rescue-sim",
+    "label": "Lifeguard Rescue Sim",
+    "definition": "Players patrol a beach, spot and rescue drowning swimmers with rescue equipment and CPR, ranking up to faster rescue vehicles.",
+    "createdAt": "2026-11-29T11:52:17.105Z"
+  },
+  "emergency-services-roleplay": {
+    "key": "emergency-services-roleplay",
+    "label": "Emergency Services Roleplay",
+    "definition": "Players take job roles like police, medics or criminals in a large open city, responding to calls and robberies with other players.",
+    "createdAt": "2026-11-29T11:52:17.105Z"
+  },
+  "anime-summon-team-battler": {
+    "key": "anime-summon-team-battler",
+    "label": "Anime Summon Team Battler",
+    "definition": "Players roll for anime champions, build teams and battle story missions and raids to level and evolve their roster.",
+    "createdAt": "2026-11-29T11:52:17.105Z"
+  },
+  "spot-the-anomaly-horror": {
+    "key": "spot-the-anomaly-horror",
+    "label": "Spot The Anomaly Horror",
+    "definition": "Players inspect a crowd of NPC suspects to identify the one hidden anomaly, shooting wrong picks while clearing rooms or wagons.",
+    "createdAt": "2026-11-29T11:52:17.105Z"
+  },
+  "bed-wars-resource-pvp": {
+    "key": "bed-wars-resource-pvp",
+    "label": "Bed Wars Resource PvP",
+    "definition": "Teams gather resources to buy items and upgrades while trying to destroy enemy beds and eliminate rivals, with respawns ending once a bed is lost.",
+    "createdAt": "2026-11-30T02:14:08.105Z"
+  },
+  "mine-forge-craft-rpg": {
+    "key": "mine-forge-craft-rpg",
+    "label": "Mine Forge Craft RPG",
+    "definition": "Players mine ores, combine them into forged gear with varied traits, and fight enemies to enhance their equipment and grow stronger.",
+    "createdAt": "2026-11-30T02:14:08.105Z"
+  },
+  "open-world-gangster-jobs-rpg": {
+    "key": "open-world-gangster-jobs-rpg",
+    "label": "Open World Gangster Jobs RPG",
+    "definition": "Players grind city jobs and fights to level a gangster character and open loot cases for better rewards.",
+    "createdAt": "2026-11-30T02:14:08.105Z"
+  },
+  "random-roll-idle-collector": {
+    "key": "random-roll-idle-collector",
+    "label": "Random Roll Idle Collector",
+    "definition": "Players pull a lever or roll for random collectibles, stack them to generate passive income, and spend that cash on better rolls.",
+    "createdAt": "2026-11-30T02:14:08.105Z"
+  },
+  "card-pack-opening-collection": {
+    "key": "card-pack-opening-collection",
+    "label": "Card Pack Opening Collection",
+    "definition": "Players open random card packs to build sets of rarity-tiered cards and trade them with others to complete collections.",
+    "createdAt": "2026-11-30T02:14:08.105Z"
+  },
+  "rhythm-note-hit-performance": {
+    "key": "rhythm-note-hit-performance",
+    "label": "Rhythm Note Hit Performance",
+    "definition": "Players hit falling notes in timed song charts to perform their part in multiplayer music, competing for solo spotlight moments.",
+    "createdAt": "2026-11-30T02:14:08.105Z"
+  },
+  "anime-crew-mining-incremental": {
+    "key": "anime-crew-mining-incremental",
+    "label": "Anime Crew Mining Incremental",
+    "definition": "Players mine ore with summoned anime characters, levelling, enchanting and rolling for stronger crew members to multiply damage and unlock new zones.",
+    "createdAt": "2026-11-30T02:14:08.108Z"
+  },
+  "video-creation-social-feed": {
+    "key": "video-creation-social-feed",
+    "label": "Video Creation Social Feed",
+    "definition": "Players film and edit their own short movies and watch an endless community feed of videos, with no competitive goal.",
+    "createdAt": "2026-11-30T02:14:08.109Z"
+  },
+  "trivia-name-duel-party": {
+    "key": "trivia-name-duel-party",
+    "label": "Trivia Name Duel Party",
+    "definition": "Players name as many answers as possible in a short timed round, scoring rarer answers higher, and duel others for cash rewards.",
+    "createdAt": "2026-11-30T02:14:08.109Z"
+  },
+  "pollen-collect-companion-sim": {
+    "key": "pollen-collect-companion-sim",
+    "label": "Pollen Collect Companion Sim",
+    "definition": "Players gather a resource with a growing group of companions, spend it to expand their base, and advance through NPC quests and zone exploration.",
+    "createdAt": "2026-12-01T20:54:35.405Z"
+  },
+  "chaotic-team-soccer-brawl": {
+    "key": "chaotic-team-soccer-brawl",
+    "label": "Chaotic Team Soccer Brawl",
+    "definition": "Teams play a physical soccer match where combat and gadgets are allowed, with the loop centered on scoring goals through chaotic tackles.",
+    "createdAt": "2026-12-01T20:54:35.408Z"
+  },
+  "pickup-cleaning-collection-sim": {
+    "key": "pickup-cleaning-collection-sim",
+    "label": "Pickup Cleaning Collection Sim",
+    "definition": "Players clean up scattered objects in themed maps for income and rare finds, with the loop focused on tidying tasks and collection.",
+    "createdAt": "2026-12-01T20:54:35.408Z"
+  },
+  "military-build-tycoon-pvp": {
+    "key": "military-build-tycoon-pvp",
+    "label": "Military Build Tycoon PvP",
+    "definition": "Players buy and place build pieces to grow a military base for passive cash, unlock stronger arsenals through rebirths, and fight rival bases.",
+    "createdAt": "2026-12-05T19:01:29.958Z"
+  },
+  "exam-cheating-stealth": {
+    "key": "exam-cheating-stealth",
+    "label": "Exam Cheating Stealth",
+    "definition": "Players secretly cheat during timed exam rounds while avoiding a watching authority figure, earning rewards for undetected answers.",
+    "createdAt": "2026-12-05T19:01:29.958Z"
+  },
+  "plot-block-building-sandbox": {
+    "key": "plot-block-building-sandbox",
+    "label": "Plot Block Building Sandbox",
+    "definition": "Players build freely on personal plots with block and furniture libraries, saving and sharing creations without a competitive goal.",
+    "createdAt": "2026-12-05T19:01:29.958Z"
+  },
+  "ability-crafting-arena-pvp": {
+    "key": "ability-crafting-arena-pvp",
+    "label": "Ability Crafting Arena PvP",
+    "definition": "Players combine unlocked elemental fundamentals into custom abilities and use them in arena fights to earn currency and climb rankings.",
+    "createdAt": "2026-12-05T19:01:29.959Z"
+  },
+  "button-trap-escape-party": {
+    "key": "button-trap-escape-party",
+    "label": "Button Trap Escape",
+    "definition": "Players press buttons in a small enclosed room to find the exit while some buttons trigger traps.",
+    "createdAt": "2026-12-05T19:02:01.673Z"
+  },
+  "boat-build-treasure-hunt": {
+    "key": "boat-build-treasure-hunt",
+    "label": "Boat Build Treasure Hunt",
+    "definition": "Players construct a ship from building parts, sail it to find treasure, and spend the gold earned on bigger builds and upgrades.",
+    "createdAt": "2026-12-05T19:02:01.673Z"
+  },
+  "winter-mountain-freeride-sandbox": {
+    "key": "winter-mountain-freeride-sandbox",
+    "label": "Winter Mountain Freeride Sandbox",
+    "definition": "Players ride skis, snowboards and vehicles down a large mountain map for tricks, races and exploration with little fixed progression.",
+    "createdAt": "2026-12-05T19:02:01.673Z"
+  },
+  "liminal-hallway-exploration-horror": {
+    "key": "liminal-hallway-exploration-horror",
+    "label": "Liminal Hallway Exploration Horror",
+    "definition": "Players wander an endless maze of eerie liminal spaces to discover secrets and unsettling sights with minimal threat or combat.",
+    "createdAt": "2026-12-05T19:02:01.673Z"
+  },
+  "stage-obby-platforming": {
+    "key": "stage-obby-platforming",
+    "label": "Stage Obby Platforming",
+    "definition": "Players move through a sequence of platforming stages with checkpoints or races, often with gimmicks that change the player or environment.",
+    "createdAt": "2026-12-05T19:02:01.673Z"
+  },
+  "open-town-ffa-brawl": {
+    "key": "open-town-ffa-brawl",
+    "label": "Open Town FFA Brawl",
+    "definition": "Players roam an open town with parkour and fight free-for-all melee against random players, with roleplay as a side activity.",
+    "createdAt": "2026-12-05T19:02:01.673Z"
+  },
+  "timed-drawing-vote-contest": {
+    "key": "timed-drawing-vote-contest",
+    "label": "Timed Drawing Vote Contest",
+    "definition": "Players draw on timed prompts with advanced tools and other players vote on the results to crown a winner.",
+    "createdAt": "2026-12-05T19:02:01.673Z"
+  },
+  "plane-crash-destruction-sandbox": {
+    "key": "plane-crash-destruction-sandbox",
+    "label": "Plane Crash Destruction Sandbox",
+    "definition": "Players fly and deliberately crash aircraft to experience soft-body physics damage and destructible buildings with no set goal.",
+    "createdAt": "2026-12-05T19:02:01.673Z"
+  },
+  "timebomb-hot-potato-duel": {
+    "key": "timebomb-hot-potato-duel",
+    "label": "Timebomb Hot Potato Duel",
+    "definition": "Players pass or hold a ticking bomb in short timed duels, eliminating players when the bomb explodes until a winner remains.",
+    "createdAt": "2026-12-05T19:02:01.673Z"
+  },
+  "parkour-chase-survival": {
+    "key": "parkour-chase-survival",
+    "label": "Parkour Chase Survival",
+    "definition": "Players run, climb and parkour across maps to evade relentless chasing monsters, surviving as long as possible for time-based rewards.",
+    "createdAt": "2026-12-06T00:58:05.493Z"
+  },
+  "lucky-block-kick-tycoon": {
+    "key": "lucky-block-kick-tycoon",
+    "label": "Lucky Block Kick Tycoon",
+    "definition": "Players kick lucky blocks to roll brainrot creatures, then place them on a plot to earn passive cash that buys stronger kicks.",
+    "createdAt": "2026-12-06T08:50:12.391Z"
+  },
+  "pc-build-ai-training-sim": {
+    "key": "pc-build-ai-training-sim",
+    "label": "PC Build AI Training Sim",
+    "definition": "Players assemble computer hardware by hand, train an AI model and earn cash from its test results while scaling up to larger data centers.",
+    "createdAt": "2026-12-06T08:50:12.391Z"
+  },
+  "open-world-bike-stunt-cash": {
+    "key": "open-world-bike-stunt-cash",
+    "label": "Open World Bike Stunts",
+    "definition": "Players ride bikes across an open map, chaining tricks, crashes and near misses into cash while evading police wanted levels.",
+    "createdAt": "2026-12-06T08:50:12.391Z"
+  },
+  "water-fill-upgrade-incremental": {
+    "key": "water-fill-upgrade-incremental",
+    "label": "Water Fill Upgrade Incremental",
+    "definition": "Players upgrade water tools and house appliances to flood rooms progressively, unlocking new areas as they fill more of the building.",
+    "createdAt": "2026-12-06T08:50:12.391Z"
+  },
+  "grab-throw-troll-party": {
+    "key": "grab-throw-troll-party",
+    "label": "Grab Throw Troll Party",
+    "definition": "Players grab, fling and trap other players on a shared tower, earning streaks and badges for knocking rivals off or helping them up.",
+    "createdAt": "2026-12-06T08:50:12.391Z"
+  },
+  "punch-capture-pet-army": {
+    "key": "punch-capture-pet-army",
+    "label": "Punch Capture Pet Army",
+    "definition": "Players punch wild pets to fight, recruit them into an army and earn cash from pets at home while defeating bosses to unlock zones.",
+    "createdAt": "2026-12-06T08:50:12.391Z"
+  },
+  "vehicle-chase-monster-survival": {
+    "key": "vehicle-chase-monster-survival",
+    "label": "Vehicle Chase Monster Survival",
+    "definition": "Players drive or ride through a hostile map while monsters chase them, surviving as long as possible and earning rewards for distance or kills.",
+    "createdAt": "2026-12-06T17:54:24.892Z"
+  },
+  "energy-generator-tycoon": {
+    "key": "energy-generator-tycoon",
+    "label": "Energy Generator Tycoon",
+    "definition": "Players start with manual generation, sell the output and buy progressively larger generators to grow passive income toward ever-bigger power plants.",
+    "createdAt": "2026-12-06T17:54:24.892Z"
+  },
+  "puzzle-stage-collection": {
+    "key": "puzzle-stage-collection",
+    "label": "Puzzle Stage Collection",
+    "definition": "Players work through a long ordered set of puzzle levels, solving each to unlock the next with difficulty steadily rising.",
+    "createdAt": "2026-12-06T17:54:24.892Z"
+  },
+  "build-defense-wave-survival": {
+    "key": "build-defense-wave-survival",
+    "label": "Build Defense Wave Survival",
+    "definition": "Players construct a base from free-form building pieces and survive escalating rounds of enemy waves that attack the structure.",
+    "createdAt": "2026-12-06T17:54:24.893Z"
+  },
+  "nation-conquest-strategy": {
+    "key": "nation-conquest-strategy",
+    "label": "Nation Conquest Strategy",
+    "definition": "Players command a nation on a world map, managing economy and armies to capture territory and dominate rival players.",
+    "createdAt": "2026-12-06T17:54:24.893Z"
+  },
+  "forge-sell-incremental-sim": {
+    "key": "forge-sell-incremental-sim",
+    "label": "Forge Sell Incremental Sim",
+    "definition": "Players craft items manually, sell them to buyers and hire automation to scale production into passive income.",
+    "createdAt": "2026-12-06T17:54:24.893Z"
+  },
+  "party-venue-crowd-tycoon": {
+    "key": "party-venue-crowd-tycoon",
+    "label": "Party Venue Crowd Tycoon",
+    "definition": "Players build and decorate an event venue, book entertainment and sell tickets to grow a crowd that generates passive cash.",
+    "createdAt": "2026-12-07T00:12:19.229Z"
+  },
+  "auto-repair-shop-sim": {
+    "key": "auto-repair-shop-sim",
+    "label": "Auto Repair Shop Sim",
+    "definition": "Players accept customer repair jobs, fix and modify vehicles, and earn cash to buy rarer cars.",
+    "createdAt": "2026-12-07T00:12:19.229Z"
+  },
+  "drag-racing-tuning-sim": {
+    "key": "drag-racing-tuning-sim",
+    "label": "Drag Racing Tuning Sim",
+    "definition": "Players tune and customize cars for timed straight-line drag races, improving reaction and acceleration times to win against friends.",
+    "createdAt": "2026-12-07T00:12:19.229Z"
+  },
+  "item-drop-pillar-brawl": {
+    "key": "item-drop-pillar-brawl",
+    "label": "Item Drop Pillar Brawl",
+    "definition": "Players on separate platforms receive random build items on a timer, bridging and knocking rivals into the void until one player remains.",
+    "createdAt": "2026-12-07T00:12:19.229Z"
+  },
+  "slide-distance-incremental": {
+    "key": "slide-distance-incremental",
+    "label": "Slide Distance Incremental",
+    "definition": "Players ride a vehicle or object along a long course, gaining stats from each run to slide farther and earn wins for rebirths and pets.",
+    "createdAt": "2026-12-07T00:12:19.230Z"
+  },
+  "colony-expansion-raid-sim": {
+    "key": "colony-expansion-raid-sim",
+    "label": "Colony Expansion Raid Sim",
+    "definition": "Players grow a colony by gathering food and hatching units, then raid or defend against rival colonies to earn upgrade currency.",
+    "createdAt": "2026-12-07T00:12:19.230Z"
+  },
+  "hide-and-seek-block-hunt": {
+    "key": "hide-and-seek-block-hunt",
+    "label": "Hide and Seek Block Hunt",
+    "definition": "Hiders break and reshape blocks to conceal themselves while seekers hunt them with weapons before a timer runs out.",
+    "createdAt": "2026-12-07T07:57:48.476Z"
+  },
+  "kit-destructible-arena-pvp": {
+    "key": "kit-destructible-arena-pvp",
+    "label": "Kit Destructible Arena PvP",
+    "definition": "Players pick combat kits and fight in arenas where terrain can be destroyed, restocking abilities with each kill.",
+    "createdAt": "2026-12-07T07:57:48.476Z"
+  },
+  "emergency-dispatch-management": {
+    "key": "emergency-dispatch-management",
+    "label": "Emergency Dispatch Management",
+    "definition": "Players receive emergency calls and assign limited budgeted response units to resolve them.",
+    "createdAt": "2026-12-07T07:57:48.476Z"
+  },
+  "storage-auction-loot-flip": {
+    "key": "storage-auction-loot-flip",
+    "label": "Storage Auction Loot Flip",
+    "definition": "Players bid on unseen storage lockers, haul the contents away and sell the items for profit.",
+    "createdAt": "2026-12-07T07:57:48.477Z"
+  },
+  "merge-animal-idle-tycoon": {
+    "key": "merge-animal-idle-tycoon",
+    "label": "Merge Animal Idle Tycoon",
+    "definition": "Players buy and merge animals into rarer tiers whose eggs or output convert to passive cash that funds further merges and expansion.",
+    "createdAt": "2026-12-08T19:51:25.017Z"
+  },
+  "zombie-city-loot-escape": {
+    "key": "zombie-city-loot-escape",
+    "label": "Zombie City Loot Escape",
+    "definition": "Players scavenge a city for supplies, build defenses and survive zombie attacks while working toward an escape objective.",
+    "createdAt": "2026-12-08T19:51:25.017Z"
+  },
+  "ability-cue-sports-pvp": {
+    "key": "ability-cue-sports-pvp",
+    "label": "Ability Cue Sports PvP",
+    "definition": "Players compete in billiards-style matches where rolled abilities and cue unlocks alter shots to win against opponents and climb ranks.",
+    "createdAt": "2026-12-08T19:51:25.017Z"
+  },
+  "idle-store-management-sim": {
+    "key": "idle-store-management-sim",
+    "label": "Idle Store Management Sim",
+    "definition": "Players stock shelves, serve customers at a register and open packs to grow a shop whose sales generate income for expansion and hires.",
+    "createdAt": "2026-12-08T19:51:25.018Z"
+  },
+  "wasteland-scavenge-vehicle-survival": {
+    "key": "wasteland-scavenge-vehicle-survival",
+    "label": "Wasteland Scavenge Vehicle Survival",
+    "definition": "Players scavenge a procedurally generated wasteland for fuel and parts to repair and run a vehicle while surviving zombies and the environment.",
+    "createdAt": "2026-12-08T19:51:25.018Z"
+  },
+  "open-world-vehicle-racing-collection": {
+    "key": "open-world-vehicle-racing-collection",
+    "label": "Open World Vehicle Collection",
+    "definition": "Players collect, customize and race vehicles across a large open world to earn money for buying more cars.",
+    "createdAt": "2026-12-09T04:48:06.523Z"
+  },
+  "door-minigame-run-survival": {
+    "key": "door-minigame-run-survival",
+    "label": "Door Minigame Run Survival",
+    "definition": "Players step through doors into random short minigames and must survive each one to return to the starting point.",
+    "createdAt": "2026-12-09T04:48:06.523Z"
+  },
+  "open-world-mmo-rpg": {
+    "key": "open-world-mmo-rpg",
+    "label": "Open World MMO RPG",
+    "definition": "Players explore a large open world, complete quests and fight enemies to level a character and gear up.",
+    "createdAt": "2026-12-09T18:55:06.876Z"
+  },
+  "party-minigame-duel-rounds": {
+    "key": "party-minigame-duel-rounds",
+    "label": "Party Minigame Duel Rounds",
+    "definition": "Players face off in a first-to-N series of varied short minigames, with duel-style matches between one to six players.",
+    "createdAt": "2026-12-09T18:55:06.876Z"
+  },
+  "hidden-base-search-sim": {
+    "key": "hidden-base-search-sim",
+    "label": "Hidden Base Search Sim",
+    "definition": "Players search a map for hidden bases using energy and radars, raiding or escaping owners while completing a collection index.",
+    "createdAt": "2026-12-09T18:55:06.876Z"
+  },
+  "glass-bridge-grab-race": {
+    "key": "glass-bridge-grab-race",
+    "label": "Glass Bridge Grab Race",
+    "definition": "Players cross a fragile tile bridge racing to the end while grabbing and throwing rivals off it.",
+    "createdAt": "2026-12-10T08:18:14.619Z"
+  },
+  "rated-chess-board-game": {
+    "key": "rated-chess-board-game",
+    "label": "Rated Chess Matches",
+    "definition": "Players play rated turn-based chess matches against people and bots, with puzzles and analysis tools supporting climbing ranks.",
+    "createdAt": "2026-12-10T08:18:14.619Z"
+  },
+  "farm-machinery-hauling-sim": {
+    "key": "farm-machinery-hauling-sim",
+    "label": "Farm Machinery Hauling Sim",
+    "definition": "Players grow crops and drive farm and construction machinery to haul goods for sale, buying bigger machines with the profits.",
+    "createdAt": "2026-12-10T08:18:14.619Z"
+  },
+  "weapon-melee-battleground-pvp": {
+    "key": "weapon-melee-battleground-pvp",
+    "label": "Weapon Melee Battleground PvP",
+    "definition": "Players duel in melee arenas with weapons, parrying, dodging and ultimates to win fights and climb rankings.",
+    "createdAt": "2026-12-11T02:03:09.780Z"
+  },
+  "pet-hatch-raise-collection-rpg": {
+    "key": "pet-hatch-raise-collection-rpg",
+    "label": "Pet Hatch Raise Collection RPG",
+    "definition": "Players hatch eggs, raise and collect many creature species while exploring worlds and customizing a home base.",
+    "createdAt": "2026-12-11T02:03:09.780Z"
+  },
+  "open-world-military-shooter": {
+    "key": "open-world-military-shooter",
+    "label": "Open World Military Shooter",
+    "definition": "Players complete team-based military objectives across large open maps with loadouts, vehicles and a base that earns offline income.",
+    "createdAt": "2026-12-11T02:03:09.780Z"
+  },
+  "element-combine-recipe-discovery": {
+    "key": "element-combine-recipe-discovery",
+    "label": "Element Combine Recipe Discovery",
+    "definition": "Players drag items together to discover new crafted results and unlock tiers of combinations.",
+    "createdAt": "2026-12-11T02:03:09.780Z"
+  },
+  "fluid-physics-sandbox": {
+    "key": "fluid-physics-sandbox",
+    "label": "Fluid Physics Sandbox",
+    "definition": "Players spray, dig and build with simulated fluids and materials in a free-form physics world with no goals.",
+    "createdAt": "2026-12-11T02:03:09.780Z"
+  },
+  "claim-plot-buy-tycoon": {
+    "key": "claim-plot-buy-tycoon",
+    "label": "Claim Plot Buy Tycoon",
+    "definition": "Players claim a personal plot and buy purchasable buildings and upgrades that generate passive income.",
+    "createdAt": "2026-12-11T02:03:09.780Z"
+  }
+}

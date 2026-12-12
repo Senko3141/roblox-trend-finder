@@ -1,0 +1,49 @@
+{
+  "runs": 40,
+  "dynamicKeywords": [
+    "build",
+    "bike",
+    "block",
+    "dont",
+    "make",
+    "pixel",
+    "ability",
+    "advanced",
+    "animals",
+    "anime",
+    "area",
+    "barangay",
+    "brake",
+    "brother",
+    "burn",
+    "candy",
+    "cast",
+    "chessbox",
+    "clean",
+    "country"
+  ],
+  "lastRunAt": "2026-12-12T09:21:35.137Z",
+  "lastExtraDiscoveryAt": "2026-12-12T09:21:35.137Z",
+  "lastRun": {
+    "at": "2026-12-12T09:21:35.137Z",
+    "durationMs": 419155,
+    "requests": 155,
+    "retries": 21,
+    "failures": 3,
+    "rateLimited": 24,
+    "timeouts": 0,
+    "hosts": "apis: 68 req, 6×429, 0 timeouts, gap 8000ms | games: 86 req, 18×429, 0 timeouts, gap 3872ms | thumbnails: 1 req, 0×429, 0 timeouts, gap 250ms",
+    "discovered": 1944,
+    "newGames": 52,
+    "polled": 3341,
+    "errors": [
+      "search \"bike\": HTTP 429 for apis.roblox.com/search-api/omni-search: {\"errors\":[{\"code\":0,\"message\":\"\"}]}\n",
+      "search \"ability\": HTTP 429 for apis.roblox.com/search-api/omni-search: {\"errors\":[{\"code\":0,\"message\":\"\"}]}\n",
+      "search \"zombie\": HTTP 429 for apis.roblox.com/search-api/omni-search: {\"errors\":[{\"code\":0,\"message\":\"\"}]}\n",
+      "games: 0 batches failed, 2 skipped for time, of 70",
+      "votes: 0 batches failed, 12 skipped for time, of 12"
+    ]
+  },
+  "searchCursor": 41,
+  "lastSearchAt": "2026-12-11T17:57:39.235Z"
+}

@@ -1,0 +1,1901 @@
+{
+  "genre:obby-and-platformer/runner": {
+    "generatedAt": "2026-11-28T21:16:20.310Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10771421858,10774734238,5385674359,7877723741,4044579438|steady",
+    "brief": {
+      "headline": "Original rhythm-runner with fair physics: leaders are copies with weak ratings",
+      "whyNow": "The niche holds 38,466 players across only 7 games, and nothing new has launched in the last 14 days. DONT SPLASH alone holds 65% of the players. The three Geometry Dash-style games (GD 2.2, Beat Bounce, Dash World) add up to about 9,390 CCU (roughly 24% of the niche) with like ratios of only 60–72%, which fits the 78th-percentile quality gap. 79% of players are in games under 60 days old, so the audience moves to whatever is fresh. Growth figures are n/a, so I can't confirm a trend.",
+      "playerFantasy": "Mastering a fast, readable run through a hazard-filled course, either to the beat or while fleeing something, and then showing off or racing others.",
+      "leadersShare": [
+        "Most borrow a known IP or aesthetic: Geometry Dash (3 games), Subway Surfers, and Poolrooms/House of the Locust for DONT SPLASH",
+        "Descriptions are short and read as feature lists (e.g. '22 main levels, 1000+ online levels, build and share your own')",
+        "Player caps vary widely (6, 10, 20, 32, 50), so the format is not settled",
+        "Most games update often: 4 of 7 were updated within a day, and DONT SPLASH and Dash World were updated today",
+        "Most games are not clones of each other: there are no name-template clone families, so the field is wide open to a distinct entry"
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: the Geometry Dash clones' low like ratios (GD 2.2 at 60%, Dash World at 64%, Beat Bounce at 72%) point to input-timing, physics fidelity or level-quality problems. Beat Bounce's plea 'please provide feedback rather than disliking' suggests players are already voting it down.",
+        "Hypothesis: GD 2.2 is capped at 6 players and Beat Bounce leans on user levels, so the social layer is thin and discovery of good levels is probably poor.",
+        "Hypothesis: Cart Ride's 91 days without an update and 61% like ratio (despite 64.1 favorites per 1k visits) suggest an old game coasting on its list position, which is a retention gap.",
+        "Hypothesis: Bobsled has a 97% like ratio but only 1,344 CCU, so a well-liked run loop is not reaching players. Discovery and hooks look weak rather than the gameplay."
+      ],
+      "betterVersion": [
+        "Build an original rhythm-platformer with frame-accurate, music-synced input and a latency calibration step, since timing complaints are the likely cause of the 60–64% ratios.",
+        "Ship 8–10 polished hand-made levels with checkpoints and practice mode instead of '1000+' unfiltered levels.",
+        "Add ghost races of friends and the top run on each level, so the 50-player cap is used for visible competition without needing a full lobby.",
+        "Run a daily or weekly rotating level with a leaderboard, to bring back the players who follow whatever is new.",
+        "Offer level creation with a curated feed (a 'top rated this week' tab and a minimum playthrough check before publishing).",
+        "Keep sessions short: 60–90 second runs with instant respawn, and clear progress shown after each attempt."
+      ],
+      "differentiators": [
+        "Original art, music and icons rather than Geometry Dash look-alikes, which also lowers takedown risk.",
+        "A hybrid mode like Bobsled's 'win boost' plus a rhythm run: a short, high-reward finish moment that players can share.",
+        "A liminal or horror-tinged theme layered on a rhythm runner, borrowing the atmosphere that works for DONT SPLASH without copying it.",
+        "Active-update cadence from day one with visible patch notes, since the leaders are updated daily."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Auto-run character controller with tight, deterministic jump/flip/fly modes",
+          "Beat-synced obstacle and level data format",
+          "Checkpoints, practice mode and instant respawn",
+          "Level select with progress saving",
+          "Ghost replays and per-level leaderboards",
+          "Basic cosmetics (icons/trails) and monetisation"
+        ],
+        "timeToMvp": "5–7 weeks for 1–2 devs (a level editor and sharing would add 3–4 weeks)"
+      },
+      "risks": [
+        "IP exposure: three leaders are openly based on Geometry Dash and one on Subway Surfers, so copying their look invites takedowns. Stay original.",
+        "Concentration: one game holds 65% of players, so the niche may be driven by a single trend and not by wider demand. Growth figures are n/a, so I can't tell whether it is rising or fading.",
+        "Rhythm precision is hard on Roblox because of client/server latency and mobile input, so it needs real testing before launch.",
+        "A better version might still be ignored if the 79% of players in games under 60 days old keep rotating to the next new thing."
+      ],
+      "verdict": "build",
+      "verdictReason": "The quality gap is large, no one has launched recently and no clone families exist, so a polished original rhythm-runner can still take share early."
+    }
+  },
+  "genre:shooter/general": {
+    "generatedAt": "2026-11-28T15:05:42.902Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10774753641,10773150670,2647834887|early-wave",
+    "brief": {
+      "headline": "Premise-driven 'sim' shooters are exploding; no clones yet",
+      "whyNow": "36,016 players are spread over just 3 active games, and 99% of them are in games under 60 days old. Silent Killer Simulator (23 days old) has 28,062 CCU, a 78% share, and Realistic Hunting (33 days old) has 7,467. There are no clone families and no new games in the last 14 days, which fits openness at 71 and momentum at 70. Demand sits at only the 42nd percentile, so this is two hits rather than a proven category.",
+      "playerFantasy": "Play a grounded, role-based specialist (hitman, hunter) where patience, tools and a single well-placed shot matter, not a twitch arena shooter.",
+      "leadersShare": [
+        "Both new leaders sell a concrete real-world role ('Hitman simulation', 'open-world hunting') rather than a generic gun game.",
+        "Both are less than 35 days old and updated today (daysSinceUpdate 0), so they are being actively live-ops'd.",
+        "Both use a slow, deliberate, stealth/tracking style of shooting, not arena PvP: 'specific targets', 'wind and noise', 'blood trails'.",
+        "Both have a progression/purchase layer: contracts and equipment, or rifles, attachments and trophies.",
+        "Favorites per 1k visits are similar (6.2 and 5.5), suggesting players bookmark them to return, not just sample them."
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: Silent Killer's 77% like ratio, against Hunting's 95%, points to friction or repetition in the contract loop, or to its 25-player servers undercutting the stealth fantasy.",
+        "Hypothesis: Realistic Hunting's 8-player cap and open-world format may leave little endgame beyond trophy collecting, which is a retention risk once the novelty fades.",
+        "Hypothesis: neither description mentions competitive modes, ranked play or a social meta, so group play looks like a gap.",
+        "The third game (MM2 Aim Trainer, 2000 days old, last updated 592 days ago, 1 max player) shows no one is serving the practice/skill-expression niche well, though its 22.9 favorites per 1k visits suggests demand for it."
+      ],
+      "betterVersion": [
+        "Pick a third grounded-role fantasy that nobody has taken (e.g. sniper/overwatch, bounty tracker, wildlife-photography-with-a-rifle, or a heist marksman) and make the role the title and thumbnail, as the leaders do.",
+        "Build a tight 5–10 minute loop: brief or target, scouting and tool choice, a single decisive shot, an evaluated result with payout. This keeps the high-skill moment central.",
+        "Use small servers (4–8 players) with instanced contracts, so stealth or tracking isn't ruined by crowding, as it may be at 25 players.",
+        "Make ballistics matter: bullet drop, wind or sound propagation, with a short pre-shot readout. This gives skill expression that casual shooters lack.",
+        "Add a progression layer beyond cosmetics: weapon attachments, gadget unlocks and harder contract modifiers with leaderboards.",
+        "Ship a short practice range with scored drills to pick up the aim-trainer demand."
+      ],
+      "differentiators": [
+        "Co-op roles (spotter plus shooter) that turn a solo sim into a social one.",
+        "Daily or weekly seeded contracts with shared leaderboards, giving a reason to return that neither leader mentions.",
+        "A replay or kill-cam of the shot, which is highly shareable and works as free marketing.",
+        "Strong premise-to-thumbnail clarity, with a single hero fantasy per game."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Server-authoritative ballistics (drop, hit detection, optional wind)",
+          "Contract/target generation with a result screen",
+          "Weapon and gadget loadout with an unlock economy",
+          "Small-server matchmaking and instanced maps (1–2 maps)",
+          "AI targets or NPC behaviours (patrols, awareness)",
+          "Datastore progression and a currency shop",
+          "Practice range"
+        ],
+        "timeToMvp": "5–8 weeks for 1–2 devs"
+      },
+      "risks": [
+        "78% of players sit in one game, so the niche may be a single outlier hit (the 'simulator' branding) rather than a lasting category; the data has no growth trend (24h and 7d are n/a).",
+        "Demand is only at the 42nd percentile, so the audience may be narrower than the 36k CCU suggests.",
+        "The leaders update daily, so they can absorb any feature you copy-pitch quickly.",
+        "A bad hit-detection or anti-exploit setup would sink a shooter fast, and server-authoritative ballistics add cost."
+      ],
+      "verdict": "build",
+      "verdictReason": "Openness 71, zero clones and a fresh, roleplay-driven pair of hits make an early, better-made third premise attractive, as long as you build around a distinct fantasy and not a generic shooter."
+    }
+  },
+  "genre:roleplay-and-avatar-sim/life": {
+    "generatedAt": "2026-11-28T16:05:14.363Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "1686885941,3240075297,4839802560,88070565,6774320049|steady",
+    "brief": {
+      "headline": "Huge demand, one giant incumbent, and almost no new entrants challenging it",
+      "whyNow": "The niche has 914,728 players across 25 games, and demand sits at the 99th percentile. Brookhaven alone holds 66% of that (600,807 CCU), and no game has launched in the last 14 days, so new entrants are rare. Quality gap is 68 but openness is only 39, so it is a hard market to crack. The opening is in the differentiated sub-corners: Dubai (750 days old, 26k CCU), Mukbang (240 days, 20k CCU, 93% likes) and San Diego (265 days, 18k CCU) all broke through recently with a specific hook.",
+      "playerFantasy": "To live a believable alternate life with friends, as a family member, a worker, or a character in a specific setting, without any goals imposed on them.",
+      "leadersShare": [
+        "Open-world city or neighborhood hub with houses, cars and jobs as the base kit (Brookhaven, Berry Avenue, Dubai, San Diego)",
+        "Server caps of 25 to 50 players (Bloxburg is the outlier at 12), which keeps roleplay scenes social",
+        "Frequent updates: 5 of 8 leaders updated within 2 days, and Dubai the same day",
+        "Descriptions sell identity and role choice (student, police, criminal, parent, pet owner) rather than mechanics",
+        "Newer breakouts attach a distinct theme to the base kit: pets in Dubai, mukbang/ASMR recording, GTA-style crime in San Diego"
+      ],
+      "likelyWeaknesses": [
+        "Brookhaven and Berry Avenue have only 0.3 and 0.4 favorites per 1k visits against 3.2 to 3.9 for LifeTogether and Dubai. This suggests huge casual traffic with little attachment or return intent, so there may be few long-term progression hooks.",
+        "Like ratios of 85 to 86% on the biggest games versus 90 to 93% on newer ones hint at friction such as crowding, trolling or stale content in the incumbents. This is a hypothesis only.",
+        "Descriptions list roles and items but no persistence beyond houses and cars, so family, pet or story continuity may be shallow and mostly improvised by players.",
+        "Leaders lean on a copy of the same city template, so a specific setting or fantasy may be underserved."
+      ],
+      "betterVersion": [
+        "Pick one strong life-sim theme and build deep systems for it, rather than a generic city (e.g. a school-year or small-town life with a calendar and seasonal events)",
+        "Make relationships persistent: saved families, pets, and homes that carry across sessions and servers, since favorites per 1k visits is the visible gap",
+        "Give roleplay roles real tools: job-specific interactions, scene props, and mini-scenarios that trigger social play instead of idle waiting",
+        "Add built-in moderation and server tools (private-scene instances, role-based chat limits, report shortcuts) to counter likely trolling in crowded public servers",
+        "Add a light progression and collection layer, such as outfit sets and house themes, that rewards return visits without turning it into a grind",
+        "Ship a content cadence of weekly small drops, since leaders update every 1 to 8 days"
+      ],
+      "differentiators": [
+        "A tight, opinionated theme (like Mukbang's recording-and-camera angle) that gives players a content-creation reason to join",
+        "Persistent family and pet storylines across sessions that leaders do not clearly offer",
+        "A smaller, curated server size with strong social tooling to feel less chaotic than 30-player public lots",
+        "Cross-game-style sharing features such as photo mode, outfit sharing, and home visits that drive favorites and word of mouth"
+      ],
+      "mvpScope": {
+        "estimate": "large",
+        "coreSystems": [
+          "Themed map with 6 to 10 enterable interior locations",
+          "Avatar customization and emote/animation set",
+          "House ownership with save/load of furnishings",
+          "Roles/jobs with 3 to 5 interactive tasks",
+          "Pets or family persistence via DataStore",
+          "Vehicle or movement system",
+          "Server moderation and private-lot tools",
+          "Weekly content drop pipeline"
+        ],
+        "timeToMvp": "8 to 12 weeks for 2 to 3 devs"
+      },
+      "risks": [
+        "Brookhaven's 66% share means discovery is extremely hard and the pool for new games is small (2% of players are in games under 60 days old)",
+        "Roleplay games need a critical mass of players to feel alive, so an empty launch server can kill retention",
+        "Large content scope (maps, houses, items) makes a polished MVP expensive even with AI tooling",
+        "Several niches here reward a specific theme, so a wrong theme choice could miss demand"
+      ],
+      "verdict": "watch",
+      "verdictReason": "Demand is enormous but the openness of 39, a 66% incumbent and almost no new-game momentum make it viable only with a sharply themed concept, so validate the theme before committing."
+    }
+  },
+  "genre:sports-and-racing/sports": {
+    "generatedAt": "2026-11-29T20:28:51.783Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10155360168,10769832216,6945584306,10773229738,10772806181|steady",
+    "brief": {
+      "headline": "Sports is huge and fragmented: ship a polished, build-driven sport",
+      "whyNow": "The niche holds 255k concurrent players across 84 active games, and demand sits at the 91st percentile. The biggest game holds only 15% of players, and 39% of players are in games under 60 days old, so newcomers like Volleyball: Spike Evolved (36 days, 9.3k CCU) and Basketball Duels (34 days, 9.7k) are breaking in. Openness is low (33) and quality gap is 68, so the room is for a better-made game, not a copy. No game was created in the last 14 days, so the window hasn't been rushed by copycats yet.",
+      "playerFantasy": "Becoming a standout player in a fast, skill-expressive sport, with flashy moves and a build that is recognisably mine, in short matches with friends.",
+      "leadersShare": [
+        "Short, small-lobby matches (1v1 to 4v4 or 8 players max, e.g. Illegal Soccer, Street Soccer Pro, FIFA Super Soccer) with instant competitive results",
+        "Heavy sport reskinning with a twist: guns and jetpacks (Illegal Soccer), slap mechanics (Slap Volleyball), anime IP-style rivalry (Azure Latch)",
+        "Very frequent updates: most leaders were updated 0–1 days ago, and several run seasonal or event tags in the title ([WINTER!], [❄️], [🎃])",
+        "Progression and customisation hooks: unlockable styles and abilities (Basketball Duels), rolled traits and builds (Spike Evolved), codes tied to CCU milestones",
+        "Mobile and console support is advertised as a selling point (Street Soccer Pro, VIRE Skiing)"
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: Slap Volleyball's 73% like ratio, the lowest among the leaders, suggests balance, matchmaking or monetisation friction at scale despite high CCU",
+        "Hypothesis: Illegal Soccer's 1.0 favorites per 1k visits and FIFA Super Soccer's 0.7 suggest players enjoy sessions but don't commit; the experiences may be chaotic or dated rather than sticky",
+        "Hypothesis: 84% likes with 6.0 favorites in Basketball Duels and 84% with 4.7 in Street Soccer Pro point to solid appeal but rough edges (e.g. shot timing, hit registration, early-stage content)",
+        "Hypothesis: Spike Evolved's 95% likes and 23.8 favorites show that build depth plus a solo story is what drives retention, and few other sports games do this, so it is under-served outside volleyball"
+      ],
+      "betterVersion": [
+        "Pick one sport where the leaders feel thin (e.g. tennis, baseball, hockey, or a street-style 3v3 format) and build around a unique, simple controls hook; avoid soccer, where Illegal Soccer holds 39k CCU",
+        "Pair 1–3 minute matches with a lightweight build layer (rolled traits and abilities), modelled on Spike Evolved's favorites rate, but with transparent odds and a visible way to earn the build you want",
+        "Include a solo or CPU mode from day one (Basketball Duels offers CPUs) so lobbies don't die at low CCU and new players can practise before ranked",
+        "Use skill-based matchmaking with ranked tiers and a hidden-rating placement, to avoid the new-player stomps a 73% like ratio might signal",
+        "Ship with mobile and console control schemes tested, since leaders now market it as a feature",
+        "Plan a weekly update cadence with a seasonal event and milestone codes, since every leader updates near-daily"
+      ],
+      "differentiators": [
+        "Real sport mechanics, 'tight' physics and animation polish where reskinned gimmick games feel loose",
+        "Two-layer fantasy: a quick competitive match plus a persistent character build and story",
+        "Clear team play (2v2/3v3 with roles or combo moves) that rewards queuing with friends",
+        "A distinctive visual identity (street, retro or stylised) to avoid the 'Untitled ___ Game' and 'Blue Lock ___' clone pattern"
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Ball physics and server-authoritative hit detection for the chosen sport",
+          "Matchmaking with 1v1, 2v2 and queue-with-party",
+          "CPU opponents/solo practice mode",
+          "Trait/ability roll and loadout system with data persistence",
+          "Ranked ladder and basic cosmetics shop",
+          "Mobile, console and PC controls"
+        ],
+        "timeToMvp": "6–10 weeks for 1–2 devs"
+      },
+      "risks": [
+        "Ball physics and latency feel are hard to get right, and a laggy game punishes like ratio fast (Slap Volleyball at 73%)",
+        "Established leaders update daily; matching content velocity is demanding for a small team",
+        "Openness is 33, so discovery is hard and a launch needs a strong thumbnail, codes or creator support to break through",
+        "The niche is dominated by sport + gimmick hybrids, and a good twist can be cloned quickly once it works"
+      ],
+      "verdict": "build",
+      "verdictReason": "Demand is at the 91st percentile, the quality gap is 68, and newcomers have reached 9k+ CCU in about a month, so a polished, build-driven sport has room before copycats arrive."
+    }
+  },
+  "stunt-vehicle-shooter": {
+    "generatedAt": "2026-11-28T16:05:16.641Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10775697826|heating-up",
+    "brief": {
+      "headline": "One 18-day-old hit, 34k players, zero clones: window is open",
+      "whyNow": "Illegal Bikes holds all 34,305 CCU in this niche. It is 18 days old, there are no clone families, and openness scores 68 with momentum at 68. Quality gap is 60, and an 86% like ratio with 2.8 favorites per 1k visits is good but not exceptional, so there is room to out-polish it. Growth figures are n/a, so I can't tell whether it's still climbing or already peaking.",
+      "playerFantasy": "Launch off a huge jump, land a backflip for cash, and blast a rival off their bike mid-air, then enjoy the ragdoll crash.",
+      "leadersShare": [
+        "Pitch is one line: 'bikes, but with guns', using a familiar vehicle and a familiar weapon fantasy",
+        "Cash comes from stunts (jumps, flips) and from shooting riders, so there are two ways to earn",
+        "Progression is a collection loop: crates unlock bikes and guns, from pistols up to a minigun and a black hole launcher",
+        "Ragdoll physics turns failures into entertainment instead of punishment",
+        "Small servers (15 max players) and an update only 6 days ago show active live-ops"
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: with only one game, the content ceiling is probably one hill or jump area plus bikes. Stunt variety and map variety may wear out quickly, and 2.8 favorites per 1k visits suggests many players try it without committing.",
+        "Hypothesis: stunts and shooting may compete. Flipping while being shot at, or shooting while flipping, could mean the two cash sources don't reward each other.",
+        "Hypothesis: crate-driven unlocks tend to produce grind and pay-to-skip frustration, which could limit the like ratio to 86%.",
+        "Hypothesis: a 15-player cap on a big motocross map may leave many moments with nobody to shoot, or the opposite, a spawn-camped hill."
+      ],
+      "betterVersion": [
+        "Build a stunt-combo system where flips, airtime and a shot that lands mid-trick multiply each other, e.g. a 'trick-kill' payout bigger than either action alone, so the two loops reinforce each other.",
+        "Ship 2-3 distinct maps at launch (ramp park, downhill, city rooftops) instead of one hill, with rotating events to reduce staleness.",
+        "Make crates transparent: show odds, guarantee a rare after N opens, and let stunt cash buy specific bikes directly so progression feels earned.",
+        "Tune ragdoll and recovery so a crash costs about 2 seconds, with a quick respawn and a 'rag-kill' bonus for knocking someone off mid-jump.",
+        "Add a bounty or leader marker on the top earner so the 15-player servers always have a target and a rivalry.",
+        "Add a light 'tricks vs guns' balance layer: bikes with different handling, stunt-focused versus armored, and weapons that differ in stunt interference."
+      ],
+      "differentiators": [
+        "Combo-based scoring where trick and shot chain together, a skill ceiling the leader doesn't mention in its description",
+        "Multiple themed maps and weekly events, since the leader pitch centers on one hill",
+        "Fair, visible progression with no opaque crate grind",
+        "Clip-friendly moments like kill-cams for mid-air kills, since viral play is likely a driver for a niche this new"
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Bike physics with jump, flip and landing detection",
+          "Trick scoring and cash payout",
+          "Hitscan or projectile weapons with a small arsenal (about 5)",
+          "Ragdoll and respawn handling",
+          "Crate or shop unlocks for bikes and guns, with DataStore persistence",
+          "One polished map with 15-player server logic",
+          "Basic leaderboard and bounty marker"
+        ],
+        "timeToMvp": "4-6 weeks for 1-2 devs"
+      },
+      "risks": [
+        "The whole niche is one game at 100% share. It may be a single viral hit rather than a durable niche, and growth data is n/a.",
+        "The leader is only 18 days old and updated 6 days ago, so it can absorb any new feature you ship before you gain traction.",
+        "Vehicle physics replication with ragdoll and shooting on Roblox can feel janky or exploitable (speed, aimbot), which would erase any quality edge.",
+        "Clones will probably arrive soon, so the early-mover window may be only a few weeks."
+      ],
+      "verdict": "build",
+      "verdictReason": "An open niche with a single 34k-CCU leader, no clones yet and a moderate like ratio favors a fast, polished entry. Keep the MVP lean given that one game is all the evidence."
+    }
+  },
+  "assassination-contract-shooter": {
+    "generatedAt": "2026-12-09T18:55:28.999Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10774753641,10776916779|early-wave",
+    "brief": {
+      "headline": "Two young hitman games hold 35k players; polish wins before copies arrive",
+      "whyNow": "The niche has 35,172 players across only 2 active games, both under 60 days old (35 and 24 days), and no game has been created in the last 14 days. Momentum is 84 and the quality gap is 67, but 7-day growth is -2%, so the early spike may be flattening. With 0% name-template clones and no clone families, there is a short window to ship a better-made version before copies appear.",
+      "playerFantasy": "Feeling like a professional hitman: get a contract, study the target, and pull off a clean, deliberate kill for a payout.",
+      "leadersShare": [
+        "Contract-driven loop: take an assigned target, eliminate it, get paid (both loops describe this directly).",
+        "Target identification is the core skill: hunting in a crowd, or studying a photo, rather than free-for-all combat.",
+        "Cash payouts feed upgrades; Be a Sniper! explicitly converts cash into better rifles and skins via cases.",
+        "Active live-ops: both games were updated 1 day ago.",
+        "Lobby sizes are small to mid (25 and 20 max players), so each server stays readable and the targets stand out."
+      ],
+      "likelyWeaknesses": [
+        "Like ratios of 83% and 80% are decent but not dominant, and favorites per 1k visits of 5.0 and 3.0 suggest many players try the game without committing. This is a hypothesis: the loop may thin out after the first contracts.",
+        "Silent Killer Simulator's description is a single line with no progression or variety hook, and it lists no progression mechanic beyond contracts, stealth and target-hunting. This suggests retention depth is thin.",
+        "Be a Sniper! is a single-shot loop with skin cases, which could mean repetitive sessions with little player agency beyond scope-and-click.",
+        "A -2% 7-day trend with 66% of players concentrated in one game hints that growth is plateauing or driven by one game's traffic, not a healthy spread of genre demand."
+      ],
+      "betterVersion": [
+        "Build contracts as short mission scenes: a target with a routine, a few approach options (sniper nest, disguise, poison, accident kill), and a bonus for a clean, undetected exit.",
+        "Add a target dossier system with schedules, bodyguards and weaknesses, so identifying and planning is the skill rather than just scanning a crowd.",
+        "Include a witness and heat mechanic: kills that are seen raise suspicion and cut the payout, rewarding stealth over spray.",
+        "Create a loadout and gear progression tied to contract tiers (suppressors, disguises, gadgets, then rifles), with cosmetics as a secondary sink.",
+        "Offer solo play plus optional 2–4 player squads with roles (spotter, shooter, infiltrator) to differentiate from the single-player feel of both leaders.",
+        "Rotate daily or weekly contracts with escalating target types so there is a reason to return beyond cash."
+      ],
+      "differentiators": [
+        "Planning-and-execution loop with multiple valid kill methods, versus both leaders' primarily one-method loops (hunt, or snipe).",
+        "Co-op spotter/shooter roles that turn a solitary loop into a social, shareable one.",
+        "A reputation and heat system that makes the world react to how you kill, giving stealth real consequences."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Contract generator with target, location and payout",
+          "NPC crowds and targets with simple routines and detection states",
+          "Weapon set: sniper, pistol with suppressor, one melee or silent option",
+          "Witness and heat scoring that modifies payout",
+          "Cash economy with a loadout shop and a few tiers",
+          "Server and lobby flow with solo and small squad support",
+          "Data persistence for cash, gear and contract stats"
+        ],
+        "timeToMvp": "4–6 weeks for 1–2 devs"
+      },
+      "risks": [
+        "Concentration: one game holds 66% of players, and a larger hit might absorb demand regardless of quality.",
+        "Growth is -2% over 7 days, so the niche may be a short-lived trend that decays before you launch.",
+        "Only two data points, so niche-level conclusions are fragile and may reflect two viral games rather than durable demand.",
+        "NPC crowd AI and detection systems can hit server performance limits with many characters, and bad detection feels unfair."
+      ],
+      "verdict": "build",
+      "verdictReason": "Demand is proven at 35k players with no clones yet and both leaders look shallow, but move fast because growth is flattening."
+    }
+  },
+  "genre:party-and-casual/general": {
+    "generatedAt": "2026-11-29T11:53:19.255Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "4049246711,10685282333,10773543004,10774657974,10771111717|steady",
+    "brief": {
+      "headline": "Two-player duel arenas with spectators are exploding; build a stickier one",
+      "whyNow": "The niche has 130,569 players spread over 40 games, and the biggest game holds only 10%. No new games appeared in the last 14 days, and 50% of players are in games under 60 days old, so the leaders are recent hits (Name Them All at 25 days, Make A Chocolate at 32) and not entrenched incumbents. Quality gap (80) and demand (76) are high, but openness is only 30, so the window is for a fast, well-made entry.",
+      "playerFantasy": "Win a quick, funny head-to-head in front of a crowd, then watch or join the next one in seconds.",
+      "leadersShare": [
+        "Short 1v1 or 2v2 duels (Ball VS Ball, Make A Chocolate, Name Them All, Make The Logo, Button Battles) inside lobbies of 24–25 players, so most people are watching or queuing.",
+        "A one-sentence hook readable from the store tile, such as 'Name as many answers as you can in 60 seconds' or 'Pick a ball. Watch it fight!'",
+        "A score that decides the winner automatically: AI accuracy %, rarity of answers, or auto-battle stats.",
+        "Light cosmetic meta: chairs, skins, trails, ball collections, cash, plus 'join the group for free rewards' prompts.",
+        "Frequent updates (most were updated 0–4 days ago) and a visible name-template clone family (Make a ___, Guess the ___, Spot the ___)."
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: the template-clone hits retain poorly. Favorites per 1k visits is 1.6–2.4 for Make A Chocolate, Make The Logo and Name Them All, against 31.9–38.5 for Button Battles and Hot Potato, which suggests players visit once but don't bookmark.",
+        "Hypothesis: the creative-judging games feel unfair or get abused. Make A Chocolate (68%) and Make The Logo (69%) have the lowest like ratios among the newer games, and the Chocolate description needs a warning about inappropriate artwork and penalties.",
+        "Hypothesis: progression is thin. Unlocking chairs and cosmetics doesn't give players a reason to improve or return.",
+        "Hypothesis: older or stale games lose goodwill. Timebomb Duels (66% likes) spends its description defending netcode, and Hot Potato hasn't been updated in 29 days and caps at 12 players."
+      ],
+      "betterVersion": [
+        "Make the audience part of the game. While two players duel, spectators predict the winner or vote on a round, and win cash for it, so waiting in a 24-player lobby is active.",
+        "Use a 60–90 second loop with instant requeue. Show a clear result screen with a score breakdown and a one-tap rematch or 'challenge a friend' button.",
+        "Make judging transparent. Pair automated scoring with a visible breakdown (for example, what you matched and what you missed), and filter input before it reaches an audience.",
+        "Add a duo or friend-pair mode in the style of Button Battles, whose 38.5 favorites per 1k visits suggests pair play drives bookmarking.",
+        "Give players persistent goals beyond chairs: ranked ladders, seasonal rank rewards and a collection with a purpose, similar to Ball VS Ball's 40+ balls with skills and trading.",
+        "Run a weekly content rotation (new prompt or category packs) so you keep updating on the schedule the leaders already follow."
+      ],
+      "differentiators": [
+        "A spectator-first arena with prediction mechanics, where the crowd is a feature and not dead lobby time.",
+        "A hybrid of two proven mechanics, such as a knowledge duel (Name Them All) with a creative round (Make The Logo) in one match.",
+        "Pair and friend-first play to push favorites, rather than a solo grind.",
+        "Strong moderation and fairness as a selling point, which the creative clones appear to struggle with."
+      ],
+      "mvpScope": {
+        "estimate": "small",
+        "coreSystems": [
+          "Lobby with a duel queue and a spectator seating or viewing area",
+          "One duel format with automatic scoring and a results screen",
+          "Round-timer and rematch flow",
+          "Spectator voting or prediction with cash payout",
+          "Cash and cosmetics shop (chairs or skins)",
+          "Leaderboards plus content config for easy weekly prompt packs",
+          "Basic input moderation"
+        ],
+        "timeToMvp": "2–4 weeks for 1–2 devs"
+      },
+      "risks": [
+        "Hit-driven churn: the top games are 25–109 days old, and this style of clone game may fade as fast as it spiked.",
+        "Openness is only 30 and clone families already exist, so a late or undifferentiated entry gets lost.",
+        "User-generated or judged content brings moderation and safety obligations, as the Make A Chocolate warning shows.",
+        "Growth data is n/a, so the trend direction is unconfirmed beyond the current player count and game ages."
+      ],
+      "verdict": "build",
+      "verdictReason": "High demand and quality gap with a small MVP scope make a fast, spectator-driven duel game worth shipping now, before the template clones saturate it."
+    }
+  },
+  "genre:party-and-casual/coloring-and-drawing": {
+    "generatedAt": "2026-11-28T19:01:43.326Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10775599302,6899325466,10769892805,10770197883,10732101880|heating-up",
+    "brief": {
+      "headline": "Draw-to-fight is spiking; leaders are shaky and polarizing",
+      "whyNow": "The niche has 66.5k players across only 6 active games. 58% of those players are in games under 60 days old, and Draw Your Cart (19 days old) already holds 40% of the niche with 26.9k CCU. Quality gap (74) and demand (76) are high, but nothing new has launched in 14 days, so a polished entrant has a window. Growth data is n/a, so I can't confirm the trend direction.",
+      "playerFantasy": "Make something with my own hands in seconds, then watch it get a reaction, whether that's winning a fight, getting votes, or making friends laugh.",
+      "leadersShare": [
+        "Short rounds built on a single drawing prompt or constraint (limited ink, a meme, a hiding spot, a word chain)",
+        "A creation step followed by a social payoff: fighting, voting, guessing, or sharing",
+        "Frequent updates: 5 of 6 were updated within 3 days, and Hyper Draw and Whisper Draw were updated today",
+        "Emoji-heavy descriptions with an explicit how-to-play list, aimed at a young, broad audience",
+        "Moderation or safety notes in the descriptions (Hyper Draw, Whisper Draw, Hide In Drawings)"
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: Draw Your Cart (33% likes, 38.4 favorites per 1k visits), Draw The Meme (49%, 30.2) and Whisper Draw (46%, 35.8) have high favorites but low like ratios. Players may like the idea but be frustrated by the execution, for example drawings that behave unpredictably or rounds that feel random.",
+        "Hypothesis: the high-favorite games may suffer from trolling or low-effort drawings, especially Whisper Draw with 80 players per server and Draw The Meme with its voting, which would drag ratings down.",
+        "Hypothesis: the well-rated games (Hyper Draw 81%, Hide In Drawings 88%) have very low favorites per 1k (4.0 and 1.8). They may be pleasant but forgettable, with little reason to come back.",
+        "Hypothesis: the cartoon and meme games lean on a single novelty, which may not sustain long sessions."
+      ],
+      "betterVersion": [
+        "Take Draw Your Cart's draw-then-fight loop and make the drawing-to-physics conversion predictable. Add a test-drive preview before the fight so a loss feels like the player's fault, not randomness.",
+        "Add readable feedback after each fight, such as which stroke broke or which wheel failed, so players iterate their drawings instead of just re-rolling.",
+        "Match players by drawing-skill tier or win streak, so beginners aren't thrown against optimized designs.",
+        "Use short lobbies of 6 to 12 with bot backfill, so queues stay fast and a few players can't wreck the room.",
+        "Build an in-game gallery and replay system that saves drawings and fights, with a favorite prompt that gives players a reason to return.",
+        "Pair every drawing with a clear social payoff, either a fight result or a crowd vote, rather than leaving it as free-form sketching."
+      ],
+      "differentiators": [
+        "Offer multiple draw-to-fight archetypes (vehicle, creature, tower) rather than one cart template, so the game isn't read as a copy of Draw Your Cart.",
+        "Make drawing skill matter through ink economy and stroke strength mechanics, not just scribbling quickly.",
+        "Add shareable replay clips and a drawing gallery to drive favorites and return visits, where the quiet, well-liked games are weak.",
+        "Add a creator-of-the-day or weekly challenge theme to give the game a content rhythm."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Drawing canvas with ink budget",
+          "Stroke-to-physics body generation",
+          "1v1 or small-lobby fight arena with knock-off and hazard rules",
+          "Matchmaking with bot fill",
+          "Drawing moderation and safety filtering",
+          "Progression and cosmetics (ink colors, weapons)",
+          "Basic gallery or replay save"
+        ],
+        "timeToMvp": "4–6 weeks for 1–2 devs"
+      },
+      "risks": [
+        "Draw Your Cart has 40% of players and may already be the default; its 33% like ratio could mean the whole format burns out as a short-lived fad.",
+        "Growth is n/a, so spiky early traffic may fade, as with many fast-rising novelty games.",
+        "User-drawn content brings moderation and safety obligations; the leading descriptions emphasize review.",
+        "Physics-from-drawings is technically fiddly, and instability would reproduce the likely complaints in the leading game."
+      ],
+      "verdict": "build",
+      "verdictReason": "High demand (76) and quality gap (74), with the top games showing signs of polarization, favor a polished draw-to-fight entrant despite a concentrated field."
+    }
+  },
+  "physics-ragdoll-fighting": {
+    "generatedAt": "2026-12-11T18:06:18.698Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10773149360,10777522599,10774810800,10772689425|early-wave",
+    "brief": {
+      "headline": "Ragdoll fighting is dominated by one hit; the MMA clones are thinner",
+      "whyNow": "The niche has 83,598 players across only 4 active games, and none are older than 48 days. No new games appeared in the last 14 days, so the field is still open (openness is 41, so it is not wide open). Half Punch holds 66% of players with a 92% like ratio, while the three MMA-style games sit at 74–77% likes and about 1.3–1.5 favorites per 1k visits (Half Punch: 3.1). That gap suggests the MMA side is under-delivering.",
+      "playerFantasy": "Feeling every hit, throw and knockdown land with weight, and winning a duel through physical skill rather than stat grinding.",
+      "leadersShare": [
+        "Physics-driven ragdoll limbs are the core of combat, with hits, throws and knockdowns deciding matches",
+        "One-on-one match structure, even in lobbies of 10–30 slots",
+        "Every game is under 50 days old and updated within the last 9 days, so the niche is moving fast",
+        "Three of the four are MMA-themed with 'Ragdoll MMA' naming, and one is explicitly a Half Sword-inspired fighter",
+        "The MMA-style games add meta layers such as ranked, career mode, gym training, crates, weight classes and body-build stats"
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: the MMA games' 74–77% like ratios and about 1.4 favorites per 1k visits suggest the progression layers (crates, gym, stats) are not making the fighting itself feel good or fair.",
+        "Hypothesis: Realistic Ragdoll MMA's 7-day drop of -36% points to weak retention; its clone-style name and thin description suggest a feature-light copy.",
+        "Hypothesis: Half Punch has a 7-player cap and tells players to use private servers to fight bots, so there may be no good solo or low-population path and no visible progression or ranking.",
+        "Hypothesis: Ragdoll MMA Club's 9 days without an update, while rivals patch daily, may be hurting its balance and bug fixes."
+      ],
+      "betterVersion": [
+        "Make the fighting feel readable: add consistent hit-stop, camera shake and weight-based knockback, and make it clear why a throw or strike succeeded, so wins feel earned rather than flukey.",
+        "Add a built-in bot or sparring mode in public matchmaking, so Half Punch's private-server workaround is not needed and new players can learn without being crushed.",
+        "Use short 1v1 queues with fast rematches and a ranked ladder, so each match has stakes and low waiting time.",
+        "Keep progression cosmetic or lightly sidegraded, not power-based, so the physics skill remains what decides fights.",
+        "Server-side validation for hits, with lag compensation, so ragdoll outcomes agree between both players.",
+        "Ship a visible patch cadence with weekly balance notes, since the leaders update every 0–9 days."
+      ],
+      "differentiators": [
+        "Position as a skill-first duel game with a spectator or replay mode, which none of the four descriptions mention.",
+        "Offer a distinct combat identity, such as grappling-heavy or weapon-light fighting, rather than another 'Ragdoll MMA' name.",
+        "Combine a Half Punch-style physics feel with the ranked and career structure the MMA games use, in a single game.",
+        "Use a clear brand name that avoids the 'Realistic Ragdoll ___' template, which is already a clone family."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Physics ragdoll character with active limb control and stable joints",
+          "Strike, grab and throw system with hit reactions and knockdown states",
+          "1v1 matchmaking with rematch flow",
+          "Bot opponent for practice and queue fill",
+          "Ranked ladder with basic ELO",
+          "Server-authoritative hit detection and network ownership handling",
+          "Minimal cosmetic store"
+        ],
+        "timeToMvp": "6–8 weeks for 1–2 devs"
+      },
+      "risks": [
+        "Ragdoll physics over the network is hard to make feel good; bad desync or jitter would erase any quality edge.",
+        "Half Punch holds 66% of players, and a 46-day-old game with daily updates will be difficult to dislodge.",
+        "With only 4 games and 7-day growth of +4%, the niche may be a short-lived fad and its size could shrink quickly.",
+        "Clones are already appearing (25% of games are name-template clones), so the window for being early is narrowing."
+      ],
+      "verdict": "build",
+      "verdictReason": "High demand and momentum with only four young games, and a visible quality gap behind Half Punch, justify a fast, well-networked entry."
+    }
+  },
+  "one-block-loot-survival": {
+    "generatedAt": "2026-12-03T18:51:10.242Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10777355901|heating-up",
+    "brief": {
+      "headline": "One game owns 65k CCU in an empty, unclonedoned niche",
+      "whyNow": "The only active game, One Block Horrors But Gun, has 65,795 CCU at just 16 days old. Clone share is 0%, no games were created in the last 14 days, and openness scores 72. A middling 79% like ratio and 6.7 favorites per 1k visits suggest demand outruns polish, which leaves room for a stronger entrant before copies arrive. Growth figures are n/a, so I can't confirm the trend is still rising.",
+      "playerFantasy": "Turn one tiny block into a growing arsenal, then prove you can hold out against whatever the night sends.",
+      "leadersShare": [
+        "Break-a-block loot as the opening hook, with a slot-machine feel of not knowing what drops",
+        "A large weapon pool (90+ guns) as the main collection and progression driver",
+        "Night-based survival waves with horror-themed enemies",
+        "Cross-platform play with mobile aim assist, so the audience is likely mobile-heavy",
+        "Frequent updates (last one 2 days ago) and small servers (max 18 players)"
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: a 79% like ratio is only fair for a game this big, so some players may be churning on balance or repetition. Having 90+ guns suggests breadth over depth.",
+        "Hypothesis: 6.7 favorites per 1k visits is modest, which may mean few players see a reason to come back after the first sessions, i.e. thin long-term progression.",
+        "Hypothesis: the pitch is 'One Block Horror, but with guns', so the game likely leans on an existing formula and offers little original structure beyond the gun swap.",
+        "Hypothesis: with 18-player servers and a mixed PC/mobile audience, input fairness and co-op roles may be shallow, since the description only mentions aim assist."
+      ],
+      "betterVersion": [
+        "Make the block itself the progression: upgrade tiers change the loot table, and rare drops are telegraphed with a visible reveal so every break feels like a payoff.",
+        "Replace the flat gun list with a smaller set of weapons that have modifiers, upgrade paths, and ammo types, so each gun matters and loot rolls aren't throwaway.",
+        "Give each night a distinct threat type and a visible escalation curve, with a boss at fixed nights, so there is a clear run goal such as surviving night 10.",
+        "Add meta-progression between runs (unlocked loot-table perks, starting loadouts, cosmetics) to give players a reason to return.",
+        "Design mobile-first: aim assist, auto-fire options, and a readable HUD, and test on low-end phones.",
+        "Add light co-op roles within a server, such as a shared block, a repair/builder role and a scavenger role, to make squads worth forming."
+      ],
+      "differentiators": [
+        "Pick a theme other than horror (for example sci-fi, wasteland, or cozy-spooky) so you aren't a direct reskin of the leader.",
+        "Fixed-length runs with a win state and leaderboard, rather than open-ended survival.",
+        "Shared or upgradable block that evolves into a fortress, giving the game a visible identity beyond the single block.",
+        "Faster early loop: tuned so the first loot break and first night happen within a minute or two."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Block-break loot system with weighted tiers and a reveal animation",
+          "Weapon framework with a small set of 15–20 guns, ammo and modifiers",
+          "Night wave director with 3–4 enemy types and a boss",
+          "Day/night cycle with a clear run structure and win/lose state",
+          "Mobile and PC controls with aim assist",
+          "Persistent progression and DataStore saves",
+          "Server and matchmaking setup for around 12–18 players"
+        ],
+        "timeToMvp": "3–5 weeks for 1–2 devs"
+      },
+      "risks": [
+        "The niche is one game; if the leader's 65k CCU is a short viral spike, demand may fade before you launch. Growth is n/a, so check CCU trends before committing.",
+        "The leader updates frequently and could absorb your differentiators, and its 90+ guns are a content lead that is costly to match.",
+        "The niche is essentially defined by one game, so discovery depends on the same audience; being a reskin would draw comparisons and fewer players.",
+        "Mobile-heavy audiences punish performance problems, and a poorly optimized launch would hurt your like ratio."
+      ],
+      "verdict": "build",
+      "verdictReason": "Demand is proven at 65k CCU with zero clones and a mediocre leader like ratio, so a differentiated, better-structured entrant has a real window, provided you watch the leader's CCU trend while building."
+    }
+  },
+  "genre:survival/1-vs-all": {
+    "generatedAt": "2026-11-28T19:20:14.559Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "66654135,6331902150,6739698191,10770703729,372226183|steady",
+    "brief": {
+      "headline": "Huge 1-vs-All demand, few new entrants: a polished killer-vs-survivors game can break in",
+      "whyNow": "The niche holds 476k concurrent players across only 13 active games, with demand at the 91st percentile and quality gap at 65. No game was created in the last 14 days and there are no clone families. Even so, 10% of players are in games under 60 days old, and KRN: Crosshair (46 days, 30.9k CCU) and MM2 of the Monsters (92 days, 19.8k CCU) show newcomers can break in. The main headwind is concentration: Murder Mystery 2 alone holds 46% of players.",
+      "playerFantasy": "Be the hunter who terrorizes a lobby, or the clever survivor who outwits one, in short rounds with a clear power imbalance.",
+      "leadersShare": [
+        "One player gets a powerful role (Murderer, Killer, Beast, Monster) while everyone else is a survivor, with round-based matches",
+        "Horror or thriller framing over simple, readable rules, such as hide, escape, or complete objectives before a timer ends",
+        "Small to mid lobbies (5–12 players in most leaders; MM2 of the Monsters goes up to 30) with frequent live updates (6 of 8 updated within 2 days)",
+        "Role variety and unlockables: sheriff and murderer, monster unlocks, items like flashlights, tasers and bear traps, and coin earnings",
+        "Strongest retention among veterans (Flee the Facility, 3,438 days, 92% like) and well-liked alphas (Violence District, 93% like despite bugs)"
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: Forsaken (84% like) and KRN: Crosshair (79%) have weaker like ratios than the 90%+ leaders. Possible causes are balance, harsh audio and flashing visuals (Forsaken carries an epilepsy warning), or grindy progression.",
+        "Hypothesis: old leaders have low favorites per 1k visits (MM2 0.8, Forsaken 0.6, Violence District 1.0, Flee the Facility 1.6). That suggests players visit and leave without building attachment to the game itself.",
+        "Hypothesis: Violence District is still labeled alpha with expected bugs, and Flee the Facility sends players to a DevForum rules page. Both suggest onboarding and clarity gaps for new players.",
+        "Hypothesis: the killer slot is a scarce and swingy experience. In 5–9 player lobbies most players are survivors, and a dead survivor probably waits through the rest of the round."
+      ],
+      "betterVersion": [
+        "Run a transparent killer queue: a fair rotation that guarantees every player a killer turn within a set number of rounds, shown in the lobby, so the best role isn't random luck.",
+        "Give each killer a distinct kit with a readable counter (a trap-layer, a stalker, a ranged hunter), and give survivors short role loadouts, so matches differ without a rules document.",
+        "Keep dead players engaged with a ghost mode that can sabotage the killer, revive points, or a quick re-queue into a mini-objective, instead of passive spectating.",
+        "Add a short in-game tutorial round against a bot killer, plus bot fill for survivor and killer slots so low-population servers still run matches.",
+        "Add comeback mechanics so no round is decided early: late-round exit unlocks, a killer rage meter that gives survivors a window, and a hard round cap of about 4–6 minutes.",
+        "Provide accessibility options at launch: a flash-reduction toggle, audio-intensity slider and cross-platform controls (Flee the Facility advertises phone, tablet, PC and console support)."
+      ],
+      "differentiators": [
+        "A distinct setting or hook that isn't a copy of MM2, Forsaken or Flee the Facility, since a 'MM2 of...' title is already taking the derivative route.",
+        "Killer-side progression that rewards good play, such as mastery challenges and unique cosmetic effects, so playing the hunter is a long-term goal rather than a lottery.",
+        "Favorites-friendly retention hooks like seasonal lore, a battle-pass-free cosmetic collection and a visible follow reward, to avoid the low favorites per 1k seen in the old leaders."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Round loop: lobby, role assignment with fair killer queue, match, results",
+          "Killer controller with 2–3 distinct kits, plus survivor movement, hiding and interaction",
+          "Objective system (generators, exits or keys) with 2 maps",
+          "Server-authoritative hit detection, health states and ghost mode for dead players",
+          "Bot fill and tutorial round",
+          "Basic progression: coins, unlockable killers and cosmetics, DataStore saving",
+          "Accessibility toggles and mobile/console controls"
+        ],
+        "timeToMvp": "6–8 weeks for 2 devs, 4 weeks for a tight single-killer vertical slice"
+      },
+      "risks": [
+        "Concentration: MM2 holds 46% of players and the top three hold roughly 70%, so a newcomer may struggle to get discovered despite high demand (openness is only 43).",
+        "Balance is hard for asymmetric games, and a poorly tuned killer or survivor side could produce the 79–84% like ratios seen in some leaders.",
+        "Growth data is n/a, so there is no 7-day trend; the audience may be seasonal (several titles carry Halloween and Thanksgiving branding).",
+        "Fast copies are likely if you succeed, since the genre is easy to imitate and the leaders update daily; you will need a content cadence to keep up."
+      ],
+      "verdict": "build",
+      "verdictReason": "Demand is high, entrants are scarce, and recent newcomers prove a polished, accessible asymmetrical game with fair role rotation can still win share from the incumbents."
+    }
+  },
+  "wall-climbing-sandbox": {
+    "generatedAt": "2026-11-28T21:16:12.094Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10774087375|heating-up",
+    "brief": {
+      "headline": "One 28-day-old climbing game holds 20.5k CCU with no competitors",
+      "whyNow": "A single game, 'Realistic Climbing Game: Testing', holds all 20,500 players and is only 28 days old. It has been updated within the last day, so the leader is still iterating. Openness is 74 and quality gap is 67, while demand is only 32 and growth data is n/a. This reads as an early, unproven niche: one breakout hit with no clone families yet, and I can't tell if the audience is wide or a one-off spike.",
+      "playerFantasy": "Feel the tension and skill of gripping real surfaces and conquering a tall wall through physics, not through a canned animation.",
+      "leadersShare": [
+        "Physics-based grip mechanics are the headline feature, marketed as 'most realistic' in the description",
+        "Free exploration with a goal of reaching high points; the core loop is simple and has little progression",
+        "Small server size (16 max players), suggesting a shared but not crowded space",
+        "Still labeled 'Testing' in the name and updated daily, so it is an actively evolving prototype",
+        "Minimal description that sells one claim (realism) rather than a feature list"
+      ],
+      "likelyWeaknesses": [
+        "A 77% like ratio is decent but not exceptional; hypothesis: some players find the grip physics frustrating or inconsistent, or the novelty wears off quickly",
+        "Favorites per 1k visits of 5.0 is moderate; hypothesis: few players feel a reason to come back, since the loop has little progression",
+        "The 'Testing' name and the one-line description suggest limited onboarding; hypothesis: new players struggle to learn the grip controls",
+        "Hypothesis: there are few structured goals (routes, challenges, rankings) beyond reaching high points, so retention depends on novelty"
+      ],
+      "betterVersion": [
+        "Build a tutorial wall that teaches grip, stamina and rest mechanics in 60 seconds, so frustration does not drive early churn",
+        "Make grip tunable per surface (smooth, rough, ledges, overhangs) with clear visual feedback such as hand highlights and a stamina/grip indicator, so failure feels fair and readable",
+        "Add graded routes with colored holds or markers (like bouldering grades) and best-time or height tracking, giving structure without heavy progression",
+        "Add fall forgiveness options: checkpoints, chalk or pitons that players can place, and a short rewind or catch window",
+        "Add a spectator or ghost replay of top climbs so exploration yields shareable moments",
+        "Ship several distinct wall environments (cliff, building facade, cave ceiling) so the sandbox offers variety on day one"
+      ],
+      "differentiators": [
+        "Readable, fair physics with visible grip feedback, versus the leader's pure 'realism' pitch",
+        "Light structure (route grades, daily route, leaderboards) layered onto a free sandbox",
+        "Co-op roped climbing, where two players can belay or catch each other, using the 16-player servers socially",
+        "Player-built walls or route-setting tools that generate content continuously"
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Custom climbing controller with per-hand grip, stamina and surface types",
+          "Grip/stamina HUD and hand highlight feedback",
+          "2–3 handcrafted wall maps with graded routes",
+          "Checkpoint and height/time tracking with leaderboard",
+          "Short tutorial wall",
+          "Server and player data persistence for best climbs"
+        ],
+        "timeToMvp": "4–6 weeks for 1–2 devs, with most of the time spent tuning the climbing feel"
+      },
+      "risks": [
+        "Evidence is thin: one game, no growth data, and demand percentile of only 32, so the niche may be a single viral spike rather than a durable category",
+        "The leader is 28 days old and updated daily, so it can add routes, polish or progression faster than a new entrant can ship",
+        "Physics-based climbing is hard to tune; if the feel is off, the realism pitch fails and likes drop",
+        "The leader may already own the search term and the 'realistic climbing' association, making discovery difficult"
+      ],
+      "verdict": "build",
+      "verdictReason": "Openness and quality gap are high and there are no clones yet, so a well-tuned, more structured climbing game could enter early, provided you keep the MVP lean and treat demand as unproven."
+    }
+  },
+  "genre:strategy/board-and-card-games": {
+    "generatedAt": "2026-11-29T11:53:21.977Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10773907070,10773277140,10773837893,2621511041,10765444160|steady",
+    "brief": {
+      "headline": "Chess is a crowded one-month wave; deckbuilders and party boards hold retention",
+      "whyNow": "Four chess clones (RoChess 8,391 CCU, Chess Duels 3,594, Play Chess 3,138, Chess Battle 1,129) are 20–33 days old and hold about 68% of the niche's 23,890 players. Quality gap is 89/100 and none of the 15 games launched in the last 14 days, so the window is open, but the chess lane is already crowded. Breach the Bastion's 13.1 favorites per 1k visits at 85% likes is 10x+ the chess games' 0.9–1.3, which suggests chess draws traffic that doesn't stick.",
+      "playerFantasy": "Win a clean, skill-based or luck-driven tabletop contest against real people, with a visible rating, build or rank to show for it.",
+      "leadersShare": [
+        "The chess games share one near-identical feature stack: rated online play, puzzles (2,000 to 30,000+), bots, analysis or game review, and openings or lessons.",
+        "Chess games are 20–33 days old, updated within 0–2 days, and set to 50 max players, so this looks like a fast-follow wave.",
+        "Classic IP or familiar rule sets (Chess, Monopoly, Game of Life, Ronopoly) carry the demand, with short rounds and 2–4 player matches.",
+        "Long-lived board games (Ronopoly at 2,011 days, Monopoly at 332) still hold about 1,200–1,450 CCU, and their favorites rates (3.4–4.3) beat chess's.",
+        "The one non-classic leader, the roguelike deckbuilder, has the best favorites rate (13.1) and 85% likes, with a run-based loop and a 'Slay the Spire' hook."
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: chess favorites per 1k (0.9–1.3) are low because the games are interchangeable utilities with no identity, no Roblox-native progression and no reason to bookmark one over another.",
+        "Hypothesis: Play Chess's 46% like ratio against Chess Duels's 85% for a near-identical pitch points to execution problems such as matchmaking, lag, rating fairness or cheating, not the genre.",
+        "Hypothesis: the classic board games are one-note. Game of Life hasn't been updated in 30 days, and Monopoly leans on event content, so mid-session depth and long-term goals look thin.",
+        "Hypothesis: only one deckbuilder is visible, and it's a Slay the Spire homage, so card-game demand may be badly under-served."
+      ],
+      "betterVersion": [
+        "Pick the less crowded lane: a roguelike deckbuilder or a card-battler, not a fifth chess clone. Add a daily seeded run with a leaderboard so players have a reason to return.",
+        "Add a 2–4 player co-op or versus mode with shared draft pools, since the existing deckbuilder is built for solo runs. This uses Roblox's social strength.",
+        "Build a meta-progression layer that chess clones lack: unlockable card backs, relics, avatar emotes and seasonal ranked ladders that reward returning.",
+        "Keep sessions to 10–15 minutes with clear run-end summaries (best combo, damage dealt) that players can share, to push favorites and invites.",
+        "Ship matchmaking, reconnect and anti-stall handling from day one, since a 46% like ratio on a copycat suggests live-play friction is punished.",
+        "If you do enter chess, ship the one thing the leaders lack, such as spectating, clans, a cosmetic board and piece shop, or a variant mode, instead of repeating their feature list."
+      ],
+      "differentiators": [
+        "Daily seeded challenge runs with friends' scores shown in-lobby.",
+        "Co-op deckbuilding for 2–4 players, where most leaders are solo or head-to-head.",
+        "Cosmetic and prestige layer (card art, boards, avatars) that gives players something to favorite and return to.",
+        "Hybrid mode, such as a board-game map with card combat, which none of the 15 listed games offer."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Card and deck data model with a relic and modifier system",
+          "Turn-based combat resolver (server-authoritative)",
+          "Run map with path choices, elites and a boss",
+          "Daily seed generator and leaderboard (DataStore/OrderedDataStore)",
+          "Lobby with party invites and a 2-player co-op prototype",
+          "Basic progression and cosmetic unlocks"
+        ],
+        "timeToMvp": "6–8 weeks for 1–2 devs, with a 30–50 card set"
+      },
+      "risks": [
+        "The deckbuilder lane rests on one game's numbers, so demand may be that title's novelty and not a durable category.",
+        "Chess is where the traffic is (about 68% of players), and ignoring it may mean missing discovery.",
+        "The leading deckbuilder is 84 days old with an active update cadence, so you'd be competing with a polished incumbent on content depth.",
+        "Rapid chess clone churn and a thin openness score (50) mean the niche could fill with deckbuilder copies once it is proven."
+      ],
+      "verdict": "build",
+      "verdictReason": "A high quality gap (89) and a favorites rate that outpaces chess ten-fold in the deckbuilder point to room for a more retentive card or board game, but avoid the saturated chess lane."
+    }
+  },
+  "genre:party-and-casual/minigame": {
+    "generatedAt": "2026-11-28T21:35:12.334Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "2936053166,10772423220,10775377114,10746305948,10765526558|steady",
+    "brief": {
+      "headline": "Minigame lobbies are steady, with fresh hits already breaking through",
+      "whyNow": "The niche has 95k CCU across 25 active games, and 33% of players are in games under 60 days old. Fake a Player (37 days, 11.6k CCU), Tumble Dash (20 days, 10.6k) and Wacky Games (49 days, 4.9k) all broke in recently, so newcomers can still win. No new games appeared in the last 14 days, and clones are only 4% of active games. The biggest game holds 20% of players, so the field is not locked up, but openness is only 43/100, so the window is not wide.",
+      "playerFantasy": "Jump into a chaotic, easy-to-grasp round with friends or strangers, win a quick moment of glory, and immediately queue the next one.",
+      "leadersShare": [
+        "Short, instantly legible rounds. The descriptions promise things like 'about a minute a match' and 'Jump, dive, punch, and don't get hit!'",
+        "Variety through rotation: Squid Game X lists several game modes, Bro Vs Bro lists spleef, drag race, trivia and more, and 1v1 Minigame Duel claims 100+ games.",
+        "Social hooks: friend invites, 'play with your friends' and group-join perks.",
+        "Small to mid lobbies on the newest hits (8, 15 and 24 max players for Tumble Dash, Fake a Player and Wacky Games). Only older or mass-format games like Squid Game X (80) and Bro Vs Bro (40) go bigger.",
+        "Frequent updates: 6 of the 8 leaders updated within the last 6 days, and 4 of those updated today or yesterday."
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: the newest breakout hits have weak like ratios (Fake a Player 63%, Tumble Dash 70%) despite strong or decent favorites (33.1 and 6.5 per 1k visits). Players want to come back but are annoyed by something, possibly hit detection, balance or monetization friction.",
+        "Hypothesis: Squid Game X relies on like-farming ('Next big code at 1.4M likes!') and has only 0.8 favorites per 1k visits. Its 94% like ratio may be partly prompted, and the low favorites suggest little pull to return despite 1,891 days of age.",
+        "Hypothesis: Don't Press The Button 7 (64% like, 1.8 favorites/1k) is the seventh entry in a franchise, and its disaster-roulette format may feel repetitive or low-skill.",
+        "Hypothesis: the descriptions of the leaders emphasize chaos and quantity ('100+ games', 'CRAZIEST MINIGAMES') over progression, so there may be little reason to keep playing beyond the novelty."
+      ],
+      "betterVersion": [
+        "Launch with 8–10 tightly polished minigames of 45–90 seconds, rather than a long list of rough ones. The top hits are criticized (as a hypothesis) on feel, so invest in hit registration, input responsiveness and clear win/lose feedback.",
+        "Keep lobbies at 8–16 players, matching the newest breakouts, and fill empty slots with bots so rounds never stall at low CCU. 1v1 Minigame Duel already uses CPU opponents.",
+        "Add a persistent meta layer across the rotation: seasonal ranks, trophies and unlockable cosmetics that are earned, not bought. 1v1 Minigame Duel's 'No pay-to-win' coin unlocks show the appeal of cosmetic-only rewards.",
+        "Let players vote on or veto the next minigame between rounds, so a disliked mode never repeats. A spin-the-wheel reveal like Bro Vs Bro's is a cheap way to present the pick.",
+        "Build a modular minigame framework so a new mode ships weekly. Frequent updates are the norm among leaders, so this is a baseline, not an edge.",
+        "Support desktop, mobile and console from day one. Tumble Dash advertises Xbox and PS5 availability."
+      ],
+      "differentiators": [
+        "Competitive consistency: a ranked ladder across all minigames with skill-based matchmaking, where the leaders lean on random chaos.",
+        "Earned, pay-free cosmetic progression with visible stats, so the 63–70% like-ratio games have no direct answer on fairness.",
+        "A signature theme or character-customization identity (e.g. a hub where cosmetics are visible and social), so the game reads as a place and not just a mode list.",
+        "A soft prompt to favorite after a win rather than begging for likes in the description. Wacky Games (53.9) and Fake a Player (33.1) show strong favorites without that heavy-handedness."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Lobby and round state machine with mode voting",
+          "8–10 server-authoritative minigames",
+          "Bot filler for empty slots",
+          "Coins, trophies and cosmetic unlock shop",
+          "Rank/leaderboard",
+          "Cross-platform controls (desktop, mobile, console)",
+          "Telemetry for round length and drop-off per minigame"
+        ],
+        "timeToMvp": "5–7 weeks for 1–2 devs, using AI tooling for minigame scaffolding"
+      },
+      "risks": [
+        "Openness is 43/100, so rivals can copy a working formula quickly. Several recent hits are already established.",
+        "Total CCU is dominated by a few games. The top four have over 46k combined CCU, roughly half the niche, so discovery is hard without a hook.",
+        "Growth data is n/a, so it is unclear whether the niche is expanding or merely holding steady.",
+        "Several of these hits may depend on trending themes or social-media virality (e.g. Squid Game X's IP), which a polished but unfashionable game can't replicate."
+      ],
+      "verdict": "build",
+      "verdictReason": "Demand is high (76) and the quality gap is 62, with new games still breaking through, so a polished and sticky minigame hub can win if it ships soon."
+    }
+  },
+  "genre:obby-and-platformer/general": {
+    "generatedAt": "2026-11-28T21:51:32.193Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10773014494,10769075057,10308844888,4850044287,7729422550|crowded",
+    "brief": {
+      "headline": "Crowded obby space, but gimmick-led newcomers keep winning with sloppy retention",
+      "whyNow": "124k players are spread across 56 games, and the biggest holds only 7%, so no incumbent owns the genre. 41% of players are in games under 60 days old, and four of the top eight are 28–57 days old, so fresh entrants can still break in. Quality gap is 78 and demand is 80, but openness is only 30 and 29% of games are name-template clones. Speed matters, and so does a hook that can't be copied by swapping a noun.",
+      "playerFantasy": "A quick, funny, shareable challenge with a clear gimmick, ideally something to do with a friend, where progress feels fair and the finish line feels earned.",
+      "leadersShare": [
+        "The title states a one-line gimmick (DONT SWIM, Drive a Bed Downhill, get smaller every stage, Team Grandma Escape).",
+        "Many are co-op or friend-oriented: Bibi & Didi [1-2 Player], Together, Team Grandma.",
+        "Vehicle or board traversal is a strong sub-pattern: Board Of Hell, Dangerous Roads Car Driving, Drive a Bed Downhill.",
+        "Small servers of 10–20 players dominate, and only Together runs 70.",
+        "Most are updated within days (0–8 days for six of eight), and descriptions are short and emoji-heavy."
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: the 34% like ratio on 'obby but you get smaller every stage' (3,979 CCU) and the 61% on Team Grandma suggest frustration, paywalled progress or bugs. Grandma's description sells perks for being stuck, and the smaller-obby update log is mostly fixes.",
+        "Hypothesis: Board Of Hell (1.4 favorites/1k), Together (2.0) and the smaller-obby game (2.0) show weak long-term attachment. Players visit but don't bookmark, which points to little reason to return.",
+        "Hypothesis: several newer hits are one-gimmick games (DONT SWIM's description is three short phrases). Novelty may fade quickly with no progression layer behind it.",
+        "Hypothesis: Drive a Bed Downhill (6.7 favorites/1k, 79% likes) is a viral concept with thin replay value compared with Dangerous Roads (71.3), which promises new roads weekly."
+      ],
+      "betterVersion": [
+        "Pick one proven gimmick family (vehicle-obby or 2-player co-op) and build one distinctive mechanic into every stage, not just the title.",
+        "Make checkpoints and skips fair. Offer a free retry or assist path and sell cosmetics or speed, not 'get unstuck' perks, which may be hurting Grandma's 61%.",
+        "Give a reason to bookmark: a weekly rotating route or world (Dangerous Roads promises this), a collection, and a visible season goal.",
+        "For co-op, add drop-in matchmaking into 2-player pairs plus a solo-with-AI-partner fallback, so low-population servers still work.",
+        "Make it playable on mobile from day one (draggable buttons, working shiftlock, spectate) because the smaller-obby changelog shows these are recurring bug areas.",
+        "Ship a short, clean first 10 minutes with a clear 'win' moment and an instant share or invite prompt."
+      ],
+      "differentiators": [
+        "Pair a vehicle or board mechanic with a co-op requirement (two-seat or linked vehicles) in a niche where those two traits appear separately.",
+        "Procedural or rotating stages. Board Of Hell uses random generation, but few others do, so you can add weekly variety without hand-building every level.",
+        "A real progression and cosmetic identity per game, rather than a single-gimmick joke.",
+        "Strong store presence: a specific description and a clear title that is hard to copy with a noun swap."
+      ],
+      "mvpScope": {
+        "estimate": "small",
+        "coreSystems": [
+          "Checkpoint and stage progression with data saving",
+          "Core traversal mechanic (vehicle, board or paired-character movement)",
+          "8–12 modular stages, or a procedural stage assembler",
+          "2-player pairing or party join, with spectate",
+          "Mobile controls and shiftlock",
+          "Cosmetic shop and a simple daily or weekly reward",
+          "Server list and player-count tuning (10–20 slots)"
+        ],
+        "timeToMvp": "2–4 weeks for 1–2 devs"
+      },
+      "risks": [
+        "Openness is 30 and 29% of games are name-template clones. A copied gimmick will be cloned back quickly.",
+        "The top games' CCU may come from viral thumbnails or titles that are hard to reproduce. Several have 'n/a' growth data, so momentum can't be verified.",
+        "Fast churn: 41% of players are in games under 60 days old, so today's hits may fade as quickly as they rose.",
+        "Co-op games need enough concurrent players for matchmaking, which is hard at launch."
+      ],
+      "verdict": "build",
+      "verdictReason": "Demand (80) and quality gap (78) are high and new games are still reaching the top, so a fairer, stickier gimmick-obby with co-op or vehicle play can get in despite low openness."
+    }
+  },
+  "genre:action/battlegrounds-and-fighting": {
+    "generatedAt": "2026-12-07T00:12:39.159Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "3990106548,10777186015,2380077519,10777373795,10773749924|heating-up",
+    "brief": {
+      "headline": "Battlegrounds is huge and fragmented; new combat hooks keep breaking through",
+      "whyNow": "Demand is at the 96th percentile with about 298k players across 126 active games, and the biggest game holds only 3% of them. Block PVP (20 days old, 8.5k CCU, 92% likes) and Shadow Legends (50 days old, 6k CCU, 93% likes) show that new entrants with a fresh combat angle can reach the top tier, and 39% of players are already in games under 60 days old. Openness is only 31 and no new games appeared in the last 14 days, so the leaders are strong. The window is for a distinctive combat idea, not a generic brawler.",
+      "playerFantasy": "Win chaotic, readable fights against real people with a signature move or weapon that feels powerful, and show off what I unlocked.",
+      "leadersShare": [
+        "A single signature mechanic is the pitch: slap gloves, stomp and hair-pull, TNT carts and maces, typed powers, lucky blocks",
+        "Short, legible controls, listed in the description as a few keys (E/F/G, M1/M2, dash/block)",
+        "Collectible or unlockable progression such as gloves, kits, skins, albums and rarities that gives a reason to return",
+        "Small to mid server sizes (10-25 players, 40 for Block Tower) that keep fights dense",
+        "Frequent updates: 5 of 8 leaders updated today, and Baddies advertises weekend updates"
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: low like ratios on the newest viral hits (Type Any Superpower 64%, Block Tower 54%) suggest gimmick-driven spikes that disappoint on depth, balance or monetization pressure, despite high favorites per 1k (29.2 for Type Any Superpower).",
+        "Hypothesis: Slap Battles' description jokes about complaints over overpowered gloves, which hints at balance frustration and unlock-gated power. Its 1.3 favorites per 1k visits after 2,119 days is modest.",
+        "Hypothesis: older leaders (Baddies, Slap Battles, untitled boxing) rely on years of content and stay open to a fresher, more skill-expressive entrant, since their favorites per 1k are low (1.0-3.4) next to the newer games.",
+        "Hypothesis: Shadow Legends has the best like ratio but only 10 players per server and is in beta, so it may be capped on social and spectator energy."
+      ],
+      "betterVersion": [
+        "Pick one strong signature verb that is instantly clippable (e.g. a terrain-destroying or physics-based weapon) and build every unlock around it, as Block PVP does with maces, crystals and carts.",
+        "Make kits and abilities powerful but counterable. Publish clear counterplay (a block, dash or cooldown tell) so deaths feel earned and avoid 'hell glove' complaints.",
+        "Give unlocks through play, with cosmetic monetization and no pay-to-win power, to protect the like ratio in a niche where several hits sit below 65%.",
+        "Add a 60-second onboarding arena with a bot so players learn the 3-5 keys before entering a live lobby.",
+        "Use short rounds with a fast respawn and a visible collection or mastery track (album, kit mastery) to drive favorites, which are high in collection-style games.",
+        "Plan a weekly content cadence from launch (a new kit, map or mutator) and build modular ability code so an AI-assisted pipeline can ship them cheaply."
+      ],
+      "differentiators": [
+        "Skill ceiling plus spectacle: combine untitled-boxing-style depth (feint, quickstep) with a destructible arena.",
+        "Creative-input hook with guardrails: a type-your-power idea works for favorites, so give it hand-authored balance tiers to avoid the poor ratings.",
+        "Squad or party play, where RUN FROM THE DOGS (25.4 favorites per 1k) shows that friend-group hooks drive saves.",
+        "A ranked or seasonal ladder, which most leaders lack in their descriptions."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Server-authoritative combat with hit detection, block, dash and ragdoll or knockback",
+          "3-5 distinct kits or weapons with cooldown abilities",
+          "Lobby, round and respawn loop for 16-24 players",
+          "Currency and unlock progression with a save system",
+          "Tutorial arena with a bot",
+          "Cosmetic shop and game passes",
+          "Live-ops tooling for fast updates"
+        ],
+        "timeToMvp": "5-8 weeks for 1-2 devs"
+      },
+      "risks": [
+        "Viral gimmick games spike and fade, and the data does not show their retention, so a dip in CCU is possible.",
+        "Combat netcode and exploit prevention are hard, and cheaters can quickly damage a fresh game's ratings.",
+        "Established leaders (Baddies, Slap Battles, boxing) have years of content and updates, and openness is low at 31.",
+        "Clone families (Untitled ___ Game, Dont Get ___, Realistic Ragdoll ___) mean a good hook gets copied fast, though clones are only 3% of games today."
+      ],
+      "verdict": "build",
+      "verdictReason": "Demand is high, the market is fragmented, and a distinctive weapon or ability hook has recently reached the top within weeks."
+    }
+  },
+  "life-sim-roleplay": {
+    "generatedAt": "2026-12-11T02:03:35.877Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "383310974,1686885941,3240075297,10323282681,4839802560|heating-up",
+    "brief": {
+      "headline": "Huge demand, closed top, but young family-RP games are breaking through",
+      "whyNow": "The niche holds 973k players (demand 99th percentile, +8% over 7 days) across only 17 active games, and no new game has appeared in the last 14 days. Openness is low (36) because Adopt Me alone has 41% of players. Still, Raise a Baby (40 days old, 21k CCU, 19.6 favorites per 1k visits) and Roburbia (180 days, 42k CCU, +100% over 7 days) show new entrants can win with a sharper hook, and only 2% of players are in games under 60 days old.",
+      "playerFantasy": "Living a cozy, low-stakes second life with friends: a home, a family or a kid, and social scenarios, with no competition and no losing.",
+      "leadersShare": [
+        "Home ownership or decoration is core to nearly every game (Adopt Me, Brookhaven, Berry Avenue, Bloxburg, Roburbia, LifeTogether).",
+        "Roleplay scenarios are the engagement layer: jobs, school, family and pets give players roles to act out rather than goals to beat.",
+        "Seasonal or holiday updates are used constantly, and Adopt Me, Brookhaven, Roburbia and Raise a Baby all lead with Christmas or winter content.",
+        "Almost all of them update every day or two (daysSinceUpdate 0-4 for nearly the whole list), so live-ops cadence is the baseline.",
+        "Like ratios cluster tightly at 82-92%, so quality is acceptable but not exceptional, and the leaders sell breadth rather than depth."
+      ],
+      "likelyWeaknesses": [
+        "Brookhaven (0.3 favorites per 1k) and Berry Avenue (0.4) have huge or steady traffic but very low favorites per visit. Hypothesis: players treat them as a place to hang out, not a game to return to, with little persistent progression or attachment.",
+        "Older job/house/car towns are declining: Bloxburg -20%, LifeTogether -19% and Brookhaven -4% over 7 days. Hypothesis: the town-plus-jobs loop feels stale and is being pulled toward fresher family and seasonal hooks.",
+        "Raise a Baby has the highest favorites (19.6 per 1k) but the lowest like ratio (82%). Hypothesis: players love the concept but hit friction such as grindy cash earning, rough polish or monetization pressure.",
+        "Roburbia caps servers at 8 players against 28-35 in the older towns. Hypothesis: small servers feel intimate but make it hard to find friends or scenarios, and its growth may be partly seasonal."
+      ],
+      "betterVersion": [
+        "Build around one emotionally sticky relationship, like Raise a Baby's kid with a personality, but make decisions visibly change who the kid becomes, with milestones that carry over between sessions.",
+        "Replace grinding for cash with short, readable, cooperative chores so the economy never blocks roleplay, aiming to fix the friction the 82% like ratio suggests.",
+        "Add real family structure (co-parents, grandparents, siblings across players) so friend groups need each other. This works like invites and builds retention that a solo-friendly town does not.",
+        "Use medium-sized servers (about 12-16) with a clear social hub plus private home instances, so players can find others and also have intimate scenes.",
+        "Make homes and neighborhoods persistent and showable, with visit and favorite hooks that push the favorites-per-visit metric up, where the old towns are weak.",
+        "Ship a seasonal event pipeline from day one, since every leader uses one, but make events reusable systems (decor, outfits, activities) rather than one-off content."
+      ],
+      "differentiators": [
+        "A generational or life-stage arc (baby to adult to parent) that the town-and-jobs games lack and that goes beyond Raise a Baby's graduation endpoint.",
+        "Strong voice or chat-driven NPC interaction for family members, building on what Raise a Baby shows works, but with consistent personality memory.",
+        "A specific cozy-life theme (for example a small seasonal village or a single-family-neighborhood focus) instead of another generic 'City RP' or 'Raise a ___' name.",
+        "Creator tools: lightweight roleplay props and scene templates that players can share, which feeds the content-creator angle seen in Mukbang Game (92% like ratio, 252 days old)."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Avatar customization and outfit saving",
+          "Persistent homes with placement and decoration",
+          "Child/family system with needs, personality and milestones",
+          "Shared hub town with 12-16 player servers and private home instances",
+          "Light job/chore economy",
+          "Seasonal event framework",
+          "DataStore persistence and monetization (passes, cosmetics)"
+        ],
+        "timeToMvp": "6-8 weeks for 1-2 devs, with a leaner 4-week vertical slice (one home, one kid, one hub)"
+      },
+      "risks": [
+        "Adopt Me and Brookhaven hold 41% and ~35% of players, so discovery is the hard part. A good game may still stay small without strong retention loops and group-invite hooks.",
+        "Some momentum (Roburbia +100%, Raise a Baby +27%) may be Christmas-driven, so the post-holiday baseline could be lower than it looks now.",
+        "Raise a ___ and ___ City Rp are known clone families (12% of games are clones), so a derivative build will be buried by name-template copies.",
+        "Daily-update cadence from the leaders sets a high live-ops bar that a small team could struggle to match after launch."
+      ],
+      "verdict": "build",
+      "verdictReason": "Demand is at the 99th percentile with a 76 quality gap and no new entrants in 14 days, so a family-life game with real progression and better economy design can still take share before copies arrive."
+    }
+  },
+  "ball-bomb-volleyball": {
+    "generatedAt": "2026-11-29T00:49:31.103Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10774204862|steady",
+    "brief": {
+      "headline": "One 27-day-old bomb volleyball hit holds all 25.6k players",
+      "whyNow": "Volley Bomb is the only active game in the niche and holds 100% of its 25,639 players at just 27 days old, with a 91% like ratio and updates as recent as today. Openness is 73 and no clone families exist yet, so nobody has copied it. Demand is only 41 and growth is n/a, so this may be one viral spike rather than a proven category.",
+      "playerFantasy": "Panic-and-redemption chaos: a last-second dive save on a live bomb, then a spike that blows up someone else's square.",
+      "leadersShare": [
+        "Single-button-family controls that map to PC, mobile tap and console (bump, spike with jump, dive on E/R1)",
+        "A hot-potato bomb that explodes on ground contact, so every round has a clear fail state",
+        "Zone-based play: you defend your own square and attack the others",
+        "Lobby-scale matches (14 max players), which keeps rounds frantic",
+        "An abilities layer on top of the basic bump/spike/dive trio"
+      ],
+      "likelyWeaknesses": [
+        "Favorites per 1k visits is 1.1, which looks modest next to a 91% like ratio. Players may enjoy a session but not feel pulled to return, so progression or retention hooks may be thin (hypothesis).",
+        "With 14 players and elimination-style bombs, eliminated players may sit idle for long stretches (hypothesis).",
+        "Abilities are mentioned but the description gives no sign of ranked play, modes or social structure, so mid-term depth may be shallow (hypothesis).",
+        "A single game soaking up 25k CCU suggests server and matchmaking strain or skill-gap frustration for new players, but this is unverified."
+      ],
+      "betterVersion": [
+        "Make elimination short and give eliminated players a role, such as a ghost-spectator who can nudge a bomb's fuse or trigger a hazard, so nobody waits idle.",
+        "Add a skill-based ranked queue with small lobbies (4v4 or 6v6 teams) alongside the chaotic free-for-all, so skilled players aren't diluted by casuals.",
+        "Make dive-saves teach themselves: give a short fuse-visible telegraph, an on-screen landing indicator and a forgiving timing window that tightens at higher ranks.",
+        "Build a light meta layer: unlockable ball skins, explosion VFX and dive trails, plus a cosmetic that shows a streak of saves.",
+        "Add rotating arena modifiers (shrinking zones, multi-ball, low gravity) so each match differs and keeps players returning.",
+        "Ship full cross-platform input parity from day one, including tap-screen and console, since the leader already supports all three."
+      ],
+      "differentiators": [
+        "Team-based ranked play with seasonal ladders, where the leader appears to be casual-lobby focused.",
+        "Spectator and eliminated-player participation that keeps everyone engaged.",
+        "Highlight-friendly replay or kill-cam of the best saves and explosions to drive short-form sharing.",
+        "Distinctive arena themes and ball types rather than a straight reskin."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Ball physics with bump, spike and ground-explosion detection",
+          "Zone ownership and elimination logic for 8–14 players",
+          "Dive mechanic with cooldown and hit window",
+          "Cross-platform input (mouse, touch, controller)",
+          "Round and lobby flow with matchmaking and spectator state",
+          "2–3 abilities and one cosmetic set"
+        ],
+        "timeToMvp": "4–6 weeks for 1–2 devs"
+      },
+      "risks": [
+        "Volley Bomb is entrenched with 25k CCU and a daily-updated live product, so a late entrant must offer a clearly different mode, not just a polished copy.",
+        "Demand percentile is only 41 and growth is n/a, so the niche might be a fad that fades within weeks.",
+        "Networked ball physics with fast spikes and dives is hard to make feel fair under latency, and bad hit registration would kill the experience.",
+        "Because there is only one leader, the data can't show what the wider category looks like; this is a single data point."
+      ],
+      "verdict": "watch",
+      "verdictReason": "Openness is high and there is no copy yet, but the niche is a single 27-day-old game with modest demand, so wait for a few more weeks of CCU data before committing a full build."
+    }
+  },
+  "night-camp-resource-survival": {
+    "generatedAt": "2026-11-29T00:49:38.720Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "7326934954,10771533429|steady",
+    "brief": {
+      "headline": "One giant owns the niche; a 42-day-old rival proves room exists",
+      "whyNow": "The niche holds 253,831 players across only 2 active games, with no new games in the last 14 days and no clone families. 99 Nights in the Forest has 91% of the players, but Stay the Night reached 23,105 CCU in 42 days (about 9% of niche players) with a 96% like ratio and 4.7 favorites per 1k visits. Demand sits at the 87th percentile while quality gap is only 41, so the opening is a differentiated entry rather than a better copy of the leader.",
+      "playerFantasy": "Feeling safe and cozy with friends by a fire, knowing something is out there at night, and surviving one more night together.",
+      "leadersShare": [
+        "A strict day/night rhythm: gather and prepare in daylight, then endure a threat at night",
+        "A single home base (campfire or house) that every resource run feeds back into",
+        "Shared, friend-oriented sessions with small to mid lobbies (7 and 25 max players)",
+        "A tone of looming dread ('Something is watching you', 'Hunted by night')",
+        "Both were updated today (daysSinceUpdate 0), so they are live-ops driven"
+      ],
+      "likelyWeaknesses": [
+        "99 Nights has only 0.3 favorites per 1k visits despite a 91% like ratio. Hypothesis: it draws huge casual traffic, but few players commit to returning, so long-term retention or goals may be thin.",
+        "99 Nights' loop (gather, fuel fire, fend off monsters) is described only as 'survive longer'. Hypothesis: there is little meta-progression or build variety beyond the early nights.",
+        "Stay the Night caps at 7 players and its loop leans on hauling furniture and collecting rent. Hypothesis: the night threat is a single Beast, so the danger layer may be shallow compared with the economy layer.",
+        "Neither description mentions roles or team specialization. Hypothesis: players are interchangeable, so large groups may have idle or redundant members."
+      ],
+      "betterVersion": [
+        "Give each player a role with a distinct daytime job and night job (fuel keeper, scout, builder, defender) so groups of 4-8 each have something unique to do.",
+        "Make the camp a built defensive layout (walls, traps, light radius) instead of only a fire to refuel, so each night tests the layout you chose.",
+        "Add a risk/reward pull in the day: far resource nodes pay more but cost time, and returning after dusk is dangerous. This links the day phase to the night phase.",
+        "Rotate night threats with telegraphed behavior: one night a stalker that avoids light, another a swarm that attacks walls. Each should be learnable and counterable.",
+        "Add persistent progression across runs (camp unlocks, recipes, cosmetics) to push favorites-per-visit above the leader's 0.3.",
+        "Scale difficulty and spawn counts to current party size so a 3-friend lobby is as tense as a full one."
+      ],
+      "differentiators": [
+        "Blend cozy base-building with night defense. Stay the Night's 4.7 favorites per 1k suggests that comfort and collection hooks drive saves.",
+        "Use a clearly different setting from the forest (snowed-in outpost, lighthouse, desert caravan) with its own threat logic, to avoid being read as a 99 Nights copy.",
+        "Build the night around one learnable, recurring antagonist that adapts to how you defend, so retelling 'what happened last night' becomes shareable."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Day/night cycle with server-wide phase timing",
+          "Resource nodes and gathering with a shared camp inventory",
+          "Placeable defenses and a fuel/light mechanic",
+          "2-3 night enemy types with distinct AI behaviors",
+          "Role system with 3-4 roles and role-specific tools",
+          "Lobby/party flow for 4-8 players, with scaling difficulty",
+          "Lightweight persistence (unlocks and currency)"
+        ],
+        "timeToMvp": "5-7 weeks for 1-2 devs"
+      },
+      "risks": [
+        "99 Nights holds 91% of niche players and ships updates daily, so it can absorb any feature you copy and its audience may be sticky.",
+        "Growth for the last 24h and 7d is n/a, so I cannot confirm the niche is expanding. The 253,831 CCU may be one game's momentum rather than broad demand.",
+        "With only 2 active games, the niche's 'demand' signal may reflect one hit rather than a repeatable genre, and a second entrant may struggle to find players.",
+        "Stay the Night's success may come from its cozy/rent twist, which can be copied quickly now that it has proven itself."
+      ],
+      "verdict": "build",
+      "verdictReason": "Demand is high, no clones exist yet, and a 42-day-old differentiated entrant already holds 23k CCU, so a role-driven, defensive-camp version with a distinct setting can still claim space."
+    }
+  },
+  "random-event-last-standing": {
+    "generatedAt": "2026-12-02T16:49:48.675Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10774725421,10769671316|heating-up",
+    "brief": {
+      "headline": "Typed-word survival is a two-game niche with no clones yet",
+      "whyNow": "Two games hold about 29.8k concurrent players, both under 60 days old, and no clone families or new entrants appeared in the last 14 days. The biggest game holds 55% of players (16.5k CCU), so the other 45% is already on a smaller rival. That suggests room for a third entrant rather than one winner taking all. Growth figures are n/a, so I can't confirm the niche is still accelerating.",
+      "playerFantasy": "Being the chaos author: typing a word, watching it become a disaster in front of everyone, and outlasting what the lobby threw at you.",
+      "leadersShare": [
+        "Short, emoji-heavy rounds with last-player-standing elimination and a single winner",
+        "Escalating chaos: disasters or typed words stack so each round gets harder to survive",
+        "Large lobbies (25 and 40 max players) that give spectacle and a pool of people to outlast",
+        "Constant content updates (both updated today), with new worlds, disasters or words as the retention hook",
+        "Pitches built on surprise and humour ('anything can happen', 'Type ANY word. It happens.')"
+      ],
+      "likelyWeaknesses": [
+        "Survive Your Ideas has only 1.5 favorites per 1k visits against 5.1 for In This World, despite 13k CCU. This may mean players enjoy it once but don't commit to returning. That is a hypothesis from the ratio alone.",
+        "Its description says 'Like & Favorite to get new words first', which hints that supported words come from a hand-built library. Players may hit words that do nothing or feel generic. This is inferred, not confirmed.",
+        "In This World's description mentions random disasters and minigames, not player-typed input. It may lack the player-authored layer that defines this niche, and its 85% like ratio is the lower of the two.",
+        "Only one random player writes a word per round, so everyone else may sit idle or be eliminated with little agency. This is inferred from the description."
+      ],
+      "betterVersion": [
+        "Map free-text input to effects with a semantic matcher over a large library of effect archetypes. Examples: 'lava' maps to floor hazard, 'bees' to swarm, and unknown words fall back to a procedural effect built from the nearest archetype. Words should almost never do nothing.",
+        "Give every alive player a word turn on a timer, or let the lobby vote among 3 submitted words. Nobody waits a whole round with no input.",
+        "Add counterplay: eliminated or surviving players can submit defensive words, and a word's author can't target themselves. Survival then depends on reading words as well as dodging them.",
+        "Cap and rebalance stacking: effects fade or merge after a few rounds so the lobby stays readable and server performance holds in a 40-player server.",
+        "Add a short eliminated-player layer, such as spectator word voting or a ghost mini-influence, so early deaths still feel involved and don't leave the server.",
+        "Add a persistent hook beyond the round: a word hall of fame with the most-survived or most-lethal words, plus cosmetics for winners and word authors. This targets the weak favorites-per-visit signal."
+      ],
+      "differentiators": [
+        "Word-quality and creativity as a metric: players upvote words, and top words earn badges or get reused in later rounds.",
+        "Shareable clip or replay moments for the funniest word-to-disaster results, to drive organic reach.",
+        "Themed daily word modifiers (e.g. 'only food words') that change the meta without needing new content.",
+        "Transparent word-to-effect feedback, showing what the system interpreted, so players learn how to write deadly words."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Round loop with lobby, elimination, spectate and win state",
+          "Typed-word input with Roblox text filtering and moderation",
+          "Word-to-effect resolver covering about 80-150 archetypes plus a fallback",
+          "Effect spawner and cleanup with stacking caps",
+          "Turn or vote system for word authors",
+          "Basic progression: wins, a word hall of fame, a few cosmetics"
+        ],
+        "timeToMvp": "4–6 weeks for 1–2 devs, plus ongoing archetype and moderation tuning"
+      },
+      "risks": [
+        "Free-text input needs strict text filtering, and offensive words may leak through typed-word mechanics, which is a moderation and Roblox-policy risk.",
+        "Both leaders are under 60 days old with n/a growth, so this may be a short viral spike rather than a durable niche.",
+        "The incumbent with 55% share and daily updates can copy any differentiator quickly.",
+        "Stacked effects across 25-40 players can cause server performance and network problems that ruin the spectacle."
+      ],
+      "verdict": "build",
+      "verdictReason": "Only two games, no clones, 29.8k players and a plausible retention gap (1.5 favorites/1k on the typed-word leader) make a better-built entrant worth shipping soon, provided you keep scope tight and moderation solid."
+    }
+  },
+  "drawn-vehicle-duel-physics": {
+    "generatedAt": "2026-11-29T02:02:43.401Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10775599302|heating-up",
+    "brief": {
+      "headline": "One 22K-CCU draw-and-duel hit with a 33% like ratio, no copies yet",
+      "whyNow": "Draw Your Cart! holds all 22,082 players in the niche. It is only 19 days old, has no clone families, and scores 73 on openness and 62 on quality gap. A 33% like ratio next to 38.0 favorites per 1k visits suggests players are drawn in by the concept but not satisfied by the execution. That is the gap a better-built version could fill, and the window is open now because nobody else is shipping here.",
+      "playerFantasy": "Outsmart a friend or stranger by sketching a ridiculous contraption in seconds, then watch physics prove the design right or wrong in a short duel.",
+      "leadersShare": [
+        "Limited-ink drawing is the core constraint: it forces trade-offs between wheels, rider and weapon.",
+        "Short 1v1 physics duels with simple win conditions: hit the rider, push them into water, or make them hit the ground.",
+        "Coins buy upgrades that raise the ink budget, so progression feeds back into the drawing mechanic.",
+        "Minimal controls: press FIGHT and swipe to drive, which suits mobile.",
+        "Frequent updates: the lead game was patched 2 days ago, despite being only 19 days old."
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: the 33% like ratio reflects frustration with outcomes. Physics randomness or a bigger ink budget may decide duels, so players feel they lost to upgrades or luck rather than to bad design.",
+        "Hypothesis: swipe-to-drive control is imprecise, so skilled drawing is not rewarded and matches feel chaotic.",
+        "Hypothesis: the upgrade loop is a pay-to-win or grind wall. Ink upgrades directly increase power, which would sour newer players against veterans.",
+        "Hypothesis: with maxPlayers at 6 for a 1v1 mode, queue, spectating or matchmaking friction may hurt the experience. This is inferred from the stat, not confirmed."
+      ],
+      "betterVersion": [
+        "Match players by ink budget (or give everyone an equal budget in ranked duels) so wins come from design skill, not grind.",
+        "Make upgrades unlock new parts, such as weapon types, wheel types and joints, instead of just more ink. That adds variety without raw power.",
+        "Add a 10-15 second ghost preview or test-drive on a dummy before FIGHT, so iterating on a drawing feels like a skill.",
+        "Add an instant rematch and a replay of the knockout from the loser's side, so a loss teaches why the design failed.",
+        "Give players precise drive controls with a steering and throttle option, and a clear sense of impact weight so hits feel fair.",
+        "Offer a spectator queue where waiting players watch and vote on the best contraption, which makes use of the 6-player server size."
+      ],
+      "differentiators": [
+        "Part-based drawing with material tradeoffs (weight vs durability) for a deeper design space than pure ink length.",
+        "A save-and-share blueprint gallery with weekly 'counter this cart' challenges, to create content and a social loop.",
+        "Arena hazards that rotate per match (ramps, spinners, moving platforms), so there is no single dominant design.",
+        "Ranked seasons based on skill rating, not coins."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Ink-limited drawing canvas converted to physics bodies (wheels, rider, weapon)",
+          "1v1 arena with knock-off, water and ground-hit win conditions",
+          "Matchmaking, queue, spectator and rematch flow",
+          "Drive controls for mobile and PC",
+          "Coin economy with part unlocks",
+          "Server-side validation of drawings and physics replication"
+        ],
+        "timeToMvp": "4-6 weeks for 1-2 devs (drawing-to-physics is the hard part)"
+      },
+      "risks": [
+        "The entire niche is one 19-day-old game. Its 22K CCU could be a short-lived spike, and growth data is n/a so the trend is unconfirmed.",
+        "Demand percentile is only 31, so the niche may be narrow even if the leader is large.",
+        "The leader has a head start and is updating frequently, so it could fix its weaknesses before you ship.",
+        "Physics and drawing exploits (huge spinning blades, unkillable designs) can break balance and take heavy tuning."
+      ],
+      "verdict": "build",
+      "verdictReason": "A single, young, low-rated leader with no clones leaves an open quality gap, but keep the MVP lean and set a kill check on the leader's CCU trend."
+    }
+  },
+  "anime-battlegrounds-pvp": {
+    "generatedAt": "2026-11-29T03:01:07.002Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "3508322461|steady",
+    "brief": {
+      "headline": "One 191k-CCU incumbent, no challengers: a rare open PvP niche",
+      "whyNow": "The niche has 1 active game, Jujutsu Shenanigans, holding 100% of 191,617 players. No game was created in the last 14 days and there are no clone families, which fits the 73 openness score. Demand is 79 and quality gap is 73, but momentum is only 34 and growth is n/a, so this is a steady, proven audience rather than a rising one. Window to ship before copycats arrive appears open.",
+      "playerFantasy": "Feeling like a skilled anime fighter: landing flashy combos, escaping stuns with a well-timed dash, and awakening into a stronger form to win a fight.",
+      "leadersShare": [
+        "Fast melee-first combat: M1 combo string, four skill slots, dash, block, sprint and a special on one key each",
+        "Anime-IP fantasy: the leader's identity is a recognisable anime theme (the game's name references Jujutsu)",
+        "Mid-fight power spike: an awakening (G) that changes how the character fights",
+        "Counterplay tools baked in: dash-out-of-stun and block mean combos are not guaranteed",
+        "Small PvP sessions (max 20 players per server) with destructible environments for spectacle",
+        "Very live: 1,687 days old and updated today"
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: 0.4 favorites per 1k visits is low for a game this large, which suggests many players treat it as a drop-in session rather than something to return to. Long-term progression may be thin.",
+        "Hypothesis: an 86% like ratio is healthy but not exceptional, so a meaningful minority may be frustrated, possibly by stun-lock combos, skill gaps against veterans, or balance across characters.",
+        "Hypothesis: the description is mostly a controls list and says 'based off many battleground games', so onboarding probably relies on players already knowing the genre.",
+        "Hypothesis: a 20-player cap with 191k concurrent players means huge numbers of servers, so match quality and skill mixing are likely uneven."
+      ],
+      "betterVersion": [
+        "Build a first-5-minutes tutorial dummy fight that teaches M1 strings, dash-out-of-stun and block timing, so non-genre veterans do not bounce.",
+        "Add skill-based matchmaking or server tiers (new / ranked) so beginners are not farmed by veterans in the same 20-player server.",
+        "Make combo and stun rules readable: a visible combo-damage scaling or stun-immunity window so deaths feel earned instead of chain-locked.",
+        "Give awakenings a visible meter and a clear counter (e.g. interrupt window), so the power spike becomes a tactical moment, not just a snowball.",
+        "Add persistent progression beyond kills: loadout mastery, cosmetics, and ranked seasons to give players a reason to favorite and return.",
+        "Ship a short post-death replay or kill-cam showing what hit you to build learning and retention."
+      ],
+      "differentiators": [
+        "Use a distinct original or lightly licensed-free anime aesthetic rather than copying the leader's theme, avoiding IP risk and standing out visually.",
+        "Ranked ladder and a 1v1 / 2v2 duel queue alongside the free-for-all battleground, targeting competitive players the leader's drop-in format may not serve.",
+        "Deeper movement and counterplay (perfect-block parry, dash cancel) giving a higher skill ceiling for streamers and clip makers."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Server-authoritative melee combat: M1 chain, hit detection, stun and knockback",
+          "4 skill slots, dash with stun-escape, block with guard break",
+          "Awakening meter and transform state",
+          "2–3 characters with distinct movesets and cooldown balancing",
+          "One destructible arena map with 20-player servers",
+          "Kill tracking, ability progression and basic matchmaking/server browser",
+          "Short tutorial and hit feedback (VFX, sound, camera shake)"
+        ],
+        "timeToMvp": "6–8 weeks for 1–2 devs, using AI tools for VFX/animation scaffolding"
+      },
+      "risks": [
+        "The niche is one game: the 191k CCU may be driven by the leader's IP and years of brand (1,687 days), not by the genre, so a new entrant may not capture much of it.",
+        "Momentum is 34 and growth is n/a, so there is no evidence the audience is expanding; you would be competing for a fixed pool.",
+        "Combat netcode and balance are hard to get right; a poor-feeling first build will bounce players quickly in a genre defined by feel.",
+        "Anime IP usage can lead to takedowns, so original characters are safer but lose recognition."
+      ],
+      "verdict": "build",
+      "verdictReason": "High demand, an unchallenged single leader and no recent entrants make early entry attractive, provided you differentiate on onboarding, matchmaking and ranked play rather than copying the leader."
+    }
+  },
+  "ragdoll-physics-sandbox": {
+    "generatedAt": "2026-12-10T08:19:16.239Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10773618503,2668101271,10771544071,10773785000,10775250107|early-wave",
+    "brief": {
+      "headline": "Ragdoll sandboxes are huge and solo-only; build the multiplayer one",
+      "whyNow": "Demand is at the 91st percentile with 118k concurrent players across just 7 games. No new games appeared in the last 14 days and there are no name-template clones yet. 76% of players are in games under 60 days old, so the wave is young. Growth is soft (-6% over 7d), driven mainly by the leader's -12%, while Ragdoll City (+94%), Ability Ragdoll Testground (+36%) and Ragdoll Wars (+12%) are rising. That points to players moving toward themed, more specific takes.",
+      "playerFantasy": "Wreck lifelike dummies in satisfying, unpredictable ways with absurd weapons and powers, and have a clip worth showing friends.",
+      "leadersShare": [
+        "Most of the top games are solo (maxPlayers 1: Hyper Realistic Ragdoll, Ragdoll Wars, Ragdoll City, Jujutsu Sandbox), so the loop is private experimentation.",
+        "Per-limb or wound reactions are the headline feature (limp, crawl, grab wounds, limbs break off) and are pushed in nearly every description.",
+        "There is no fixed objective, but the best games layer a light hook on top: weapon arsenals, disaster events, wanted levels, gacha ability rolls, cosmetic crates.",
+        "Newer games ship fast and update daily (daysSinceUpdate 0–1 on most of the top titles), and many borrow a theme: anime abilities, military, city crime.",
+        "Like ratios are mostly high (87–95%) for the sandbox-first games, which suggests the core physics feel is what earns approval."
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: the no-goal loop wears out. Hyper Realistic Ragdoll has 70k CCU but is down 12% in 7d and has only 2.8 favorites per 1k visits, while Ragdoll Wars and Ragdoll City show about 5.5. Players may come for the novelty and not bookmark it.",
+        "Hypothesis: the multiplayer slot is nearly empty. The only large multiplayer title, Fling Things and People, is 2003 days old, hasn't been updated in 406 days, and has 81% likes and 0.7 favorites per 1k. Players who want to share chaos have no polished option.",
+        "Hypothesis: Ragdoll City's 72% like ratio, the lowest in the set, despite strong favorites suggests players like the concept but hit friction, such as thin content or rough systems behind its goal-based map-expansion hooks.",
+        "Hypothesis: ability-themed games lean on borrowed anime IP (Rasengan, Chidori, Jujutsu), which limits long-term depth and exposes them to takedown risk."
+      ],
+      "betterVersion": [
+        "Run 8–16 player servers with a shared dummy arena. Co-op and competitive chaos is the gap, since the solo leaders can't offer it.",
+        "Build a per-limb damage model with distinct, readable states (limp, crawl, dislocate, recover) and make it the visible selling point, since every leader advertises this.",
+        "Add short optional goals to the sandbox: a daily trick-shot challenge, a combo-score chain for creative kills, and a Rube Goldberg contraption mode. This addresses the 'no goal' fatigue hypothesis without removing freedom.",
+        "Add a built-in instant replay and slow-motion clip tool with a share-friendly camera. The loop is inherently clippable and none of the descriptions mention it.",
+        "Unlock weapons, tools and arenas through play, with no gacha, so the progression feels like toolbox growth and not a spin economy.",
+        "Update on a fast, visible weekly cadence with new tools and disaster events, since the top competitors update almost daily."
+      ],
+      "differentiators": [
+        "Original physics tools with no licensed anime IP, such as gravity guns, tethers, shrink rays and vehicles, so the game is safe from IP takedowns and distinct from the ability clones.",
+        "Social physics: dummies and players can be thrown, passed and chained together, which gives Fling Things and People's appeal with modern polish.",
+        "Creator-friendly arenas where players build and save sandboxes, which keeps long-tail retention from user content and not only from dev updates."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Ragdoll dummy rig with per-limb damage and recovery states",
+          "Network-ownership-safe grab, throw and weapon interactions for multiplayer",
+          "6–8 launch tools or weapons and 2–3 disaster events",
+          "One arena with a daily challenge or score-chain mode",
+          "Replay and clip camera",
+          "Basic progression and unlock tracking with DataStore persistence"
+        ],
+        "timeToMvp": "5–7 weeks for 1–2 devs"
+      },
+      "risks": [
+        "Roblox physics replication is the hard part. Many players flinging many ragdolls can cause lag and desync, which would erase the multiplayer advantage.",
+        "The niche is top-heavy (59% of players in one game), and total growth is already slipping (-6%), so the wave may peak before you ship.",
+        "A 118k player pool could be mostly novelty traffic. The leader's -12% suggests retention is hard, so a goalless sandbox may not hold players.",
+        "Violence-themed content needs careful handling to stay inside Roblox's moderation and age-rating rules, especially with realistic weapons and wounds."
+      ],
+      "verdict": "build",
+      "verdictReason": "Demand is very high, there are no clones yet, and the multiplayer slot is empty, so a polished multiplayer ragdoll sandbox can ship before the niche fills."
+    }
+  },
+  "team-sports-court-sim": {
+    "generatedAt": "2026-12-01T03:06:54.870Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10770730129,7529591378,6931042565,184199275,4949420752|steady",
+    "brief": {
+      "headline": "Huge demand, only seven games: polished ranked sports can still break in",
+      "whyNow": "The niche has 181,879 concurrent players across just 7 active games, and demand sits at the 94th percentile. Quality gap is 67 while openness is only 41, so the leaders are entrenched but beatable on polish. No game launched in the last 14 days, yet 32% of players are in games under 60 days old (Ragdoll Soccer at 48 days has 47k CCU, Slap Volleyball at 54 days has 11.5k), so newcomers can still take share quickly.",
+      "playerFantasy": "Be the standout player on a real team court: win a ranked or pickup match with friends and watch your rank climb.",
+      "leadersShare": [
+        "Short team matches with a pickup/quickplay option plus a ranked ladder or OVR progression (Volleyball Legends, Blue Lock: Rivals, NFL Universe, Practical Basketball)",
+        "Party or club queueing so friends play together (Ragdoll Soccer clubs, Slap Volleyball duos and trios, Volleyball Legends friends pickup)",
+        "Small rosters, mostly 8–12 max players, which keeps matches readable (Practical Basketball allows 50 and is the exception)",
+        "Frequent updates: 6 of 7 were updated within 2 days, and Realistic Street Soccer within 4",
+        "A hook beyond the raw sport: ragdoll physics, class abilities, hot-spot scoring or NFL licensing"
+      ],
+      "likelyWeaknesses": [
+        "The two newest games have the lowest like ratios (Ragdoll Soccer 74%, Slap Volleyball 73%) against 92–97% for the established ones. This suggests rough launches or gimmick-driven first sessions rather than depth.",
+        "Realistic Street Soccer has the weakest favorites per 1k visits (0.5) and an 85% like ratio despite 1,214 days live. Hypothesis: retention is poor and the loop feels dated next to Blue Lock: Rivals (97%).",
+        "Practical Basketball still labels itself alpha after 597 days and warns of bugs. Hypothesis: the 45k CCU is demand for basketball outrunning the game's polish.",
+        "Ragdoll Soccer's own description says it is in its early stages and asks for patience. Hypothesis: it is held up by physics and balance problems, and its 47k CCU is a spike that could fade."
+      ],
+      "betterVersion": [
+        "Build a ranked ladder from day one, with placement matches, visible rank tiers and seasonal resets. Volleyball Legends (95% likes) and Blue Lock: Rivals (97%) both show this loop holds players.",
+        "Keep matches under about 6 minutes and fill empty slots with bots or backfill. Small-rosters-only games stall when queues are thin.",
+        "Add a real practice or training mode with drills for the core mechanics. The niche definition calls out practicing mechanics, and Ragdoll Soccer is the only leader that lists a practice mode.",
+        "Use server-authoritative ball physics with client prediction, and test at high ping, so the game feels responsive rather than janky. Ragdoll Soccer's physics-first launch and 74% likes suggest this is where early games stumble.",
+        "Give players light role identity, such as positions or a small ability kit, so skill expression goes beyond one shoot or spike button. Blue Lock: Rivals' class abilities (97% likes) support this.",
+        "Support controls on PC, console and mobile from launch, with a clear control legend. Volleyball Legends and Realistic Street Soccer both explain bindings in their descriptions."
+      ],
+      "differentiators": [
+        "Pick a sport the leaders don't cover. The list has soccer (3 games), volleyball (2), one basketball and one American football, so hockey, handball, dodgeball, tennis or rugby would be untouched.",
+        "Fix basketball's polish gap with a finished, non-alpha 5v5 ranked experience, aimed at Practical Basketball's 45k-CCU audience.",
+        "Offer a club or team system with persistent crews, a leaderboard and scheduled club-vs-club matches. Ragdoll Soccer clubs only queue 4v4 with friends.",
+        "Avoid the clone naming families ('___ Street Soccer', 'Blue Lock ___'), which account for 29% of active games, and use an original identity."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "One sport with a tuned ball and character controller and server-authoritative physics",
+          "Matchmaking with a quick queue, party support and bot backfill",
+          "Ranked ladder with MMR, tiers and season data",
+          "Practice or training mode with a few drills",
+          "Basic cosmetics and a rewards track",
+          "Data persistence, anti-AFK and basic anti-exploit"
+        ],
+        "timeToMvp": "6–10 weeks for 2 devs (one on gameplay and netcode, one on meta, UI and backend)"
+      },
+      "risks": [
+        "Netcode and ball feel are hard to get right, and a bad first impression gives the 70–75% like ratios seen in the newest games.",
+        "Openness is 41: entrenched leaders (600–3,000 days old) with large communities and fast update cadences are hard to pull players from.",
+        "Queue liquidity: ranked small-roster matches need enough concurrent players, and a slow launch could stall the loop.",
+        "The 24h and 7d growth figures are n/a, so it's unclear whether recent surges like Ragdoll Soccer's 47k will last or fade."
+      ],
+      "verdict": "build",
+      "verdictReason": "Demand is at the 94th percentile, quality gap is 67 and no copycat wave has arrived, so a polished ranked sport in an uncovered or under-served slot can capture share now."
+    }
+  },
+  "lifeguard-rescue-sim": {
+    "generatedAt": "2026-12-02T16:49:45.600Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10776249452|heating-up",
+    "brief": {
+      "headline": "One 20-day-old hit holds all 37.6k players; no clones yet",
+      "whyNow": "The niche has exactly one active game, 20 days old, with 37,623 CCU. That is 100% of niche players, with 0 clones and 0 new games in the last 14 days, so openness scores 73. Momentum (69) and demand (61) are solid, but quality gap is only 45, so the leader is decent and you need to beat it on depth, not just show up. The 24h and 7d growth figures are n/a, so I can't tell whether the audience is still climbing or has peaked.",
+      "playerFantasy": "Be the competent hero on a busy beach: spot someone in trouble, race out, save them, and earn faster, flashier rescue gear.",
+      "leadersShare": [
+        "A simple loop of patrol, spot a swimmer, rescue, rank up, with progression gated by vehicle tiers (board, jet ski, rescue boat)",
+        "A cosmetic layer on top: 72 vehicle skins and customisable emergency lights",
+        "Live-ops cadence: updated 1 day ago, holiday event with a named NPC (Chief Hale) and a 'Save Santa' objective",
+        "Small servers (maxPlayers 10), which keeps the beach readable and rescues contested but not chaotic",
+        "Strong retention signals: 85% like ratio and 17.8 favorites per 1k visits"
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: the rescue loop is repetitive. The description lists only boards, vehicles and skins as progression, with no mention of varied emergencies, so players may churn after the last vehicle tier.",
+        "Hypothesis: the 15% of players who didn't like it may be put off by progression that leans on cosmetics (72 skins) over gameplay variety.",
+        "Hypothesis: 10-player servers with no stated cooperative mechanics mean other players are mostly competition for rescues rather than teammates.",
+        "Hypothesis: the game is only 20 days old and its content is 'Update 1', so late-game depth and world variety are likely thin."
+      ],
+      "betterVersion": [
+        "Vary the emergencies: rip currents, jellyfish stings, boat capsizes, lost children, cliff-jumpers, and storm surges that change the beach mid-session. Each should need a different tool and response.",
+        "Make CPR and first aid a short skill-based minigame (rhythm or timing) with a visible outcome, so rescues feel earned rather than a button press.",
+        "Build real cooperation: two-person rescues, a radio or dispatch call system, and a shared shift goal that rewards callouts handled in sync.",
+        "Add a spotting layer: lifeguard towers with binoculars, a prevention system (flags, warning swimmers) and a reputation meter, so patrolling is more than waiting for a call marker.",
+        "Extend progression past vehicles with certifications that unlock roles (rescue swimmer, boat captain, medic, tower supervisor) and new beaches.",
+        "Ship with the live-ops scaffolding already built: a seasonal event framework and a data-driven emergency table, so you can match the leader's weekly cadence."
+      ],
+      "differentiators": [
+        "Dynamic conditions (tides, weather, crowd density) that make each shift different, where the leader appears to be a static busy beach",
+        "A team-based shift structure with roles, rather than parallel solo rescuers",
+        "A visible post-rescue outcome (a saved swimmer thanks you, a hospital handoff, a case log) to make rescues feel meaningful",
+        "Multiple maps (a calm pool, a surf beach, a lake) in place of one bay, each with its own gear"
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Swimmer AI with distress states and a spawn director",
+          "Rescue interactions: board, throw ring, carry, CPR minigame",
+          "Water and boat physics for 2–3 vehicle tiers",
+          "Rank and XP progression with vehicle unlocks",
+          "Server-side call and assignment system for 10–16 players",
+          "Data persistence and a basic cosmetics shop",
+          "One polished beach map with day and weather variation"
+        ],
+        "timeToMvp": "6–8 weeks for 1–2 devs, with water-vehicle handling as the main time sink"
+      },
+      "risks": [
+        "The niche is a single data point: one game could be a front-page spike, and with growth n/a I can't confirm it is sustained.",
+        "The leader already updates daily-to-weekly and has a 72-skin catalogue; matching its content volume is hard for a late entrant.",
+        "Water and vehicle physics are a technical risk on Roblox (replication, jitter, mobile performance) and could eat the schedule.",
+        "Quality gap is only 45, so a 'better version' needs real depth; a reskin will not take players from the leader."
+      ],
+      "verdict": "build",
+      "verdictReason": "A single fresh hit with no clones, strong retention signals and high openness (73) gives an early-mover window, provided you ship a deeper, more varied rescue loop quickly and treat sustained demand as unproven."
+    }
+  },
+  "chaotic-team-soccer-brawl": {
+    "generatedAt": "2026-12-07T21:51:06.642Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10770730129,10155360168|steady",
+    "brief": {
+      "headline": "Two-game niche with huge demand and room for a polished rival",
+      "whyNow": "69,101 players are split across just 2 active games, with demand at the 81st percentile and quality gap at the 86th. Ragdoll Soccer holds 61% of players at only 55 days old, so the audience is still moving toward new formats. No clones and nothing created in the last 14 days means the field is open, though momentum is mid (48) and growth data is n/a, so treat the trend as unconfirmed.",
+      "playerFantasy": "Play a sport everyone knows, but with the freedom to wreck opponents and win through absurd, unfair, funny plays.",
+      "leadersShare": [
+        "Familiar soccer premise with 4v4 to 8v8 team formats (maxPlayers 8 for both)",
+        "Physics-driven contact (ragdoll or physical tackles) as the main source of comedy and skill",
+        "Frequent updates: one updated today, the other 5 days ago",
+        "Ragdoll Soccer layers in ranked divisions, clubs and referee rules; Illegal Soccer layers in weapons and gadgets",
+        "Low favorites per 1k visits for both (1.1 and 1.0), suggesting players enjoy a session but don't commit to the game"
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: the two leaders sit at opposite ends. Ragdoll Soccer is a serious sim with a 78% like ratio, and Illegal Soccer is chaotic but has no ranked or club structure. Nobody combines chaos with progression.",
+        "Hypothesis: Ragdoll Soccer's 78% like ratio, the lower of the two, may reflect frustration with physics, referee rules or unfinished features. Its description says 'we appreciate your patience while we work on…'.",
+        "Hypothesis: Illegal Soccer's description lists getting shot while dribbling and slipping on oil as 'cons'. This may mean gadget balance is swingy, and losing to randomness could feel unfair.",
+        "Hypothesis: favorites near 1.0 per 1k visits point to weak return hooks such as cosmetics, seasons or social ties beyond the match itself."
+      ],
+      "betterVersion": [
+        "Build 4v4 matches of about 5 minutes with one clear gadget economy: each player spawns with a basic tackle, and gadgets come from pickups on the pitch or from a charge meter earned by tackles and passes. This curbs the 'shot while dribbling' feeling.",
+        "Give the ball carrier counterplay: a short shield, a dodge or a stumble-resist window after a pass, so gadgets and tackles stay chaotic but readable.",
+        "Add a ranked or club ladder with chaos-specific modifiers per season (low gravity, banana-peel floors, exploding ball), so ranked doesn't devolve into pure sim.",
+        "Use server-authoritative ball physics with client-side prediction on the ball carrier's own movement, to reduce rubber-banding in ragdoll collisions.",
+        "Add a loadout system chosen before the match (2 gadget slots from an unlockable pool) with matchmaking that considers party size, to give progression and a reason to return.",
+        "Add instant-replay highlights of goals and big tackles with a share prompt, to turn the chaos into content and word of mouth."
+      ],
+      "differentiators": [
+        "Chaos with structure: ranked ladders and clubs, which only the sim-style leader currently offers, applied to a gadget-heavy game.",
+        "Rotating pitch hazards and match mutators that make each match feel distinct, rather than one fixed ruleset.",
+        "A 'chaos referee' system: a rules layer that is joke-based, like a ref who randomly awards penalties or hands out gadgets, bridging the two leaders' appeals.",
+        "Strong goal and tackle replays plus emotes, built for clips and social sharing."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Ragdoll or physical character controller with tackle, dodge and stumble recovery",
+          "Authoritative ball physics and goal detection",
+          "4v4 matchmaking, team assignment and match flow (kickoff, goal reset, overtime)",
+          "3 to 5 gadgets with pickup or charge economy",
+          "Basic progression: XP, 1 to 2 unlockable gadgets, simple ranked points",
+          "1 to 2 polished pitches with hazard variants"
+        ],
+        "timeToMvp": "6 to 9 weeks for 2 devs"
+      },
+      "risks": [
+        "Ragdoll Soccer holds 61% of players and updates daily, so it can copy a standout feature quickly.",
+        "Only two games means demand data is thin. Growth is n/a, and the 69k CCU may be driven by two hits rather than the niche itself.",
+        "Networked ragdoll physics and ball sync are hard to get right, and poor feel would kill retention at once.",
+        "Gadget balance can easily tip into the randomness that Illegal Soccer's own description jokes about."
+      ],
+      "verdict": "build",
+      "verdictReason": "Demand (81) and quality gap (86) are high, only two leaders exist with no clones, and neither combines chaos with ranked progression."
+    }
+  },
+  "plane-crash-destruction-sandbox": {
+    "generatedAt": "2026-12-07T21:51:11.891Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10770604649,10777337522,10775685374|early-wave",
+    "brief": {
+      "headline": "Soft-body crash is exploding; only one leader actually does planes",
+      "whyNow": "The three active games hold 44,839 players, all in games under 60 days old, and none were created in the last 14 days, so the wave is early and has no clones yet (0% name-template clones). Two leaders are car crashers (BloxNG at 20,803 CCU, Crash Engine at 18,348), which shows strong demand for soft-body destruction. The only plane game, at 5,688 CCU, has the best favorites per 1k visits of the three (3.0) and a 6-player cap. Aircraft look like the under-served vehicle in a proven mechanic.",
+      "playerFantasy": "Watch a machine I control fold, shatter and tear through a world in satisfying, realistic detail, with no penalty for wrecking it.",
+      "leadersShare": [
+        "Soft-body deformation is the headline feature and is front-loaded in every description (\"metal crumples\", \"bend, break and fall apart right where it hit\").",
+        "No fixed goal: the core loop is crash, watch, repeat, with cash or unlocks as light support.",
+        "Daily updates (days since update 0–1), with the update number or beta status shown in the title or description.",
+        "Small server caps (6, 10, 24), which suggests physics cost limits player counts.",
+        "Retention and virality hooks are bolted on: codes tied to like milestones (BloxNG), rewind replay and private servers (Crash Engine), vehicle customization."
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: the plane game's 6-player cap and 'different planes' framing suggest thin social play, which could hurt sharing and group sessions. Its CCU is about a quarter of BloxNG's.",
+        "Hypothesis: BloxNG's 90% like ratio is partly driven by 'like for codes' prompts. Its 2.3 favorites per 1k visits is below the plane game's 3.0, so engagement may be shallower than the CCU suggests.",
+        "Hypothesis: crash-only loops with cash from codes and sales may fade after the novelty ends, since the descriptions mention no progression, goals or repeatable scenarios.",
+        "Hypothesis: the plane game's description stresses 'advanced soft-body physics' but names no flight-specific systems (failures, weather, airports), so flying itself may be an afterthought."
+      ],
+      "betterVersion": [
+        "Make flight part of the fun: simple, forgiving flight models per aircraft class, with a handful of in-flight failures (engine out, wing shear, gear collapse) that lead into the crash.",
+        "Build a destruction-ready map with a dense city and airport. Buildings fracture in chunks, and debris and fires persist for the session so each crash leaves a mark.",
+        "Add a cinematic crash camera and a rewind or slow-motion replay with a one-click clip export. Crash Engine's rewind suggests this appeals to players, and it makes the game shareable.",
+        "Raise the player cap to 12–20 with shared persistent destruction, so players see each other's wreckage, and add a spectator mode.",
+        "Add optional goals on top of the sandbox: scored scenarios such as hitting a target zone, a max-damage run or a precision belly landing, for players who want a challenge.",
+        "Ship daily updates from day one, with new aircraft and crash sites, matching the leaders' update cadence."
+      ],
+      "differentiators": [
+        "Be the plane game with real aviation drama: failures, emergency landings and disaster scenarios, not just a crash button.",
+        "Persistent, shared destruction that carries from one player's crash to the next.",
+        "A built-in clip and replay studio aimed at short-video creators.",
+        "Wreck-then-rebuild: salvage wreckage into upgrades instead of relying on codes for cash."
+      ],
+      "mvpScope": {
+        "estimate": "large",
+        "coreSystems": [
+          "Part-based or mesh deformation system for aircraft with a damage model (wings, tail, engines, gear)",
+          "Arcade flight controller for 3–4 aircraft types",
+          "Chunked destructible buildings with a server-side performance budget",
+          "Replay and rewind camera",
+          "Server cap and network ownership tuning for physics",
+          "Basic progression, cash and aircraft unlocks",
+          "Anti-exploit for spawn and force abuse"
+        ],
+        "timeToMvp": "6–8 weeks for 1–2 devs"
+      },
+      "risks": [
+        "Soft-body deformation is technically hard on Roblox, and performance on mobile and low-end devices could limit audience and server caps.",
+        "Demand may come from the crash physics itself rather than planes. The only plane data point is 5,688 CCU, so the plane premium is unproven.",
+        "The leaders update daily, so a well-funded copy of the plane game could close the gap fast. Growth numbers are n/a, so you cannot yet tell whether the wave is still accelerating.",
+        "Only three games exist, so the niche is thin. One hit game, BloxNG at 46% of players, could also expand into planes."
+      ],
+      "verdict": "build",
+      "verdictReason": "Proven soft-body crash demand with no clone crowding and a single, thinly served plane entry makes an early, better-engineered flight-focused version worth shipping now, provided you can hit the physics performance bar."
+    }
+  },
+  "open-world-bike-stunt-cash": {
+    "generatedAt": "2026-12-11T18:06:19.252Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10778887318,10777600356|early-wave",
+    "brief": {
+      "headline": "Two young bike-stunt hits, zero clones: open-world crash sandbox is wide open",
+      "whyNow": "The niche already draws 36,996 players across just 2 active games, both under 25 days old, with 7d growth at +11% and no clone families yet. Realistic Bike Crashes holds 67% of players at 24,914 CCU, and Rideout Gang adds 12,082, so demand is proven while the field is almost empty. Momentum (90) and quality gap (80) are high percentiles, while openness (60) says the window is real but will not stay open for long.",
+      "playerFantasy": "Throw a bike at ridiculous speed across a huge map, wipe out spectacularly, and walk away with cash and a better ride.",
+      "leadersShare": [
+        "Open-world map with varied terrain (highway, mountains, trails) as the stage for stunts",
+        "Cash-for-tricks economy feeding bike unlocks or workshop upgrades",
+        "Trick/wheelie/stunt focus layered with a police or wanted-level threat",
+        "Physics-driven spectacle (ragdoll, bike damage) or missions to give direction",
+        "Small servers (20 and 10 max players) with a freshly launched, still-evolving feel (both under 25 days old)"
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: Realistic Bike Crashes' 77% like ratio is well below Rideout Gang's 91%, which may point to friction in progression, bugs or shallow goals beyond crashing, despite its huge CCU.",
+        "Hypothesis: Rideout Gang is still tagged [TESTING] and was last updated 6 days ago, so it may be unpolished or limited in content, and its 10-player cap makes the world feel empty.",
+        "Hypothesis: Favorites per 1k visits are only 2.0 and 1.7, which suggests many players try it for the spectacle but few commit to a long-term return loop.",
+        "Hypothesis: The two games split the fantasy (pure crash sandbox vs mission/e-bike progression) and neither clearly combines both, leaving a gap for a game that does."
+      ],
+      "betterVersion": [
+        "Score crashes as well as tricks: a post-crash replay with a damage and distance payout makes the ragdoll spectacle a reward loop, not just a gag.",
+        "Chain multipliers that tie tricks, near misses and wanted-level heat together, so risk directly raises cash and banking it safely becomes the tension.",
+        "Make wanted levels escalate through distinct stages (patrol, roadblocks, helicopter) with safehouses or bank points, so cash is at stake while you run.",
+        "Offer a bike progression with real trade-offs (dirt bike vs sport bike vs e-bike vs scooter) tied to map zones, so each unlock opens new routes and trick spots.",
+        "Seed the map with landmark stunt spots (mega ramps, gaps, drops) and light missions, giving direction without requiring a mission grind.",
+        "Run larger servers or a proper session design (e.g. 20–30 players) with visible nearby riders and shared trick or crash events to make the world feel alive."
+      ],
+      "differentiators": [
+        "Persistent damage and repair economy: bent bars and popped tyres change handling and create a cash sink and a reason to visit a garage.",
+        "Clip-friendly crash cam and replay tools that make highlights shareable, since the crash spectacle is the hook.",
+        "Co-op or crew play, such as shared combo chains or crew-vs-police chases, which neither leader emphasizes in its description.",
+        "Ship fast and update visibly (changelog, weekly bikes or zones) to look more alive than a [TESTING]-labeled competitor."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Bike controller with tuned handling, wheelies and a few tricks",
+          "Ragdoll crash and damage system",
+          "Trick/near-miss combo scoring and cash payout",
+          "Wanted-level police AI with simple escalation",
+          "One compact open map with 3 distinct zones",
+          "Bike shop with 5–8 bikes and upgrades",
+          "Data saving and 15–20 player servers"
+        ],
+        "timeToMvp": "5–7 weeks for 1–2 devs"
+      },
+      "risks": [
+        "Realistic Bike Crashes has a 67% share and a 17-day head start, so discovery and retention against it will be hard; its CCU may also be a short launch spike.",
+        "Vehicle physics, ragdoll and police AI in an open world are performance- and network-heavy, and rough replication could kill the feel.",
+        "With only two games and no history, the niche's staying power is unproven; interest could fade after the novelty window.",
+        "Fast copies are likely once the niche is visible, so any edge based only on features will be short-lived."
+      ],
+      "verdict": "build",
+      "verdictReason": "Strong momentum, a clear quality gap and no clones mean a polished crash-plus-progression game can launch into an empty field, provided it ships within weeks."
+    }
+  },
+  "hide-and-seek-block-hunt": {
+    "generatedAt": "2026-12-11T02:03:30.837Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10772740216,10766044605,10769892805|early-wave",
+    "brief": {
+      "headline": "One block-destruction leader with a 50% like ratio: room to out-polish it",
+      "whyNow": "The niche holds 24,409 players across only 3 active games, up 20% over 7 days, with no new games in the last 14 days and no clones. Hide & Block alone has 14,841 CCU (61% of the niche) and grew 34% this week, yet its like ratio is 50% and it earns just 2.5 favorites per 1k visits. That mismatch between traffic and satisfaction is what the 86 quality-gap score reflects. The two other games use painting or drawing rather than block-breaking, so true destructible-block hide-and-seek is currently a one-game field.",
+      "playerFantasy": "Outsmarting other players by physically shaping the world into a hiding spot, then enjoying the tension of the seeker closing in.",
+      "leadersShare": [
+        "Short timed rounds with asymmetric hider and seeker roles (all three games)",
+        "A hiding mechanic that is more than 'find a corner': breaking blocks, painting yourself, or hiding in a drawn spot",
+        "Dead-simple descriptions that explain the loop in 2-3 lines of Hider / Seeker text",
+        "Frequent updates: the leaders were last updated 1-4 days ago",
+        "Small lobbies: two of the three games cap at 12 players, and the third at 24 runs 1v1 duels"
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: the 50% like ratio and 2.5 favorites per 1k on Hide & Block suggest players come for the hook (break everything) but leave frustrated, possibly from seeker/hider imbalance, easy-to-find hiders, or map destruction making rounds degrade.",
+        "Hypothesis: the leader's 'grab your sword' seeker role may be one-dimensional, so the seeker side is less fun than the hider side and many players quit after being assigned it.",
+        "Hypothesis: Paint and Hide has strong favorites (49.3 per 1k) but only about 4.8k CCU and does no block-breaking, so players who want deep hiding creativity have no polished option.",
+        "Hypothesis: Hide in Drawings has an 88% like ratio but only 1.6 favorites per 1k, so its 1v1 format may be fun in the moment but gives little reason to return (cosmetics seem to be the only progression)."
+      ],
+      "betterVersion": [
+        "Give hiders a limited 'build phase' budget (for example a block-break quota and a few placeable blocks) so hiding is a puzzle rather than demolishing the map, and the map stays readable for seekers.",
+        "Give seekers several tools beyond a sword: a block-scanner ping with cooldown, a short-range sound cue for recent block breaks, and a penalty for wrong swings. Hunting becomes deduction instead of random swinging.",
+        "Reset or regenerate the map between rounds, with a visible damage-heat indicator so seekers can read where blocks were recently altered, which makes destruction a strategic tradeoff.",
+        "Role-swap fairness: queue seekers by rotation and give hiders a consolation reward for lasting the timer, so neither role feels like punishment.",
+        "Add short-session progression: per-round XP, hider block palettes, seeker trails and cosmetics, plus daily challenges like 'win a round hiding inside a 2x2 structure'.",
+        "Offer 8 to 12 player lobbies with fast matchmaking and a visible round timer, matching the leaders' 12-player cap."
+      ],
+      "differentiators": [
+        "Combine the two proven hooks: block-building concealment plus lightweight disguise (for example hiders blend into the block palette), which none of the three games does together.",
+        "Seeker-side depth (scan tool, deduction cues) as a headline feature, not an afterthought.",
+        "Map-pack variety with themed block sets so the same loop feels fresh, and rotate them through a seasonal calendar.",
+        "Spectator-friendly end-of-round replay that shows each hiding spot, which supports sharing and favorites."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Voxel or block destruction and placement with server-validated limits",
+          "Round loop: lobby, build phase, hunt phase, results, with role rotation",
+          "Seeker toolkit: melee, scanner ping, wrong-hit penalty",
+          "Map reset / regeneration between rounds",
+          "Matchmaking and lobby for 8-12 players",
+          "Basic progression: XP, coins, a few cosmetics",
+          "Anti-exploit checks on block breaks and hit registration"
+        ],
+        "timeToMvp": "4-6 weeks for 1-2 devs"
+      },
+      "risks": [
+        "Hide & Block's 61% share and 34% weekly growth may be partly a holiday spike (its title carries a Christmas marker), so the niche could shrink after the season.",
+        "Destructible-block replication at 12 players can cause lag and exploits, and a rough launch would repeat the leader's weakness.",
+        "Demand percentile is only 59 and the leader could patch its quality problems quickly, since it updates daily.",
+        "A niche this small (3 active games) may cap at a modest CCU even if executed well."
+      ],
+      "verdict": "build",
+      "verdictReason": "Block-destruction hide-and-seek has a single dominant game with weak satisfaction signals (50% likes, 2.5 favorites per 1k), no clones yet, and a clear path to a more polished version."
+    }
+  },
+  "exam-cheating-stealth": {
+    "generatedAt": "2026-12-08T19:51:42.455Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10773311103|early-wave",
+    "brief": {
+      "headline": "One 19k-CCU exam-cheating hit exists; no copies yet. Ship a deeper version.",
+      "whyNow": "The niche is a single game, [📝] Cheat During The Test, holding 19,189 players (100% share), up 45% over 7 days at 42 days old. No game was created in the last 14 days and there are no clone families, so the window is open. Momentum (91) and quality gap (69) are high while demand (47) is middling, which suggests one breakout rather than proven category depth.",
+      "playerFantasy": "Being the sly kid who gets away with it, feeling the tension of a teacher's eyes sweeping the room and winning the risk-reward gamble.",
+      "leadersShare": [
+        "A short, readable loop: timed exam round, sneak answers from the phone, avoid the teacher's gaze, earn gold stars",
+        "Stealth detection as the sole tension source, with a clear fail state (detention)",
+        "Persistent upgrade progression: gold stars buy better phones",
+        "Lobby-scale multiplayer (24 players) with leaderboards for light competition",
+        "A school-subject theme (Geography, Maths, English) that is instantly understood and kid-relatable, with frequent updates (updated today)"
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: a 82% like ratio is solid but not exceptional, so some players may find the loop repetitive once phone upgrades are understood.",
+        "Hypothesis: 3.8 favorites per 1k visits is modest for a 19k CCU game, suggesting weak pull to return; the description shows no social or story hook beyond the solo loop.",
+        "Hypothesis: with only three listed subjects and a single teacher, the stealth challenge likely becomes predictable and solvable quickly.",
+        "Hypothesis: 24 players share a room but the listed mechanics show little interaction between them (only leaderboards), so there is little emergent play."
+      ],
+      "betterVersion": [
+        "Give the teacher readable, learnable but varied behaviors: patrol routes, head-turn tells, a suspicion meter, and different teacher archetypes that rotate per round.",
+        "Make cheating a skill: players must actually find and match the right answers (a quick-input minigame under time pressure) rather than just hold a button while unseen.",
+        "Add risk-reward tiers: copying from a neighbor, phone, or hidden notes pay differently and carry different detection risk.",
+        "Build in-room player interaction: classmates can tip off, distract the teacher, or snitch for a reward, using the 24-player lobby.",
+        "Provide a meta layer beyond phone upgrades: a gadget loadout (e.g. cheat sheets, earpiece, decoys) with a permanent record that supports return visits.",
+        "Include escalating exam events (pop quiz, final exam, substitute teacher, principal inspection) to break up the loop."
+      ],
+      "differentiators": [
+        "Social deception: players can betray or protect each other, turning a solo stealth game into a class-wide drama.",
+        "Distinct teacher AI personalities with a boss-like 'final exam' that creates streamable moments.",
+        "Rich school-world theming beyond the exam room (detention minigames, hall passes, seasonal terms) to carry a longer session."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Round manager with timed exam phases",
+          "Teacher AI with vision cone, patrol and suspicion meter",
+          "Answer-matching input minigame",
+          "Caught/detention state and reward payout",
+          "Currency and gadget upgrade shop with data persistence",
+          "Leaderboard and basic lobby of up to 24 players"
+        ],
+        "timeToMvp": "4–6 weeks for 1–2 devs"
+      },
+      "risks": [
+        "Single-game niche: the leader's 19k CCU may be a one-off viral spike, not evidence of lasting category demand (demand percentile is only 47).",
+        "The leader updates daily and has a 42-day head start in upgrades and audience, so a me-too version will struggle for discovery.",
+        "Cheating themes may attract moderation or content-rating sensitivity; keep the framing playful and avoid implying real-world academic dishonesty promotion.",
+        "Copycats may arrive soon given the momentum, shrinking the early window."
+      ],
+      "verdict": "build",
+      "verdictReason": "Open field with rising momentum and no clones, and the leader's simple loop leaves clear room for a deeper, more social version, though demand is unproven beyond one hit."
+    }
+  },
+  "anime-summon-team-battler": {
+    "generatedAt": "2026-12-12T09:30:06.030Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10774764208,10778033190,2655311011,10768628464,6682487255|early-wave",
+    "brief": {
+      "headline": "Huge demand, one runaway hit: build a differentiated challenger now",
+      "whyNow": "The niche has 584,896 players and +1095% 7d growth, but 93% of them sit in Anime Pixel Legends (542,926 CCU, 37 days old). The other four games total about 42k CCU, and none of the five is under 14 days old, so there is still room before new copies arrive. With 60% of active games already name-template clones, the window for a clearly differentiated entry is open but narrowing.",
+      "playerFantasy": "Pulling rare anime heroes, watching them become a stacked, synergistic team, and beating raid bosses that were previously out of reach.",
+      "leadersShare": [
+        "Gacha-units as the core: roll for heroes or cards across rarity tiers up to Secret, Divine or Cosmic",
+        "Story missions plus co-op raids or world bosses as the main PvE content, with raid difficulty tiers (Pixel Legends goes up to ABYSS)",
+        "Evolve/awaken progression layered on top of rolling (gear, crests, trait rolls, card upgrades)",
+        "Small-to-mid server sizes (12–24 players in four of five games, 50 in Anime Dimensions), which fits co-op raiding rather than open-world crowds",
+        "Constant live-ops: all five updated today, with events, codes and seasonal content (Christmas, 'UPD4', 'PLUS DAYS')"
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: Pixel Legends' favorites per 1k visits (0.9) is low next to its 93% like ratio and enormous traffic, so much of its audience may be viral tourists, not committed long-term players.",
+        "Hypothesis: Anime Champions X (-1% 7d) and Anime Brawlers Simulator (-7%) have plateaued or are declining, which suggests the template loop of roll, raid, repeat isn't retaining beyond the launch spike.",
+        "Hypothesis: Anime Card Clash has a 97% like ratio but only 0.4 favorites per 1k, so players enjoy it but don't commit to it. At 787 days old it may be a sticky niche product with weak discovery or a mature, hard-to-enter economy.",
+        "Hypothesis: Anime Dimensions (2.4 favorites per 1k, 98% likes) retains best, but its description is almost entirely event and code announcements, so it may lean on seasonal content rather than a clear core hook."
+      ],
+      "betterVersion": [
+        "Show pull odds and a visible pity counter on the roll screen, so rolls feel earned and not like a coin flip. Rare-to-Divine rarity ladders are universal here, so trust is a cheap differentiator.",
+        "Make synergies readable: team slots show active trait or combo bonuses live, and a team-preset system lets players swap loadouts per mission type. Champions X advertises synergies but its description gives no sign of how they are surfaced.",
+        "Add a raid finder with auto-matchmaking across difficulty tiers, plus solo-viable scaling, so raids work with 12–24 player servers at any hour.",
+        "Make duplicate pulls feed evolution or shard progress directly, so there are no dead pulls and every roll moves a hero forward.",
+        "Include a light async ranked PvP ladder. Only Card Clash has ranked PvP, so it is an open lane for the hero-roster format.",
+        "Pace the first 30 minutes so players reach a first Secret-tier pull and a first raid clear quickly, then give a visible next goal."
+      ],
+      "differentiators": [
+        "Lead with the team-synergy and combo system as the identity, not 'Anime ___ X', and name the game around it to avoid the clone families (Anime ___ X, Anime ___ Simulator, Anime Card ___).",
+        "Distinct visual style or hero-kit design (readable ability animations, ultimates) so it doesn't look like another pixel or card clone.",
+        "Offer a transparent, player-friendly gacha (pity, shard conversion) as a marketed feature in the store description.",
+        "Offer ranked async PvP alongside PvE raids, which only one of five leaders offers."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Gacha roll system with rarity tiers and pity counter",
+          "Hero data model with levels, evolutions and duplicate shards",
+          "Team builder with synergy and trait bonuses plus loadout presets",
+          "Auto-battle combat for story missions with 10–15 stages",
+          "Co-op raid with matchmaking and 3 difficulty tiers",
+          "Currency, daily rewards and code redemption",
+          "Basic live-ops hooks (event banner slot)"
+        ],
+        "timeToMvp": "6–8 weeks for 1–2 devs, using AI tools for content and data generation"
+      },
+      "risks": [
+        "Winner-take-all: Pixel Legends holds 93% of players and may keep absorbing new traffic, so the realistic target is the other ~42k CCU and the audience's second game.",
+        "The +1095% growth figure is driven almost entirely by one game, so real niche demand is less certain than the headline suggests. Champions X and Brawlers are already flat or declining.",
+        "Heavy content treadmill: every leader updates daily, and a launch without enough heroes, raids and events looks thin against them.",
+        "Anime-inspired heroes carry IP and moderation risk; original character design is needed to avoid takedowns."
+      ],
+      "verdict": "build",
+      "verdictReason": "Demand (99th percentile) and momentum are very high with no new entrants in 14 days, and the weak retention signals on most leaders suggest a better-made, more transparent version can win share, provided you differentiate beyond the template."
+    }
+  },
+  "wasteland-scavenge-vehicle-survival": {
+    "generatedAt": "2026-12-12T09:30:00.700Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "10777975337,7398552394|early-wave",
+    "brief": {
+      "headline": "Two games, 35k players, no clones: build the road-trip survival rival",
+      "whyNow": "The niche has 34,895 players across only 2 active games, and the 7d growth is +27%. Cross Country is 22 days old and already holds 20,398 CCU (58% of the niche), so demand for this loop is proven and recent. Zero clone families and no new games in the last 14 days mean the space is still open, but the 58% of players in games under 60 days old suggests the window will not stay open for long.",
+      "playerFantasy": "Keep a fragile, beloved vehicle alive across a hostile world with friends, and feel each mile is earned through scavenged fuel and parts.",
+      "leadersShare": [
+        "Vehicle upkeep is the core loop: fuel, parts and repairs gate progress, so the car works as both goal and lifeline",
+        "Scavenging stops drive the pacing, with zombies as the pressure on those stops",
+        "Strong fiction hook in a single sentence (get to Mom's house; fix the car in the garage)",
+        "Co-op or shared-world play: 4 friends in the car (Cross Country, 16 max players) or up to 100 in the desert",
+        "Both are actively updated (0 and 1 days since last update)"
+      ],
+      "likelyWeaknesses": [
+        "Cross Country's favorites per 1k visits (3.3) is high, but its like ratio (82%) is lower than the desert game's 90%. This hints that some players enjoy the concept but hit friction, perhaps bugs, difficulty spikes or thin moment-to-moment variety, in a 22-day-old game.",
+        "A desrt has a low favorites rate (1.5 per 1k visits) after 634 days, which suggests it is well liked but not sticky. A hypothesis: it has little long-term progression or narrative drive beyond 'keep exploring'.",
+        "Neither description mentions progression beyond repair, such as upgrades, vehicle classes or base building, so mid-game depth may be thin.",
+        "With only two games, anyone who wants a different tone (shorter sessions, competitive or more tactical) has nowhere to go."
+      ],
+      "betterVersion": [
+        "Make the vehicle systemic: separate engine, tires, fuel tank and battery, each with distinct failure symptoms that passengers can fix, giving each seat a job (driver, mechanic, scout, gunner).",
+        "Make scavenging a risk/reward decision with visible landmarks: pick a gas station, farm or checkpoint from the road, each with a different loot mix and threat level, so stops feel like choices rather than random looting.",
+        "Add a road-event director (breakdown, roadblock, storm, convoy ambush) that reads current fuel and parts levels and creates pressure without hard-locking players.",
+        "Add short-run structure: a 30–45 minute route with a clear destination, then a meta layer of garage upgrades and unlocked vehicles, to give the retention that an endless sandbox may lack.",
+        "Use server-authoritative vehicle physics with graceful recovery (flip, stuck, desync), since most of the play happens inside the vehicle.",
+        "Provide solo-friendly scaling and drop-in seats so low-population servers don't fail a 4-person group concept."
+      ],
+      "differentiators": [
+        "Roles inside the vehicle (mechanic, navigator, gunner) that create real co-op interdependence rather than four people doing the same thing",
+        "Route choice at forks (fast but dangerous highway vs slow safe backroads) with persistent consequences",
+        "Vehicle customization and visible wear (dents, patched panels, mounted gear) that becomes a social identity and a retention hook",
+        "Daily or weekly seeded routes with leaderboards, which procedural-only competitors lack"
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Modular vehicle with fuel and component damage/repair",
+          "Seat roles and multi-passenger replication",
+          "Procedural or chunked road with scavenge locations",
+          "Loot tables, inventory, survival needs (food, fuel)",
+          "Basic zombie AI and combat",
+          "Event director for breakdowns and ambushes",
+          "Session loop with a destination, plus saved garage progression"
+        ],
+        "timeToMvp": "6–8 weeks for 2 devs (vehicle replication and procedural generation are the long poles)"
+      },
+      "risks": [
+        "Cross Country holds 58% of the niche and is under active development, so it could absorb any good idea quickly and has a large head start.",
+        "Only 2 active games: the niche may be a one-hit spike rather than a durable category, and 20k CCU may be viral novelty that decays.",
+        "Networked vehicle physics with several passengers on Roblox is technically fragile and can sink the experience through desync or exploits.",
+        "A 7d growth of +27% is shown for only one game and 24h data is n/a, so the trend is thinly evidenced."
+      ],
+      "verdict": "build",
+      "verdictReason": "Proven demand (34,895 players), zero clones and no new entrants in 14 days make this a rare open window for a more systemic, role-driven take, provided you ship before the niche fills."
+    }
+  },
+  "fishing-collection-sim": {
+    "generatedAt": "2026-12-12T09:30:08.126Z",
+    "model": "anthropic:claude-sonnet-5-5",
+    "inputsKey": "5750914919,6701277882,10775400864,10774769300,10774303559|heating-up",
+    "brief": {
+      "headline": "Fishing sims are surging, and the two giants look grindy and aging",
+      "whyNow": "The niche has 313k players, up 14% over 7 days, with demand at the 96th percentile. Zero games launched in the last 14 days, yet 32% of players are in games under 60 days old. Native Southerner reached 60.6k CCU in 34 days, so newcomers can still break in. Fisch holds 35% of players and Fish It another ~33%, and both are 780–1000 days old, so a fresher design can compete if it ships soon.",
+      "playerFantasy": "Hunting for the one absurdly rare, mutated catch that I can show off, while a personal collection grows from a small pond into a world-spanning index.",
+      "leadersShare": [
+        "Cast, wait, then timing-minigame catch loop feeding sell-or-collect decisions",
+        "Variant and mutation layers on top of species (Fisch cites 400,000+ variations, Fish It 1,000,000+)",
+        "Zone or biome progression gated by gear and rod upgrades",
+        "Frequent update cadence with event banners in the title (the top games were updated 0–3 days ago)",
+        "Large servers on the two giants (20 players), but only 5–8 on the new entrants"
+      ],
+      "likelyWeaknesses": [
+        "Hypothesis: Fish It's 83% like ratio and 0.3 favorites per 1k visits suggest friction, probably grind, RNG frustration or monetization pressure. Its description reads as a pile of patches (pity systems, quest nerfs, mutation removal machines), which suggests the economy is being repaired continually.",
+        "Hypothesis: the cast-distance clones (Cast For Fish -54% 7d, Fish for Secret Animals -40%) spike on novelty and then lose players, because 'throw farther' has little skill or decision depth after the first hours.",
+        "Hypothesis: Fisch's 0.7 favorites per 1k visits is low for 108k CCU, so many players visit and few commit. Its huge variant counts may be hard to read as a meaningful collection.",
+        "The leading collection games have no secondary loop. Only Native Southerner (farm and trade) and River Hunter (pet fish and home defense) offer anything beyond catch and sell, and both are under 40 days old."
+      ],
+      "betterVersion": [
+        "Keep a short, skill-expressive catch minigame (Fish It is reworking its own) and make skill affect variant or size quality, not just success, so it stays engaging after hour two.",
+        "Build a readable collection index: species pages, variant and size tiers, completion milestones with real rewards, and a showable aquarium or trophy wall. This turns 'huge variant counts' into visible progress.",
+        "Make the odds transparent and add visible pity progress from day one, rather than patching it in later as Fish It did.",
+        "Add a scheduled server event along the lines of the Titan spawns (58.3 favorites per 1k visits, +132% 7d), but make it cooperative: servers pool damage or catches toward a shared rare, instead of racing other servers.",
+        "Add a light second loop between fishing trips, such as aquarium upkeep, selling at a market, or breeding or raising fish, so sessions have a reason to continue when luck runs dry.",
+        "Give each zone its own mechanic (current, ice, night, weather) rather than a re-skinned bite table, so progression feels like new play, not bigger numbers."
+      ],
+      "differentiators": [
+        "A strong regional or thematic identity (Native Southerner's 9.4 favorites per 1k visits suggests flavor drives commitment), not another generic ocean.",
+        "Player-to-player trading or gifting of variants, which none of the listed descriptions mention.",
+        "A showcase and social layer, such as visitable aquariums and leaderboards for rarest variants, so the rare catch is a status object.",
+        "Honest, transparent economy and rare-drop odds as a stated selling point against grindy incumbents."
+      ],
+      "mvpScope": {
+        "estimate": "medium",
+        "coreSystems": [
+          "Cast and timing-minigame catch loop with server-validated results",
+          "Fish, variant and mutation roll tables with visible odds and pity counter",
+          "Data-saved inventory, selling and collection index",
+          "3–4 zones gated by rod and gear upgrades",
+          "One recurring co-op server event",
+          "Basic aquarium or showcase plot",
+          "Monetization (luck boosts, rods, battle pass) built on disclosed odds"
+        ],
+        "timeToMvp": "5–7 weeks for 1–2 devs, with 1–2 weeks of that on content tables and balance"
+      },
+      "risks": [
+        "Fisch and Fish It combine for about 68% of players and have years of content, so a lean MVP will look thin next to them; you must win on feel and clarity, not breadth.",
+        "The cast-clone wave is already fading (-40% and -54% 7d), so a fast clone would likely repeat the spike-and-drop pattern.",
+        "Native Southerner's breakout (+129% 7d, Thai-language title) may be driven by regional audience factors that you cannot replicate by copying its loop.",
+        "Paid luck boosts and gacha-style spins can face platform rules on paid random items, so odds disclosure and policy compliance must be built in from the start."
+      ],
+      "verdict": "build",
+      "verdictReason": "Demand and momentum are high, nobody has launched in 14 days, new games still reach 60k CCU, and the two giants show signs of friction (83% likes, 0.3 favorites per 1k) that a clearer, deeper collection loop can exploit."
+    }
+  }
+}
