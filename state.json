@@ -1,0 +1,49 @@
+{
+  "runs": 61,
+  "dynamicKeywords": [
+    "ragdoll",
+    "build",
+    "block",
+    "dont",
+    "engine",
+    "evolution",
+    "football",
+    "horrors",
+    "physics",
+    "plane",
+    "animals",
+    "area",
+    "army",
+    "assassin",
+    "baddie",
+    "bakery",
+    "ball",
+    "band",
+    "bike",
+    "black"
+  ],
+  "lastRunAt": "2026-12-19T18:42:56.531Z",
+  "lastExtraDiscoveryAt": "2026-12-19T14:31:20.096Z",
+  "lastRun": {
+    "at": "2026-12-19T18:42:56.531Z",
+    "durationMs": 418032,
+    "requests": 102,
+    "retries": 22,
+    "failures": 3,
+    "rateLimited": 25,
+    "timeouts": 0,
+    "hosts": "apis: 14 req, 7×429, 0 timeouts, gap 8000ms | games: 87 req, 18×429, 0 timeouts, gap 3114ms | thumbnails: 1 req, 0×429, 0 timeouts, gap 250ms",
+    "discovered": 927,
+    "newGames": 0,
+    "polled": 3447,
+    "errors": [
+      "search \"build\": HTTP 429 for apis.roblox.com/search-api/omni-search: {\"errors\":[{\"code\":0,\"message\":\"\"}]}\n",
+      "search \"engine\": HTTP 429 for apis.roblox.com/search-api/omni-search: {\"errors\":[{\"code\":0,\"message\":\"\"}]}\n",
+      "search \"sports\": HTTP 429 for apis.roblox.com/search-api/omni-search: {\"errors\":[{\"code\":0,\"message\":\"\"}]}\n",
+      "games: 0 batches failed, 17 skipped for time, of 86",
+      "votes: 0 batches failed, 14 skipped for time, of 14"
+    ]
+  },
+  "searchCursor": 17,
+  "lastSearchAt": "2026-12-19T14:31:20.096Z"
+}
