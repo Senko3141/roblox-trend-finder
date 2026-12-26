@@ -1,0 +1,49 @@
+{
+  "runs": 90,
+  "dynamicKeywords": [
+    "ragdoll",
+    "build",
+    "bunny",
+    "grow",
+    "name",
+    "powers",
+    "animal",
+    "anomalies",
+    "answers",
+    "army",
+    "asmr",
+    "auntie",
+    "bakery",
+    "band",
+    "become",
+    "blackheads",
+    "bleak",
+    "brutal",
+    "building",
+    "chess"
+  ],
+  "lastRunAt": "2026-12-26T15:37:36.171Z",
+  "lastExtraDiscoveryAt": "2026-12-26T15:37:36.171Z",
+  "lastRun": {
+    "at": "2026-12-26T15:37:36.171Z",
+    "durationMs": 417880,
+    "requests": 153,
+    "retries": 21,
+    "failures": 3,
+    "rateLimited": 24,
+    "timeouts": 0,
+    "hosts": "apis: 68 req, 6×429, 0 timeouts, gap 8000ms | games: 84 req, 18×429, 0 timeouts, gap 3872ms | thumbnails: 1 req, 0×429, 0 timeouts, gap 250ms",
+    "discovered": 2026,
+    "newGames": 7,
+    "polled": 3293,
+    "errors": [
+      "search \"build\": HTTP 429 for apis.roblox.com/search-api/omni-search: {\"errors\":[{\"code\":0,\"message\":\"\"}]}\n",
+      "search \"become\": HTTP 429 for apis.roblox.com/search-api/omni-search: {\"errors\":[{\"code\":0,\"message\":\"\"}]}\n",
+      "search \"tycoon\": HTTP 429 for apis.roblox.com/search-api/omni-search: {\"errors\":[{\"code\":0,\"message\":\"\"}]}\n",
+      "games: 0 batches failed, 31 skipped for time, of 97",
+      "votes: 0 batches failed, 13 skipped for time, of 13"
+    ]
+  },
+  "searchCursor": 1,
+  "lastSearchAt": "2026-12-26T02:34:37.669Z"
+}
