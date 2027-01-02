@@ -1,0 +1,49 @@
+{
+  "runs": 116,
+  "dynamicKeywords": [
+    "build",
+    "ragdoll",
+    "anime",
+    "destruction",
+    "dont",
+    "street",
+    "throw",
+    "tower",
+    "acne",
+    "animal",
+    "anomaly",
+    "armed",
+    "asmr",
+    "auntie",
+    "avatar",
+    "barangay",
+    "bike",
+    "blackheads",
+    "bleak",
+    "bridge"
+  ],
+  "lastRunAt": "2027-01-02T15:42:53.242Z",
+  "lastExtraDiscoveryAt": "2027-01-02T15:42:53.242Z",
+  "lastRun": {
+    "at": "2027-01-02T15:42:53.242Z",
+    "durationMs": 419019,
+    "requests": 154,
+    "retries": 21,
+    "failures": 3,
+    "rateLimited": 24,
+    "timeouts": 0,
+    "hosts": "apis: 67 req, 6×429, 0 timeouts, gap 8000ms | games: 86 req, 18×429, 0 timeouts, gap 3349ms | thumbnails: 1 req, 0×429, 0 timeouts, gap 250ms",
+    "discovered": 2084,
+    "newGames": 8,
+    "polled": 3397,
+    "errors": [
+      "search \"destruction\": HTTP 429 for apis.roblox.com/search-api/omni-search: {\"errors\":[{\"code\":0,\"message\":\"\"}]}\n",
+      "search \"build\": HTTP 429 for apis.roblox.com/search-api/omni-search: {\"errors\":[{\"code\":0,\"message\":\"\"}]}\n",
+      "search \"physics\": HTTP 429 for apis.roblox.com/search-api/omni-search: {\"errors\":[{\"code\":0,\"message\":\"\"}]}\n",
+      "games: 0 batches failed, 34 skipped for time, of 102",
+      "votes: 0 batches failed, 14 skipped for time, of 14"
+    ]
+  },
+  "searchCursor": 27,
+  "lastSearchAt": "2026-12-30T14:59:38.176Z"
+}
